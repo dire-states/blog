@@ -45,6 +45,27 @@ npm run build   # writes the published site to dist/
 
 Set `PORT` to serve on another port.
 
+## Weekly capacity report
+
+`npm run report` writes one issue of the miner capacity report. It asks a Lotus mainnet node
+(`LOTUS_API`, default `http://192.168.50.123:1234/rpc/v1`) what every miner has registered at the
+current head, which takes about eight minutes, and writes these files:
+
+- `data/capacity/YYYY-MM-DD.json`: the snapshot, with the figures for every miner
+- `posts/images/capacity/YYYY-MM-DD-*.svg`: the charts
+- `posts/YYYY-MM-DD-miner-capacity-YYYY-wNN.md`: the post, compared with the previous snapshot
+
+The post is written as a draft unless `--publish` is given. `--no-fetch` rewrites the latest issue
+from its stored snapshot, and `--date YYYY-MM-DD` rewrites an older one, without asking the node.
+If the node is unreachable or out of sync, the command fails and writes nothing.
+
+A week gets one issue: a second run in the same ISO week is refused unless `--force` is given,
+which replaces the week's issue. Do not edit a generated post by hand; the next render overwrites
+it. Wording lives in the template in `reports/capacity.mjs`.
+
+`scripts/publish.sh` wraps the report for unattended use: it pulls, writes the issue with
+`--publish`, commits and pushes. `deploy/README.md` describes how to run it weekly on the node host.
+
 ## How it works
 
 `build.mjs` scans `posts/`, renders each file with markdown-it, highlights code with Shiki, and

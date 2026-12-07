@@ -1,0 +1,22 @@
+# One capacity report: snapshot + post + commit + push.
+# Started by capacity-report.timer; run by hand with `systemctl start capacity-report`.
+[Unit]
+Description=Weekly miner capacity report for the blog
+After=network-online.target
+Wants=network-online.target
+# Starts after a node that is still starting; ordering only. WAIT_SYNC then waits for it to sync.
+After=main-lotus.service
+# Monday's daily runs fire at the same time; run after them instead of loading the node together.
+After=sector-spiegel@mainnet.service message-mix@mainnet.service fil-release@mainnet.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/dire-states/blog/blog
+# A Node 26 tarball unpacked to /opt/dire-states/node takes precedence over a system node.
+Environment=PATH=/opt/dire-states/node/bin:/usr/local/bin:/usr/bin:/bin
+# Minutes a run waits for its node to come up and sync, e.g. right after boot (lotus sync wait).
+Environment=WAIT_SYNC=180
+ExecStart=/usr/bin/env bash scripts/publish.sh
+Nice=10
+# Up to 3 h waiting for the node to sync, plus the run.
+TimeoutStartSec=3h30min

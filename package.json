@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "node build.mjs --drafts --serve",
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "report": "node reports/capacity.mjs"
   },
   "devDependencies": {
     "gray-matter": "^4.0.3",

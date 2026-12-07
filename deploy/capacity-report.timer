@@ -1,0 +1,12 @@
+[Unit]
+Description=Weekly miner capacity report, on Monday
+
+[Timer]
+# Monday at midnight UTC, the start of the week the issue covers, or at boot if the host was down
+# then. The service waits for the node to sync and runs after the daily mainnet runs.
+OnCalendar=Mon *-*-* 00:00:00 UTC
+Persistent=true
+Unit=capacity-report.service
+
+[Install]
+WantedBy=timers.target
