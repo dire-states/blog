@@ -516,10 +516,11 @@ const sizeName = (bytes) => `${bytes / 2 ** 30} GiB`
 function changeSection(f, prevDate, prevSnapshot) {
   const p = figures(prevSnapshot)
   const days = Math.round((Date.parse(f.date) - Date.parse(prevDate)) / 86400000)
-  const row = (name, before, now, format) => [name, format(before), format(now), signed(now - before, format)]
+  // A change in bytes is written with size(), so that a small one does not read as 0.0 PiB.
+  const row = (name, before, now, format) => [name, format(before), format(now), signed(now - before, format === pib ? size : format)]
   const delta = f.capacity - p.capacity
   const verb = delta > 0 ? 'grew' : delta < 0 ? 'shrank' : 'did not change'
-  const amount = delta === 0 ? '' : ` by ${pib(Math.abs(delta))} (${percent(Math.abs(delta) / p.capacity, 2)})`
+  const amount = delta === 0 ? '' : ` by ${size(Math.abs(delta))} (${percent(Math.abs(delta) / p.capacity, 2)})`
 
   const before = new Map(p.miners.map((m) => [m.id, m]))
   const now = new Set(f.miners.map((m) => m.id))
