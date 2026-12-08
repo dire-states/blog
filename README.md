@@ -66,6 +66,15 @@ it. Wording lives in the template in `reports/capacity.mjs`.
 `scripts/publish.sh` wraps the report for unattended use: it pulls, writes the issue with
 `--publish`, commits and pushes. `deploy/README.md` describes how to run it weekly on the node host.
 
+## Operator analysis
+
+`node reports/operators.mjs` groups the miners of the latest capacity snapshot by owner address and
+by the other links the chain records between them (shared keys, peer IDs, announced addresses), and
+reads the GLIF lending contracts that own some of them. It writes `data/operators/YYYY-MM-DD.json`
+and two charts to `posts/images/operators/`. The post that uses them,
+`posts/2026-12-08-who-runs-filecoins-miners.md`, is written by hand. Peer IDs and network addresses
+are compared only and never written out.
+
 ## How it works
 
 `build.mjs` scans `posts/`, renders each file with markdown-it, highlights code with Shiki, and

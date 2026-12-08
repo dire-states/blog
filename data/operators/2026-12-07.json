@@ -1,0 +1,7990 @@
+{
+ "network": "mainnet",
+ "capacitySnapshot": {
+  "date": "2026-12-07",
+  "height": 6610815
+ },
+ "linksReadAt": {
+  "height": 6613592,
+  "time": "2026-12-08T07:16:00.000Z"
+ },
+ "totalCapacity": 1264110614398107600,
+ "levels": [
+  {
+   "key": "miner",
+   "label": "Miner ID",
+   "short": "Miner ID",
+   "groups": 422,
+   "largest": 18117409005109250,
+   "half": 92,
+   "ninety": 252,
+   "top": [
+    {
+     "group": 1,
+     "miners": 1,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 18117409005109250,
+     "largestMiner": "f01518369"
+    },
+    {
+     "group": 2,
+     "miners": 1,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 15068600700239872,
+     "largestMiner": "f01889668"
+    },
+    {
+     "group": 3,
+     "miners": 1,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 14578081075298304,
+     "largestMiner": "f01936456"
+    },
+    {
+     "group": 4,
+     "miners": 1,
+     "owners": 1,
+     "agents": 1,
+     "capacity": 11499448517525504,
+     "largestMiner": "f01697248"
+    },
+    {
+     "group": 5,
+     "miners": 1,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 11260064220315648,
+     "largestMiner": "f01083914"
+    },
+    {
+     "group": 6,
+     "miners": 1,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 10381210832338944,
+     "largestMiner": "f03623016"
+    },
+    {
+     "group": 7,
+     "miners": 1,
+     "owners": 1,
+     "agents": 1,
+     "capacity": 9898284709576704,
+     "largestMiner": "f01083931"
+    },
+    {
+     "group": 8,
+     "miners": 1,
+     "owners": 1,
+     "agents": 1,
+     "capacity": 9582621793189888,
+     "largestMiner": "f03573579"
+    },
+    {
+     "group": 9,
+     "miners": 1,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 9573585181999104,
+     "largestMiner": "f01083499"
+    },
+    {
+     "group": 10,
+     "miners": 1,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 9571970274295808,
+     "largestMiner": "f01084949"
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner address",
+   "short": "Owner",
+   "groups": 258,
+   "largest": 109212772000071680,
+   "half": 19,
+   "ninety": 111,
+   "top": [
+    {
+     "group": 1,
+     "miners": 14,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 109212772000071680,
+     "largestMiner": "f01083499"
+    },
+    {
+     "group": 2,
+     "miners": 15,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 78571925554593800,
+     "largestMiner": "f03377778"
+    },
+    {
+     "group": 3,
+     "miners": 10,
+     "owners": 1,
+     "agents": 1,
+     "capacity": 76053803408818180,
+     "largestMiner": "f03573579"
+    },
+    {
+     "group": 4,
+     "miners": 11,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 49741528083464190,
+     "largestMiner": "f03649204"
+    },
+    {
+     "group": 5,
+     "miners": 16,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 40292531312787460,
+     "largestMiner": "f03402379"
+    },
+    {
+     "group": 6,
+     "miners": 6,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 26203354954727424,
+     "largestMiner": "f03601993"
+    },
+    {
+     "group": 7,
+     "miners": 3,
+     "owners": 1,
+     "agents": 1,
+     "capacity": 24304154776174590,
+     "largestMiner": "f03175111"
+    },
+    {
+     "group": 8,
+     "miners": 4,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 23772334745714690,
+     "largestMiner": "f01936456"
+    },
+    {
+     "group": 9,
+     "miners": 5,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 23260786960891904,
+     "largestMiner": "f03540153"
+    },
+    {
+     "group": 10,
+     "miners": 3,
+     "owners": 1,
+     "agents": 1,
+     "capacity": 22455257254592510,
+     "largestMiner": "f03499888"
+    }
+   ]
+  },
+  {
+   "key": "keys",
+   "label": "+ shared worker or control key",
+   "short": "+ keys",
+   "groups": 242,
+   "largest": 109212772000071680,
+   "half": 17,
+   "ninety": 105,
+   "top": [
+    {
+     "group": 1,
+     "miners": 14,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 109212772000071680,
+     "largestMiner": "f01083499"
+    },
+    {
+     "group": 2,
+     "miners": 15,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 78571925554593800,
+     "largestMiner": "f03377778"
+    },
+    {
+     "group": 3,
+     "miners": 11,
+     "owners": 2,
+     "agents": 1,
+     "capacity": 76063527214776320,
+     "largestMiner": "f03573579"
+    },
+    {
+     "group": 4,
+     "miners": 11,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 49741528083464190,
+     "largestMiner": "f03649204"
+    },
+    {
+     "group": 5,
+     "miners": 16,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 40292531312787460,
+     "largestMiner": "f03402379"
+    },
+    {
+     "group": 6,
+     "miners": 17,
+     "owners": 3,
+     "agents": 3,
+     "capacity": 35007213277806590,
+     "largestMiner": "f02889390"
+    },
+    {
+     "group": 7,
+     "miners": 10,
+     "owners": 2,
+     "agents": 0,
+     "capacity": 30104971965890560,
+     "largestMiner": "f03275917"
+    },
+    {
+     "group": 8,
+     "miners": 6,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 26203354954727424,
+     "largestMiner": "f03601993"
+    },
+    {
+     "group": 9,
+     "miners": 3,
+     "owners": 1,
+     "agents": 1,
+     "capacity": 24304154776174590,
+     "largestMiner": "f03175111"
+    },
+    {
+     "group": 10,
+     "miners": 4,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 23772334745714690,
+     "largestMiner": "f01936456"
+    }
+   ]
+  },
+  {
+   "key": "peer",
+   "label": "+ same peer ID",
+   "short": "+ peer ID",
+   "groups": 234,
+   "largest": 123856239657484290,
+   "half": 16,
+   "ninety": 101,
+   "top": [
+    {
+     "group": 1,
+     "miners": 17,
+     "owners": 2,
+     "agents": 1,
+     "capacity": 123856239657484290,
+     "largestMiner": "f01083931"
+    },
+    {
+     "group": 2,
+     "miners": 15,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 78571925554593800,
+     "largestMiner": "f03377778"
+    },
+    {
+     "group": 3,
+     "miners": 11,
+     "owners": 2,
+     "agents": 1,
+     "capacity": 76063527214776320,
+     "largestMiner": "f03573579"
+    },
+    {
+     "group": 4,
+     "miners": 11,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 49741528083464190,
+     "largestMiner": "f03649204"
+    },
+    {
+     "group": 5,
+     "miners": 15,
+     "owners": 4,
+     "agents": 0,
+     "capacity": 46851461769854980,
+     "largestMiner": "f03623016"
+    },
+    {
+     "group": 6,
+     "miners": 16,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 40292531312787460,
+     "largestMiner": "f03402379"
+    },
+    {
+     "group": 7,
+     "miners": 17,
+     "owners": 3,
+     "agents": 3,
+     "capacity": 35007213277806590,
+     "largestMiner": "f02889390"
+    },
+    {
+     "group": 8,
+     "miners": 6,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 26203354954727424,
+     "largestMiner": "f03601993"
+    },
+    {
+     "group": 9,
+     "miners": 3,
+     "owners": 1,
+     "agents": 1,
+     "capacity": 24304154776174590,
+     "largestMiner": "f03175111"
+    },
+    {
+     "group": 10,
+     "miners": 4,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 23772334745714690,
+     "largestMiner": "f01936456"
+    }
+   ]
+  },
+  {
+   "key": "net",
+   "label": "+ same announced public IP or DNS name",
+   "short": "+ address",
+   "groups": 165,
+   "largest": 174629899921784830,
+   "half": 6,
+   "ninety": 50,
+   "top": [
+    {
+     "group": 1,
+     "miners": 32,
+     "owners": 5,
+     "agents": 3,
+     "capacity": 174629899921784830,
+     "largestMiner": "f03573579"
+    },
+    {
+     "group": 2,
+     "miners": 50,
+     "owners": 10,
+     "agents": 0,
+     "capacity": 165598477051494400,
+     "largestMiner": "f03540153"
+    },
+    {
+     "group": 3,
+     "miners": 17,
+     "owners": 2,
+     "agents": 1,
+     "capacity": 123856239657484290,
+     "largestMiner": "f01083931"
+    },
+    {
+     "group": 4,
+     "miners": 15,
+     "owners": 7,
+     "agents": 0,
+     "capacity": 66094186566254590,
+     "largestMiner": "f01936456"
+    },
+    {
+     "group": 5,
+     "miners": 19,
+     "owners": 15,
+     "agents": 0,
+     "capacity": 63163713200324610,
+     "largestMiner": "f03623232"
+    },
+    {
+     "group": 6,
+     "miners": 11,
+     "owners": 1,
+     "agents": 0,
+     "capacity": 49741528083464190,
+     "largestMiner": "f03649204"
+    },
+    {
+     "group": 7,
+     "miners": 15,
+     "owners": 4,
+     "agents": 0,
+     "capacity": 46851461769854980,
+     "largestMiner": "f03623016"
+    },
+    {
+     "group": 8,
+     "miners": 18,
+     "owners": 4,
+     "agents": 3,
+     "capacity": 37112846764474370,
+     "largestMiner": "f02889390"
+    },
+    {
+     "group": 9,
+     "miners": 5,
+     "owners": 3,
+     "agents": 1,
+     "capacity": 28180001983561730,
+     "largestMiner": "f03175111"
+    },
+    {
+     "group": 10,
+     "miners": 6,
+     "owners": 2,
+     "agents": 1,
+     "capacity": 27901035267751936,
+     "largestMiner": "f02822222"
+    }
+   ]
+  }
+ ],
+ "checks": {
+  "minersAnnouncingAddress": 390,
+  "addressesSharedAcrossOwners": 51,
+  "mostOwnersOnOneAddress": 11,
+  "multisigsSharingSigner": 10,
+  "multisigsSharingSignerNotJoinedByKeys": 0,
+  "minersWithOtherBeneficiary": 6,
+  "beneficiariesLinkingOwners": 0
+ },
+ "glifPool": {
+  "agents": 250,
+  "totalAssets": 20028107.791199,
+  "totalBorrowed": 7679735.881557
+ },
+ "agents": [
+  {
+   "id": 244,
+   "borrowed": 2905113.917771,
+   "address": "f03684197",
+   "registeredMiners": 10,
+   "liveMiners": 10,
+   "capacity": 76053803408818180,
+   "movedAway": 0
+  },
+  {
+   "id": 186,
+   "borrowed": 769815.088124,
+   "address": "f03229866",
+   "registeredMiners": 3,
+   "liveMiners": 3,
+   "capacity": 24304154776174590,
+   "movedAway": 0
+  },
+  {
+   "id": 133,
+   "borrowed": 452576.022831,
+   "address": "f03048437",
+   "registeredMiners": 3,
+   "liveMiners": 3,
+   "capacity": 22455257254592510,
+   "movedAway": 0
+  },
+  {
+   "id": 221,
+   "borrowed": 733985.728858,
+   "address": "f03543085",
+   "registeredMiners": 5,
+   "liveMiners": 5,
+   "capacity": 19979981702561790,
+   "movedAway": 0
+  },
+  {
+   "id": 92,
+   "borrowed": 447042.776291,
+   "address": "f02950326",
+   "registeredMiners": 6,
+   "liveMiners": 5,
+   "capacity": 17728319327830016,
+   "movedAway": 0
+  },
+  {
+   "id": 75,
+   "borrowed": 494337.630709,
+   "address": "f02849294",
+   "registeredMiners": 6,
+   "liveMiners": 6,
+   "capacity": 16903960484904960,
+   "movedAway": 0
+  },
+  {
+   "id": 10,
+   "borrowed": 455738.867198,
+   "address": "f02225766",
+   "registeredMiners": 13,
+   "liveMiners": 3,
+   "capacity": 14643467657412608,
+   "movedAway": 0
+  },
+  {
+   "id": 149,
+   "borrowed": 228768.510514,
+   "address": "f03066523",
+   "registeredMiners": 6,
+   "liveMiners": 2,
+   "capacity": 14592443445936128,
+   "movedAway": 0
+  },
+  {
+   "id": 78,
+   "borrowed": 361758.169314,
+   "address": "f02857959",
+   "registeredMiners": 5,
+   "liveMiners": 5,
+   "capacity": 9633027529375744,
+   "movedAway": 0
+  },
+  {
+   "id": 189,
+   "borrowed": 0,
+   "address": "f03233419",
+   "registeredMiners": 2,
+   "liveMiners": 2,
+   "capacity": 8941297276551168,
+   "movedAway": 0
+  },
+  {
+   "id": 205,
+   "borrowed": 123061.396181,
+   "address": "f03261436",
+   "registeredMiners": 6,
+   "liveMiners": 6,
+   "capacity": 8470225263525888,
+   "movedAway": 0
+  },
+  {
+   "id": 232,
+   "borrowed": 154450.000214,
+   "address": "f03618942",
+   "registeredMiners": 1,
+   "liveMiners": 1,
+   "capacity": 5639085901217792,
+   "movedAway": 0
+  },
+  {
+   "id": 136,
+   "borrowed": 82230.821069,
+   "address": "f03053511",
+   "registeredMiners": 4,
+   "liveMiners": 1,
+   "capacity": 5131730004475904,
+   "movedAway": 0
+  },
+  {
+   "id": 235,
+   "borrowed": 110729.656427,
+   "address": "f03644092",
+   "registeredMiners": 2,
+   "liveMiners": 2,
+   "capacity": 4567062064136192,
+   "movedAway": 0
+  },
+  {
+   "id": 135,
+   "borrowed": 0,
+   "address": "f03053508",
+   "registeredMiners": 10,
+   "liveMiners": 3,
+   "capacity": 3887460798955520,
+   "movedAway": 0
+  },
+  {
+   "id": 212,
+   "borrowed": 27216.418491,
+   "address": "f03369888",
+   "registeredMiners": 1,
+   "liveMiners": 1,
+   "capacity": 2822102751117312,
+   "movedAway": 0
+  },
+  {
+   "id": 163,
+   "borrowed": 0,
+   "address": "f03096447",
+   "registeredMiners": 1,
+   "liveMiners": 1,
+   "capacity": 2360788903788544,
+   "movedAway": 0
+  },
+  {
+   "id": 228,
+   "borrowed": 59200,
+   "address": "f03609215",
+   "registeredMiners": 1,
+   "liveMiners": 1,
+   "capacity": 2266127824584704,
+   "movedAway": 0
+  },
+  {
+   "id": 234,
+   "borrowed": 53768.530759,
+   "address": "f03640295",
+   "registeredMiners": 1,
+   "liveMiners": 1,
+   "capacity": 2251628014993408,
+   "movedAway": 0
+  },
+  {
+   "id": 28,
+   "borrowed": 0,
+   "address": "f02361818",
+   "registeredMiners": 1,
+   "liveMiners": 1,
+   "capacity": 1649920276692992,
+   "movedAway": 0
+  },
+  {
+   "id": 233,
+   "borrowed": 30050.023508,
+   "address": "f03640119",
+   "registeredMiners": 1,
+   "liveMiners": 1,
+   "capacity": 1125831187365888,
+   "movedAway": 0
+  },
+  {
+   "id": 236,
+   "borrowed": 32000,
+   "address": "f03644810",
+   "registeredMiners": 1,
+   "liveMiners": 1,
+   "capacity": 953104782589952,
+   "movedAway": 0
+  },
+  {
+   "id": 185,
+   "borrowed": 0,
+   "address": "f03221540",
+   "registeredMiners": 4,
+   "liveMiners": 4,
+   "capacity": 815803268071424,
+   "movedAway": 0
+  },
+  {
+   "id": 195,
+   "borrowed": 11894.056519,
+   "address": "f03245412",
+   "registeredMiners": 6,
+   "liveMiners": 6,
+   "capacity": 403933084254208,
+   "movedAway": 0
+  },
+  {
+   "id": 169,
+   "borrowed": 0,
+   "address": "f03139985",
+   "registeredMiners": 1,
+   "liveMiners": 1,
+   "capacity": 103079215104,
+   "movedAway": 0
+  },
+  {
+   "id": 3,
+   "borrowed": 0,
+   "registeredMiners": 2,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 5,
+   "borrowed": 0,
+   "registeredMiners": 2,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 9,
+   "borrowed": 0.002639,
+   "registeredMiners": 8,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 11,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 19,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 20,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 23,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 24,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 33,
+   "borrowed": 0,
+   "registeredMiners": 5,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 34,
+   "borrowed": 0.000409,
+   "registeredMiners": 2,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 50,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 51,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 61,
+   "borrowed": 0,
+   "registeredMiners": 2,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 62,
+   "borrowed": 0,
+   "registeredMiners": 2,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 69,
+   "borrowed": 0,
+   "registeredMiners": 4,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 82,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 89,
+   "borrowed": 0,
+   "registeredMiners": 2,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 93,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 96,
+   "borrowed": 0.098809,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 97,
+   "borrowed": 0.000008,
+   "registeredMiners": 4,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 99,
+   "borrowed": 0,
+   "registeredMiners": 2,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 105,
+   "borrowed": 0,
+   "registeredMiners": 4,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 107,
+   "borrowed": 0.133561,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 108,
+   "borrowed": 24113.080918,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 109,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 113,
+   "borrowed": 0,
+   "registeredMiners": 5,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 117,
+   "borrowed": 24144.128789,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 118,
+   "borrowed": 24153.111953,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 119,
+   "borrowed": 24074.45671,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 120,
+   "borrowed": 24140.026053,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 121,
+   "borrowed": 644.001897,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 122,
+   "borrowed": 655,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 123,
+   "borrowed": 645,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 124,
+   "borrowed": 644,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 125,
+   "borrowed": 622,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 126,
+   "borrowed": 4081,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 127,
+   "borrowed": 4054,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 128,
+   "borrowed": 4845,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 129,
+   "borrowed": 4161,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 130,
+   "borrowed": 4989.931979,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 141,
+   "borrowed": 0,
+   "registeredMiners": 2,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 148,
+   "borrowed": 28.297485,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 150,
+   "borrowed": 0,
+   "registeredMiners": 13,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 153,
+   "borrowed": 0.000028,
+   "registeredMiners": 0,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 154,
+   "borrowed": 0,
+   "registeredMiners": 7,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 159,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 160,
+   "borrowed": 0.004606,
+   "registeredMiners": 2,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 165,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 170,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 179,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 180,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 183,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 187,
+   "borrowed": 0.000005,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 188,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 193,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 202,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 211,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 216,
+   "borrowed": 0.000914,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 219,
+   "borrowed": 0,
+   "registeredMiners": 2,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 220,
+   "borrowed": 0.000001,
+   "registeredMiners": 5,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 229,
+   "borrowed": 0,
+   "registeredMiners": 1,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  },
+  {
+   "id": 237,
+   "borrowed": 3.99,
+   "registeredMiners": 0,
+   "liveMiners": 0,
+   "capacity": 0,
+   "movedAway": 0
+  }
+ ],
+ "owners": [
+  {
+   "address": "f03338164",
+   "miners": 14,
+   "capacity": 109212772000071680,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03747931",
+   "miners": 15,
+   "capacity": 78571925554593800,
+   "type": "wallet"
+  },
+  {
+   "address": "f03684197",
+   "miners": 10,
+   "capacity": 76053803408818180,
+   "type": "contract",
+   "agent": 244
+  },
+  {
+   "address": "f03650877",
+   "miners": 11,
+   "capacity": 49741528083464190,
+   "type": "wallet"
+  },
+  {
+   "address": "f03651979",
+   "miners": 16,
+   "capacity": 40292531312787460,
+   "type": "wallet"
+  },
+  {
+   "address": "f03742980",
+   "miners": 6,
+   "capacity": 26203354954727424,
+   "type": "wallet"
+  },
+  {
+   "address": "f03229866",
+   "miners": 3,
+   "capacity": 24304154776174590,
+   "type": "contract",
+   "agent": 186
+  },
+  {
+   "address": "f01620757",
+   "miners": 4,
+   "capacity": 23772334745714690,
+   "type": "wallet"
+  },
+  {
+   "address": "f03777919",
+   "miners": 5,
+   "capacity": 23260786960891904,
+   "type": "wallet"
+  },
+  {
+   "address": "f03048437",
+   "miners": 3,
+   "capacity": 22455257254592510,
+   "type": "contract",
+   "agent": 133
+  },
+  {
+   "address": "f03736147",
+   "miners": 5,
+   "capacity": 20437619057885184,
+   "type": "wallet"
+  },
+  {
+   "address": "f03543085",
+   "miners": 5,
+   "capacity": 19979981702561790,
+   "type": "contract",
+   "agent": 221
+  },
+  {
+   "address": "f03278453",
+   "miners": 5,
+   "capacity": 18119470589411330,
+   "type": "wallet"
+  },
+  {
+   "address": "f01829322",
+   "miners": 1,
+   "capacity": 18117409005109250,
+   "type": "wallet"
+  },
+  {
+   "address": "f02950326",
+   "miners": 5,
+   "capacity": 17728319327830016,
+   "type": "contract",
+   "agent": 92
+  },
+  {
+   "address": "f01986938",
+   "miners": 8,
+   "capacity": 17697979678851072,
+   "type": "wallet"
+  },
+  {
+   "address": "f03675535",
+   "miners": 5,
+   "capacity": 17638468611997696,
+   "type": "wallet"
+  },
+  {
+   "address": "f03795140",
+   "miners": 5,
+   "capacity": 17423926405627904,
+   "type": "wallet"
+  },
+  {
+   "address": "f02849294",
+   "miners": 6,
+   "capacity": 16903960484904960,
+   "type": "contract",
+   "agent": 75
+  },
+  {
+   "address": "f03737061",
+   "miners": 6,
+   "capacity": 16684951512547328,
+   "type": "wallet"
+  },
+  {
+   "address": "f03632590",
+   "miners": 4,
+   "capacity": 16592592535814144,
+   "type": "wallet"
+  },
+  {
+   "address": "f01893240",
+   "miners": 1,
+   "capacity": 15068600700239872,
+   "type": "wallet"
+  },
+  {
+   "address": "f02225766",
+   "miners": 3,
+   "capacity": 14643467657412608,
+   "type": "contract",
+   "agent": 10
+  },
+  {
+   "address": "f03066523",
+   "miners": 2,
+   "capacity": 14592443445936128,
+   "type": "contract",
+   "agent": 149
+  },
+  {
+   "address": "f01981747",
+   "miners": 4,
+   "capacity": 13231522928656384,
+   "type": "wallet"
+  },
+  {
+   "address": "f03159427",
+   "miners": 2,
+   "capacity": 13214824095809536,
+   "type": "wallet"
+  },
+  {
+   "address": "f03200943",
+   "miners": 5,
+   "capacity": 11985501376479232,
+   "type": "wallet"
+  },
+  {
+   "address": "f01916370",
+   "miners": 1,
+   "capacity": 11260064220315648,
+   "type": "multisig",
+   "signers": 2,
+   "threshold": 2
+  },
+  {
+   "address": "f02951814",
+   "miners": 3,
+   "capacity": 11150765892567040,
+   "type": "multisig",
+   "signers": 4,
+   "threshold": 2
+  },
+  {
+   "address": "f03532297",
+   "miners": 2,
+   "capacity": 10193022545297408,
+   "type": "wallet"
+  },
+  {
+   "address": "f02857959",
+   "miners": 5,
+   "capacity": 9633027529375744,
+   "type": "contract",
+   "agent": 78
+  },
+  {
+   "address": "f03233419",
+   "miners": 2,
+   "capacity": 8941297276551168,
+   "type": "contract",
+   "agent": 189
+  },
+  {
+   "address": "f03261436",
+   "miners": 6,
+   "capacity": 8470225263525888,
+   "type": "contract",
+   "agent": 205
+  },
+  {
+   "address": "f02951819",
+   "miners": 2,
+   "capacity": 7983244691636224,
+   "type": "multisig",
+   "signers": 4,
+   "threshold": 2
+  },
+  {
+   "address": "f03082653",
+   "miners": 1,
+   "capacity": 7921053565190144,
+   "type": "multisig",
+   "signers": 4,
+   "threshold": 2
+  },
+  {
+   "address": "f02247755",
+   "miners": 1,
+   "capacity": 7791242473635840,
+   "type": "wallet"
+  },
+  {
+   "address": "f03653941",
+   "miners": 3,
+   "capacity": 7619134544150528,
+   "type": "wallet"
+  },
+  {
+   "address": "f03358826",
+   "miners": 1,
+   "capacity": 7480046323236864,
+   "type": "wallet"
+  },
+  {
+   "address": "f03741872",
+   "miners": 1,
+   "capacity": 7238016326172672,
+   "type": "wallet"
+  },
+  {
+   "address": "f03728578",
+   "miners": 1,
+   "capacity": 6679189541355520,
+   "type": "wallet"
+  },
+  {
+   "address": "f03055051",
+   "miners": 1,
+   "capacity": 6111497944039424,
+   "type": "wallet"
+  },
+  {
+   "address": "f03618942",
+   "miners": 1,
+   "capacity": 5639085901217792,
+   "type": "contract",
+   "agent": 232
+  },
+  {
+   "address": "f03055056",
+   "miners": 1,
+   "capacity": 5597270099623936,
+   "type": "wallet"
+  },
+  {
+   "address": "f03055054",
+   "miners": 1,
+   "capacity": 5596033149042688,
+   "type": "wallet"
+  },
+  {
+   "address": "f03550521",
+   "miners": 2,
+   "capacity": 5313011984105472,
+   "type": "wallet"
+  },
+  {
+   "address": "f03123631",
+   "miners": 1,
+   "capacity": 5294251566956544,
+   "type": "wallet"
+  },
+  {
+   "address": "f03149287",
+   "miners": 1,
+   "capacity": 5247213085130752,
+   "type": "wallet"
+  },
+  {
+   "address": "f03053511",
+   "miners": 1,
+   "capacity": 5131730004475904,
+   "type": "contract",
+   "agent": 136
+  },
+  {
+   "address": "f03321657",
+   "miners": 1,
+   "capacity": 5011745798094848,
+   "type": "wallet"
+  },
+  {
+   "address": "f03321648",
+   "miners": 1,
+   "capacity": 5011196042280960,
+   "type": "wallet"
+  },
+  {
+   "address": "f02951816",
+   "miners": 1,
+   "capacity": 4959587715252224,
+   "type": "multisig",
+   "signers": 4,
+   "threshold": 2
+  },
+  {
+   "address": "f03636147",
+   "miners": 1,
+   "capacity": 4605648050323456,
+   "type": "contract"
+  },
+  {
+   "address": "f03644092",
+   "miners": 2,
+   "capacity": 4567062064136192,
+   "type": "contract",
+   "agent": 235
+  },
+  {
+   "address": "f03616111",
+   "miners": 1,
+   "capacity": 4541704577220608,
+   "type": "wallet"
+  },
+  {
+   "address": "f03616113",
+   "miners": 1,
+   "capacity": 4500816488562688,
+   "type": "wallet"
+  },
+  {
+   "address": "f03605750",
+   "miners": 2,
+   "capacity": 4477176988565504,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03654725",
+   "miners": 1,
+   "capacity": 4455736511823872,
+   "type": "wallet"
+  },
+  {
+   "address": "f03283594",
+   "miners": 1,
+   "capacity": 4369218690613248,
+   "type": "wallet"
+  },
+  {
+   "address": "f03253678",
+   "miners": 1,
+   "capacity": 4261363471876096,
+   "type": "wallet"
+  },
+  {
+   "address": "f03154069",
+   "miners": 1,
+   "capacity": 4105404619423744,
+   "type": "wallet"
+  },
+  {
+   "address": "f03321641",
+   "miners": 1,
+   "capacity": 4075786524950528,
+   "type": "wallet"
+  },
+  {
+   "address": "f03623449",
+   "miners": 1,
+   "capacity": 4031943498792960,
+   "type": "wallet"
+  },
+  {
+   "address": "f03326109",
+   "miners": 1,
+   "capacity": 4013389240074240,
+   "type": "wallet"
+  },
+  {
+   "address": "f03721365",
+   "miners": 1,
+   "capacity": 3971504719003648,
+   "type": "wallet"
+  },
+  {
+   "address": "f03558712",
+   "miners": 1,
+   "capacity": 3959410091098112,
+   "type": "wallet"
+  },
+  {
+   "address": "f02879787",
+   "miners": 1,
+   "capacity": 3925703187759104,
+   "type": "wallet"
+  },
+  {
+   "address": "f03736923",
+   "miners": 1,
+   "capacity": 3925462669590528,
+   "type": "wallet"
+  },
+  {
+   "address": "f03085528",
+   "miners": 2,
+   "capacity": 3923950841102336,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03053508",
+   "miners": 3,
+   "capacity": 3887460798955520,
+   "type": "contract",
+   "agent": 135
+  },
+  {
+   "address": "f03611720",
+   "miners": 1,
+   "capacity": 3887220280786944,
+   "type": "wallet"
+  },
+  {
+   "address": "f03721342",
+   "miners": 1,
+   "capacity": 3886704884711424,
+   "type": "wallet"
+  },
+  {
+   "address": "f03721364",
+   "miners": 1,
+   "capacity": 3877874431950848,
+   "type": "wallet"
+  },
+  {
+   "address": "f02088713",
+   "miners": 2,
+   "capacity": 3768679183417344,
+   "type": "multisig",
+   "signers": 5,
+   "threshold": 2
+  },
+  {
+   "address": "f03321633",
+   "miners": 1,
+   "capacity": 3760295407255552,
+   "type": "wallet"
+  },
+  {
+   "address": "f03743422",
+   "miners": 1,
+   "capacity": 3752461386907648,
+   "type": "wallet"
+  },
+  {
+   "address": "f03663773",
+   "miners": 1,
+   "capacity": 3622959532998656,
+   "type": "wallet"
+  },
+  {
+   "address": "f03516064",
+   "miners": 1,
+   "capacity": 3584579705241600,
+   "type": "wallet"
+  },
+  {
+   "address": "f03321637",
+   "miners": 1,
+   "capacity": 3557160634023936,
+   "type": "wallet"
+  },
+  {
+   "address": "f03644272",
+   "miners": 1,
+   "capacity": 3547883504664576,
+   "type": "wallet"
+  },
+  {
+   "address": "f03516055",
+   "miners": 1,
+   "capacity": 3536579150741504,
+   "type": "wallet"
+  },
+  {
+   "address": "f03663781",
+   "miners": 1,
+   "capacity": 3532799579521024,
+   "type": "wallet"
+  },
+  {
+   "address": "f03645046",
+   "miners": 1,
+   "capacity": 3474284945080320,
+   "type": "wallet"
+  },
+  {
+   "address": "f03736922",
+   "miners": 1,
+   "capacity": 3469165344063488,
+   "type": "wallet"
+  },
+  {
+   "address": "f03618775",
+   "miners": 1,
+   "capacity": 3450473646391296,
+   "type": "wallet"
+  },
+  {
+   "address": "f03684336",
+   "miners": 1,
+   "capacity": 3380070542475264,
+   "type": "wallet"
+  },
+  {
+   "address": "f03702506",
+   "miners": 1,
+   "capacity": 3364265062825984,
+   "type": "wallet"
+  },
+  {
+   "address": "f03684349",
+   "miners": 1,
+   "capacity": 3361756801925120,
+   "type": "wallet"
+  },
+  {
+   "address": "f03684337",
+   "miners": 1,
+   "capacity": 3359179821547520,
+   "type": "wallet"
+  },
+  {
+   "address": "f03702501",
+   "miners": 1,
+   "capacity": 3354541256867840,
+   "type": "wallet"
+  },
+  {
+   "address": "f03618774",
+   "miners": 1,
+   "capacity": 3349765253234688,
+   "type": "wallet"
+  },
+  {
+   "address": "f03618777",
+   "miners": 1,
+   "capacity": 3331210994515968,
+   "type": "wallet"
+  },
+  {
+   "address": "f03716789",
+   "miners": 1,
+   "capacity": 3285375103533056,
+   "type": "wallet"
+  },
+  {
+   "address": "f03618776",
+   "miners": 1,
+   "capacity": 3267679838273536,
+   "type": "wallet"
+  },
+  {
+   "address": "f03646520",
+   "miners": 1,
+   "capacity": 3265412095541248,
+   "type": "wallet"
+  },
+  {
+   "address": "f03733453",
+   "miners": 1,
+   "capacity": 3255516490891264,
+   "type": "wallet"
+  },
+  {
+   "address": "f03646517",
+   "miners": 1,
+   "capacity": 3195799265607680,
+   "type": "wallet"
+  },
+  {
+   "address": "f03669997",
+   "miners": 1,
+   "capacity": 3157453797588992,
+   "type": "contract"
+  },
+  {
+   "address": "f03646519",
+   "miners": 1,
+   "capacity": 3143744261980160,
+   "type": "wallet"
+  },
+  {
+   "address": "f03733452",
+   "miners": 1,
+   "capacity": 3040561967661056,
+   "type": "wallet"
+  },
+  {
+   "address": "f03646518",
+   "miners": 1,
+   "capacity": 3029807369551872,
+   "type": "wallet"
+  },
+  {
+   "address": "f01769572",
+   "miners": 1,
+   "capacity": 2992217815777280,
+   "type": "wallet"
+  },
+  {
+   "address": "f03743421",
+   "miners": 1,
+   "capacity": 2897488017096704,
+   "type": "wallet"
+  },
+  {
+   "address": "f03253688",
+   "miners": 1,
+   "capacity": 2859657945153536,
+   "type": "wallet"
+  },
+  {
+   "address": "f02204792",
+   "miners": 1,
+   "capacity": 2838526706057216,
+   "type": "multisig",
+   "signers": 2,
+   "threshold": 2
+  },
+  {
+   "address": "f02204804",
+   "miners": 1,
+   "capacity": 2838080029458432,
+   "type": "multisig",
+   "signers": 2,
+   "threshold": 2
+  },
+  {
+   "address": "f02204810",
+   "miners": 1,
+   "capacity": 2837702072336384,
+   "type": "multisig",
+   "signers": 2,
+   "threshold": 2
+  },
+  {
+   "address": "f02204808",
+   "miners": 1,
+   "capacity": 2836774359400448,
+   "type": "multisig",
+   "signers": 2,
+   "threshold": 2
+  },
+  {
+   "address": "f03369888",
+   "miners": 1,
+   "capacity": 2822102751117312,
+   "type": "contract",
+   "agent": 212
+  },
+  {
+   "address": "f02090097",
+   "miners": 1,
+   "capacity": 2821896592687104,
+   "type": "wallet"
+  },
+  {
+   "address": "f02090096",
+   "miners": 1,
+   "capacity": 2768501559263232,
+   "type": "wallet"
+  },
+  {
+   "address": "f02948506",
+   "miners": 1,
+   "capacity": 2756132053450752,
+   "type": "wallet"
+  },
+  {
+   "address": "f02090090",
+   "miners": 1,
+   "capacity": 2699301046190080,
+   "type": "wallet"
+  },
+  {
+   "address": "f02090087",
+   "miners": 1,
+   "capacity": 2681262183546880,
+   "type": "wallet"
+  },
+  {
+   "address": "f02090080",
+   "miners": 1,
+   "capacity": 2636800682098688,
+   "type": "wallet"
+  },
+  {
+   "address": "f03056535",
+   "miners": 1,
+   "capacity": 2567565809287168,
+   "type": "wallet"
+  },
+  {
+   "address": "f03338222",
+   "miners": 1,
+   "capacity": 2555058864521216,
+   "type": "wallet"
+  },
+  {
+   "address": "f03096447",
+   "miners": 1,
+   "capacity": 2360788903788544,
+   "type": "contract",
+   "agent": 163
+  },
+  {
+   "address": "f03616112",
+   "miners": 1,
+   "capacity": 2347354246086656,
+   "type": "wallet"
+  },
+  {
+   "address": "f03609215",
+   "miners": 1,
+   "capacity": 2266127824584704,
+   "type": "contract",
+   "agent": 228
+  },
+  {
+   "address": "f03640295",
+   "miners": 1,
+   "capacity": 2251628014993408,
+   "type": "contract",
+   "agent": 234
+  },
+  {
+   "address": "f01104653",
+   "miners": 1,
+   "capacity": 2191876429971456,
+   "type": "wallet"
+  },
+  {
+   "address": "f03616110",
+   "miners": 1,
+   "capacity": 2105736565882880,
+   "type": "wallet"
+  },
+  {
+   "address": "f02169154",
+   "miners": 1,
+   "capacity": 2105633486667776,
+   "type": "wallet"
+  },
+  {
+   "address": "f03757668",
+   "miners": 1,
+   "capacity": 2006608720691200,
+   "type": "wallet"
+  },
+  {
+   "address": "f03757667",
+   "miners": 1,
+   "capacity": 2006608720691200,
+   "type": "wallet"
+  },
+  {
+   "address": "f03231794",
+   "miners": 1,
+   "capacity": 1998568541913088,
+   "type": "wallet"
+  },
+  {
+   "address": "f03670005",
+   "miners": 1,
+   "capacity": 1974070048456704,
+   "type": "wallet"
+  },
+  {
+   "address": "f03481439",
+   "miners": 1,
+   "capacity": 1942287290466304,
+   "type": "wallet"
+  },
+  {
+   "address": "f03524244",
+   "miners": 1,
+   "capacity": 1940638023024640,
+   "type": "wallet"
+  },
+  {
+   "address": "f03524241",
+   "miners": 1,
+   "capacity": 1934281471426560,
+   "type": "wallet"
+  },
+  {
+   "address": "f03481351",
+   "miners": 1,
+   "capacity": 1933559916920832,
+   "type": "wallet"
+  },
+  {
+   "address": "f03713827",
+   "miners": 1,
+   "capacity": 1677304988172288,
+   "type": "wallet"
+  },
+  {
+   "address": "f03713824",
+   "miners": 1,
+   "capacity": 1677304988172288,
+   "type": "wallet"
+  },
+  {
+   "address": "f02361818",
+   "miners": 1,
+   "capacity": 1649920276692992,
+   "type": "contract",
+   "agent": 28
+  },
+  {
+   "address": "f01675372",
+   "miners": 1,
+   "capacity": 1617415964196864,
+   "type": "wallet"
+  },
+  {
+   "address": "f03558700",
+   "miners": 1,
+   "capacity": 1551857583390720,
+   "type": "wallet"
+  },
+  {
+   "address": "f03496249",
+   "miners": 1,
+   "capacity": 1464927445319680,
+   "type": "wallet"
+  },
+  {
+   "address": "f03526655",
+   "miners": 1,
+   "capacity": 1435068832677888,
+   "type": "wallet"
+  },
+  {
+   "address": "f03550418",
+   "miners": 1,
+   "capacity": 1411223174250496,
+   "type": "wallet"
+  },
+  {
+   "address": "f03500010",
+   "miners": 1,
+   "capacity": 1401705526722560,
+   "type": "wallet"
+  },
+  {
+   "address": "f03674164",
+   "miners": 1,
+   "capacity": 1376897795620864,
+   "type": "wallet"
+  },
+  {
+   "address": "f03620516",
+   "miners": 1,
+   "capacity": 1371778194604032,
+   "type": "wallet"
+  },
+  {
+   "address": "f03620519",
+   "miners": 1,
+   "capacity": 1370884841406464,
+   "type": "wallet"
+  },
+  {
+   "address": "f03154452",
+   "miners": 1,
+   "capacity": 1367929903906816,
+   "type": "wallet"
+  },
+  {
+   "address": "f0765468",
+   "miners": 1,
+   "capacity": 1261071117582336,
+   "type": "wallet"
+  },
+  {
+   "address": "f01866846",
+   "miners": 1,
+   "capacity": 1259181331972096,
+   "type": "wallet"
+  },
+  {
+   "address": "f03853985",
+   "miners": 1,
+   "capacity": 1239630640840704,
+   "type": "wallet"
+  },
+  {
+   "address": "f03170669",
+   "miners": 1,
+   "capacity": 1220217388662784,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03743420",
+   "miners": 1,
+   "capacity": 1187232039829504,
+   "type": "wallet"
+  },
+  {
+   "address": "f02001484",
+   "miners": 1,
+   "capacity": 1183349389393920,
+   "type": "wallet"
+  },
+  {
+   "address": "f02966203",
+   "miners": 1,
+   "capacity": 1141739746230272,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f0514025",
+   "miners": 1,
+   "capacity": 1135864230969344,
+   "type": "wallet"
+  },
+  {
+   "address": "f02092938",
+   "miners": 1,
+   "capacity": 1135726792015872,
+   "type": "wallet"
+  },
+  {
+   "address": "f02006105",
+   "miners": 1,
+   "capacity": 1129061002772480,
+   "type": "wallet"
+  },
+  {
+   "address": "f01935330",
+   "miners": 1,
+   "capacity": 1127652253499392,
+   "type": "wallet"
+  },
+  {
+   "address": "f03097413",
+   "miners": 1,
+   "capacity": 1126552741871616,
+   "type": "wallet"
+  },
+  {
+   "address": "f02006331",
+   "miners": 1,
+   "capacity": 1126312223703040,
+   "type": "wallet"
+  },
+  {
+   "address": "f03640119",
+   "miners": 1,
+   "capacity": 1125831187365888,
+   "type": "contract",
+   "agent": 233
+  },
+  {
+   "address": "f03829029",
+   "miners": 1,
+   "capacity": 1125487589982208,
+   "type": "wallet"
+  },
+  {
+   "address": "f02639820",
+   "miners": 1,
+   "capacity": 1104699948269568,
+   "type": "wallet"
+  },
+  {
+   "address": "f03743446",
+   "miners": 1,
+   "capacity": 1102707083444224,
+   "type": "wallet"
+  },
+  {
+   "address": "f02185142",
+   "miners": 1,
+   "capacity": 1100473700450304,
+   "type": "wallet"
+  },
+  {
+   "address": "f01656153",
+   "miners": 1,
+   "capacity": 1100095743328256,
+   "type": "wallet"
+  },
+  {
+   "address": "f01729330",
+   "miners": 1,
+   "capacity": 1099614706991104,
+   "type": "wallet"
+  },
+  {
+   "address": "f03806479",
+   "miners": 1,
+   "capacity": 1099511627776000,
+   "type": "wallet"
+  },
+  {
+   "address": "f03743447",
+   "miners": 1,
+   "capacity": 1093326874869760,
+   "type": "wallet"
+  },
+  {
+   "address": "f02132458",
+   "miners": 1,
+   "capacity": 1085767732428800,
+   "type": "multisig",
+   "signers": 2,
+   "threshold": 2
+  },
+  {
+   "address": "f03743419",
+   "miners": 1,
+   "capacity": 1082812794929152,
+   "type": "wallet"
+  },
+  {
+   "address": "f03743412",
+   "miners": 1,
+   "capacity": 1080991728795648,
+   "type": "wallet"
+  },
+  {
+   "address": "f02000215",
+   "miners": 1,
+   "capacity": 1068106826907648,
+   "type": "wallet"
+  },
+  {
+   "address": "f03154077",
+   "miners": 1,
+   "capacity": 1055634241880064,
+   "type": "wallet"
+  },
+  {
+   "address": "f02823496",
+   "miners": 1,
+   "capacity": 1007668047118336,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f02823481",
+   "miners": 1,
+   "capacity": 1004025914851328,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03705817",
+   "miners": 1,
+   "capacity": 996638571102208,
+   "type": "wallet"
+  },
+  {
+   "address": "f02823469",
+   "miners": 1,
+   "capacity": 993958511509504,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f02823487",
+   "miners": 1,
+   "capacity": 991587689562112,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f02823491",
+   "miners": 1,
+   "capacity": 984853180841984,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03644810",
+   "miners": 1,
+   "capacity": 953104782589952,
+   "type": "contract",
+   "agent": 236
+  },
+  {
+   "address": "f02006079",
+   "miners": 1,
+   "capacity": 886343810940928,
+   "type": "wallet"
+  },
+  {
+   "address": "f03087021",
+   "miners": 1,
+   "capacity": 820270034059264,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03221540",
+   "miners": 4,
+   "capacity": 815803268071424,
+   "type": "contract",
+   "agent": 185
+  },
+  {
+   "address": "f01881190",
+   "miners": 1,
+   "capacity": 811989337112576,
+   "type": "wallet"
+  },
+  {
+   "address": "f03511510",
+   "miners": 1,
+   "capacity": 799551111823360,
+   "type": "wallet"
+  },
+  {
+   "address": "f01835293",
+   "miners": 1,
+   "capacity": 719767799332864,
+   "type": "wallet"
+  },
+  {
+   "address": "f03516281",
+   "miners": 1,
+   "capacity": 655308930154496,
+   "type": "wallet"
+  },
+  {
+   "address": "f02095373",
+   "miners": 1,
+   "capacity": 599680513736704,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03219561",
+   "miners": 1,
+   "capacity": 581607291355136,
+   "type": "wallet"
+  },
+  {
+   "address": "f03500061",
+   "miners": 1,
+   "capacity": 561781722316800,
+   "type": "wallet"
+  },
+  {
+   "address": "f02235672",
+   "miners": 1,
+   "capacity": 557899071881216,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03728581",
+   "miners": 1,
+   "capacity": 552745111126016,
+   "type": "wallet"
+  },
+  {
+   "address": "f03242012",
+   "miners": 1,
+   "capacity": 546594717958144,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03537872",
+   "miners": 1,
+   "capacity": 543674140196864,
+   "type": "wallet"
+  },
+  {
+   "address": "f01286145",
+   "miners": 1,
+   "capacity": 531888749936640,
+   "type": "wallet"
+  },
+  {
+   "address": "f03154078",
+   "miners": 1,
+   "capacity": 530823598047232,
+   "type": "wallet"
+  },
+  {
+   "address": "f02823511",
+   "miners": 1,
+   "capacity": 515396075520000,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f02860537",
+   "miners": 1,
+   "capacity": 508386688892928,
+   "type": "wallet"
+  },
+  {
+   "address": "f02810860",
+   "miners": 1,
+   "capacity": 478184478867456,
+   "type": "wallet"
+  },
+  {
+   "address": "f02182199",
+   "miners": 1,
+   "capacity": 473099237588992,
+   "type": "wallet"
+  },
+  {
+   "address": "f03513636",
+   "miners": 1,
+   "capacity": 443274984685568,
+   "type": "wallet"
+  },
+  {
+   "address": "f02860534",
+   "miners": 1,
+   "capacity": 440148248494080,
+   "type": "wallet"
+  },
+  {
+   "address": "f03678285",
+   "miners": 1,
+   "capacity": 404688998498304,
+   "type": "wallet"
+  },
+  {
+   "address": "f0128052",
+   "miners": 1,
+   "capacity": 404620279021568,
+   "type": "wallet"
+  },
+  {
+   "address": "f03245412",
+   "miners": 6,
+   "capacity": 403933084254208,
+   "type": "contract",
+   "agent": 195
+  },
+  {
+   "address": "f02029135",
+   "miners": 1,
+   "capacity": 402593054457856,
+   "type": "wallet"
+  },
+  {
+   "address": "f03516932",
+   "miners": 1,
+   "capacity": 384348033384448,
+   "type": "wallet"
+  },
+  {
+   "address": "f0130908",
+   "miners": 1,
+   "capacity": 372528283385856,
+   "type": "wallet"
+  },
+  {
+   "address": "f02092463",
+   "miners": 1,
+   "capacity": 365450177282048,
+   "type": "wallet"
+  },
+  {
+   "address": "f01346702",
+   "miners": 1,
+   "capacity": 358853107515392,
+   "type": "wallet"
+  },
+  {
+   "address": "f01390486",
+   "miners": 1,
+   "capacity": 347548753592320,
+   "type": "wallet"
+  },
+  {
+   "address": "f02912935",
+   "miners": 1,
+   "capacity": 334217175105536,
+   "type": "wallet"
+  },
+  {
+   "address": "f0447893",
+   "miners": 1,
+   "capacity": 330952999960576,
+   "type": "wallet"
+  },
+  {
+   "address": "f01627765",
+   "miners": 1,
+   "capacity": 319305048653824,
+   "type": "wallet"
+  },
+  {
+   "address": "f03162635",
+   "miners": 1,
+   "capacity": 299410760138752,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f01706069",
+   "miners": 1,
+   "capacity": 290408508686336,
+   "type": "wallet"
+  },
+  {
+   "address": "f01879088",
+   "miners": 1,
+   "capacity": 273194279763968,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f095930",
+   "miners": 1,
+   "capacity": 273159920025600,
+   "type": "wallet"
+  },
+  {
+   "address": "f01662604",
+   "miners": 1,
+   "capacity": 270892177293312,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f02823509",
+   "miners": 1,
+   "capacity": 269414708543488,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f01662596",
+   "miners": 1,
+   "capacity": 263917150404608,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f01945965",
+   "miners": 1,
+   "capacity": 230794362617856,
+   "type": "wallet"
+  },
+  {
+   "address": "f0396546",
+   "miners": 1,
+   "capacity": 208941569015808,
+   "type": "wallet"
+  },
+  {
+   "address": "f0860777",
+   "miners": 1,
+   "capacity": 208288733986816,
+   "type": "wallet"
+  },
+  {
+   "address": "f0691330",
+   "miners": 1,
+   "capacity": 208220014510080,
+   "type": "wallet"
+  },
+  {
+   "address": "f02233637",
+   "miners": 1,
+   "capacity": 205368156225536,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03154076",
+   "miners": 1,
+   "capacity": 204784040673280,
+   "type": "wallet"
+  },
+  {
+   "address": "f01254234",
+   "miners": 1,
+   "capacity": 198530568290304,
+   "type": "wallet"
+  },
+  {
+   "address": "f03154079",
+   "miners": 1,
+   "capacity": 187466732535808,
+   "type": "wallet"
+  },
+  {
+   "address": "f01965761",
+   "miners": 1,
+   "capacity": 185302069018624,
+   "type": "wallet"
+  },
+  {
+   "address": "f02233642",
+   "miners": 1,
+   "capacity": 185233349541888,
+   "type": "multisig",
+   "signers": 3,
+   "threshold": 2
+  },
+  {
+   "address": "f03706309",
+   "miners": 1,
+   "capacity": 177983444746240,
+   "type": "wallet"
+  },
+  {
+   "address": "f01965776",
+   "miners": 1,
+   "capacity": 174925428031488,
+   "type": "wallet"
+  },
+  {
+   "address": "f02247751",
+   "miners": 1,
+   "capacity": 165785737625600,
+   "type": "wallet"
+  },
+  {
+   "address": "f03629389",
+   "miners": 1,
+   "capacity": 153897268150272,
+   "type": "wallet"
+  },
+  {
+   "address": "f03383788",
+   "miners": 1,
+   "capacity": 139019501436928,
+   "type": "wallet"
+  },
+  {
+   "address": "f01121418",
+   "miners": 1,
+   "capacity": 129811091554304,
+   "type": "wallet"
+  },
+  {
+   "address": "f03500020",
+   "miners": 1,
+   "capacity": 114589727457280,
+   "type": "wallet"
+  },
+  {
+   "address": "f03713286",
+   "miners": 1,
+   "capacity": 112253265248256,
+   "type": "wallet"
+  },
+  {
+   "address": "f03083258",
+   "miners": 1,
+   "capacity": 107064944754688,
+   "type": "wallet"
+  },
+  {
+   "address": "f03819402",
+   "miners": 1,
+   "capacity": 73048803770368,
+   "type": "wallet"
+  },
+  {
+   "address": "f03526435",
+   "miners": 1,
+   "capacity": 69853348102144,
+   "type": "wallet"
+  },
+  {
+   "address": "f01878231",
+   "miners": 1,
+   "capacity": 68238440398848,
+   "type": "wallet"
+  },
+  {
+   "address": "f08391",
+   "miners": 1,
+   "capacity": 66142496358400,
+   "type": "wallet"
+  },
+  {
+   "address": "f02941911",
+   "miners": 1,
+   "capacity": 60335700574208,
+   "type": "wallet"
+  },
+  {
+   "address": "f03500017",
+   "miners": 1,
+   "capacity": 59854664237056,
+   "type": "wallet"
+  },
+  {
+   "address": "f0985850",
+   "miners": 1,
+   "capacity": 56315611185152,
+   "type": "wallet"
+  },
+  {
+   "address": "f02247735",
+   "miners": 1,
+   "capacity": 54494545051648,
+   "type": "wallet"
+  },
+  {
+   "address": "f08232",
+   "miners": 1,
+   "capacity": 43739946942464,
+   "type": "wallet"
+  },
+  {
+   "address": "f01413818",
+   "miners": 1,
+   "capacity": 42606075576320,
+   "type": "wallet"
+  },
+  {
+   "address": "f03629641",
+   "miners": 1,
+   "capacity": 42571715837952,
+   "type": "wallet"
+  },
+  {
+   "address": "f01889952",
+   "miners": 1,
+   "capacity": 29618094473216,
+   "type": "wallet"
+  },
+  {
+   "address": "f03871266",
+   "miners": 1,
+   "capacity": 29308856827904,
+   "type": "wallet"
+  },
+  {
+   "address": "f0513348",
+   "miners": 1,
+   "capacity": 22471268892672,
+   "type": "wallet"
+  },
+  {
+   "address": "f03747190",
+   "miners": 1,
+   "capacity": 9723805958144,
+   "type": "multisig",
+   "signers": 2,
+   "threshold": 2
+  },
+  {
+   "address": "f01128377",
+   "miners": 1,
+   "capacity": 7834020347904,
+   "type": "wallet"
+  },
+  {
+   "address": "f03275972",
+   "miners": 1,
+   "capacity": 309237645312,
+   "type": "wallet"
+  },
+  {
+   "address": "f03139985",
+   "miners": 1,
+   "capacity": 103079215104,
+   "type": "contract",
+   "agent": 169
+  },
+  {
+   "address": "f01055",
+   "miners": 2,
+   "capacity": 68719476736,
+   "type": "wallet"
+  },
+  {
+   "address": "f03811348",
+   "miners": 1,
+   "capacity": 68719476736,
+   "type": "wallet"
+  }
+ ],
+ "miners": [
+  {
+   "id": "f01153",
+   "owner": "f01055",
+   "capacity": 34359738368,
+   "groups": {
+    "miner": 421,
+    "owner": 257,
+    "keys": 241,
+    "peer": 233,
+    "net": 164
+   }
+  },
+  {
+   "id": "f01244",
+   "owner": "f01055",
+   "capacity": 34359738368,
+   "groups": {
+    "miner": 422,
+    "owner": 257,
+    "keys": 241,
+    "peer": 233,
+    "net": 164
+   }
+  },
+  {
+   "id": "f01313",
+   "owner": "f03233419",
+   "capacity": 4534145434779648,
+   "agent": 189,
+   "groups": {
+    "miner": 87,
+    "owner": 32,
+    "keys": 31,
+    "peer": 30,
+    "net": 19
+   }
+  },
+  {
+   "id": "f02301",
+   "owner": "f03154078",
+   "capacity": 530823598047232,
+   "groups": {
+    "miner": 346,
+    "owner": 194,
+    "keys": 185,
+    "peer": 179,
+    "net": 79
+   }
+  },
+  {
+   "id": "f03223",
+   "owner": "f03154077",
+   "capacity": 1055634241880064,
+   "groups": {
+    "miner": 314,
+    "owner": 171,
+    "keys": 167,
+    "peer": 163,
+    "net": 79
+   }
+  },
+  {
+   "id": "f08240",
+   "owner": "f08232",
+   "capacity": 43739946942464,
+   "groups": {
+    "miner": 407,
+    "owner": 247,
+    "keys": 232,
+    "peer": 225,
+    "net": 156
+   }
+  },
+  {
+   "id": "f08403",
+   "owner": "f03871266",
+   "capacity": 29308856827904,
+   "groups": {
+    "miner": 414,
+    "owner": 251,
+    "keys": 236,
+    "peer": 229,
+    "net": 160
+   }
+  },
+  {
+   "id": "f010479",
+   "owner": "f08391",
+   "capacity": 66142496358400,
+   "groups": {
+    "miner": 400,
+    "owner": 242,
+    "keys": 227,
+    "peer": 220,
+    "net": 151
+   }
+  },
+  {
+   "id": "f039940",
+   "owner": "f02810860",
+   "capacity": 478184478867456,
+   "groups": {
+    "miner": 349,
+    "owner": 197,
+    "keys": 187,
+    "peer": 181,
+    "net": 119
+   }
+  },
+  {
+   "id": "f097777",
+   "owner": "f03629641",
+   "capacity": 42571715837952,
+   "groups": {
+    "miner": 409,
+    "owner": 249,
+    "keys": 234,
+    "peer": 227,
+    "net": 158
+   }
+  },
+  {
+   "id": "f0101020",
+   "owner": "f01662596",
+   "capacity": 263917150404608,
+   "groups": {
+    "miner": 370,
+    "owner": 219,
+    "keys": 38,
+    "peer": 36,
+    "net": 31
+   }
+  },
+  {
+   "id": "f0101021",
+   "owner": "f01662604",
+   "capacity": 270892177293312,
+   "groups": {
+    "miner": 368,
+    "owner": 217,
+    "keys": 38,
+    "peer": 36,
+    "net": 31
+   }
+  },
+  {
+   "id": "f0101087",
+   "owner": "f01121418",
+   "capacity": 129811091554304,
+   "groups": {
+    "miner": 388,
+    "owner": 235,
+    "keys": 220,
+    "peer": 213,
+    "net": 144
+   }
+  },
+  {
+   "id": "f0109903",
+   "owner": "f03728578",
+   "capacity": 6679189541355520,
+   "groups": {
+    "miner": 33,
+    "owner": 40,
+    "keys": 39,
+    "peer": 37,
+    "net": 29
+   }
+  },
+  {
+   "id": "f0112781",
+   "owner": "f095930",
+   "capacity": 273159920025600,
+   "groups": {
+    "miner": 367,
+    "owner": 216,
+    "keys": 38,
+    "peer": 36,
+    "net": 31
+   }
+  },
+  {
+   "id": "f0130912",
+   "owner": "f0130908",
+   "capacity": 372528283385856,
+   "groups": {
+    "miner": 357,
+    "owner": 206,
+    "keys": 196,
+    "peer": 190,
+    "net": 128
+   }
+  },
+  {
+   "id": "f0137489",
+   "owner": "f0128052",
+   "capacity": 404620279021568,
+   "groups": {
+    "miner": 354,
+    "owner": 202,
+    "keys": 192,
+    "peer": 186,
+    "net": 123
+   }
+  },
+  {
+   "id": "f0142637",
+   "owner": "f02361818",
+   "capacity": 1649920276692992,
+   "agent": 28,
+   "groups": {
+    "miner": 266,
+    "owner": 134,
+    "keys": 130,
+    "peer": 128,
+    "net": 65
+   }
+  },
+  {
+   "id": "f0143858",
+   "owner": "f03154079",
+   "capacity": 187466732535808,
+   "groups": {
+    "miner": 379,
+    "owner": 227,
+    "keys": 212,
+    "peer": 206,
+    "net": 126
+   }
+  },
+  {
+   "id": "f0145784",
+   "owner": "f03500017",
+   "capacity": 59854664237056,
+   "groups": {
+    "miner": 403,
+    "owner": 244,
+    "keys": 229,
+    "peer": 222,
+    "net": 153
+   }
+  },
+  {
+   "id": "f0240185",
+   "owner": "f03154076",
+   "capacity": 204784040673280,
+   "groups": {
+    "miner": 377,
+    "owner": 225,
+    "keys": 210,
+    "peer": 204,
+    "net": 126
+   }
+  },
+  {
+   "id": "f0396607",
+   "owner": "f0396546",
+   "capacity": 208941569015808,
+   "groups": {
+    "miner": 373,
+    "owner": 221,
+    "keys": 206,
+    "peer": 200,
+    "net": 137
+   }
+  },
+  {
+   "id": "f0419414",
+   "owner": "f0765468",
+   "capacity": 1261071117582336,
+   "groups": {
+    "miner": 286,
+    "owner": 145,
+    "keys": 141,
+    "peer": 137,
+    "net": 85
+   }
+  },
+  {
+   "id": "f0433690",
+   "owner": "f03516281",
+   "capacity": 655308930154496,
+   "groups": {
+    "miner": 337,
+    "owner": 185,
+    "keys": 176,
+    "peer": 172,
+    "net": 114
+   }
+  },
+  {
+   "id": "f0448660",
+   "owner": "f0447893",
+   "capacity": 330952999960576,
+   "groups": {
+    "miner": 362,
+    "owner": 211,
+    "keys": 201,
+    "peer": 195,
+    "net": 133
+   }
+  },
+  {
+   "id": "f0513351",
+   "owner": "f0513348",
+   "capacity": 22471268892672,
+   "groups": {
+    "miner": 415,
+    "owner": 252,
+    "keys": 237,
+    "peer": 230,
+    "net": 161
+   }
+  },
+  {
+   "id": "f0567188",
+   "owner": "f02092938",
+   "capacity": 1135726792015872,
+   "groups": {
+    "miner": 295,
+    "owner": 153,
+    "keys": 149,
+    "peer": 145,
+    "net": 92
+   }
+  },
+  {
+   "id": "f0678845",
+   "owner": "f02247735",
+   "capacity": 54494545051648,
+   "groups": {
+    "miner": 405,
+    "owner": 246,
+    "keys": 231,
+    "peer": 224,
+    "net": 155
+   }
+  },
+  {
+   "id": "f0692371",
+   "owner": "f0691330",
+   "capacity": 208220014510080,
+   "groups": {
+    "miner": 375,
+    "owner": 223,
+    "keys": 208,
+    "peer": 202,
+    "net": 139
+   }
+  },
+  {
+   "id": "f0700207",
+   "owner": "f0514025",
+   "capacity": 1135864230969344,
+   "groups": {
+    "miner": 294,
+    "owner": 152,
+    "keys": 148,
+    "peer": 144,
+    "net": 91
+   }
+  },
+  {
+   "id": "f0811822",
+   "owner": "f02823481",
+   "capacity": 1004025914851328,
+   "groups": {
+    "miner": 319,
+    "owner": 173,
+    "keys": 38,
+    "peer": 36,
+    "net": 31
+   }
+  },
+  {
+   "id": "f0832944",
+   "owner": "f02823487",
+   "capacity": 991587689562112,
+   "groups": {
+    "miner": 322,
+    "owner": 176,
+    "keys": 38,
+    "peer": 36,
+    "net": 31
+   }
+  },
+  {
+   "id": "f0861593",
+   "owner": "f02823511",
+   "capacity": 515396075520000,
+   "groups": {
+    "miner": 347,
+    "owner": 195,
+    "keys": 38,
+    "peer": 36,
+    "net": 31
+   }
+  },
+  {
+   "id": "f0861594",
+   "owner": "f02823509",
+   "capacity": 269414708543488,
+   "groups": {
+    "miner": 369,
+    "owner": 218,
+    "keys": 38,
+    "peer": 36,
+    "net": 31
+   }
+  },
+  {
+   "id": "f0861595",
+   "owner": "f02823491",
+   "capacity": 984853180841984,
+   "groups": {
+    "miner": 323,
+    "owner": 177,
+    "keys": 38,
+    "peer": 36,
+    "net": 31
+   }
+  },
+  {
+   "id": "f0866468",
+   "owner": "f02823496",
+   "capacity": 1007668047118336,
+   "groups": {
+    "miner": 318,
+    "owner": 172,
+    "keys": 38,
+    "peer": 36,
+    "net": 31
+   }
+  },
+  {
+   "id": "f0872282",
+   "owner": "f03096447",
+   "capacity": 2360788903788544,
+   "agent": 163,
+   "groups": {
+    "miner": 229,
+    "owner": 117,
+    "keys": 113,
+    "peer": 109,
+    "net": 67
+   }
+  },
+  {
+   "id": "f01002224",
+   "owner": "f0985850",
+   "capacity": 56315611185152,
+   "groups": {
+    "miner": 404,
+    "owner": 245,
+    "keys": 230,
+    "peer": 223,
+    "net": 154
+   }
+  },
+  {
+   "id": "f01021773",
+   "owner": "f02132458",
+   "capacity": 1085767732428800,
+   "groups": {
+    "miner": 310,
+    "owner": 167,
+    "keys": 163,
+    "peer": 159,
+    "net": 104
+   }
+  },
+  {
+   "id": "f01061547",
+   "owner": "f03087021",
+   "capacity": 820270034059264,
+   "groups": {
+    "miner": 328,
+    "owner": 180,
+    "keys": 171,
+    "peer": 167,
+    "net": 109
+   }
+  },
+  {
+   "id": "f01081394",
+   "owner": "f02225766",
+   "capacity": 3142301152968704,
+   "agent": 10,
+   "groups": {
+    "miner": 173,
+    "owner": 23,
+    "keys": 24,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01081419",
+   "owner": "f03338164",
+   "capacity": 9570149208162304,
+   "groups": {
+    "miner": 12,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01081439",
+   "owner": "f03338164",
+   "capacity": 6531167788466176,
+   "groups": {
+    "miner": 37,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01082688",
+   "owner": "f03338164",
+   "capacity": 6530240075530240,
+   "groups": {
+    "miner": 39,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01082868",
+   "owner": "f02225766",
+   "capacity": 1602881794867200,
+   "agent": 10,
+   "groups": {
+    "miner": 273,
+    "owner": 23,
+    "keys": 24,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01083499",
+   "owner": "f03338164",
+   "capacity": 9573585181999104,
+   "groups": {
+    "miner": 9,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01083688",
+   "owner": "f03338164",
+   "capacity": 6530240075530240,
+   "groups": {
+    "miner": 40,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01083768",
+   "owner": "f03338164",
+   "capacity": 9007199254740992,
+   "groups": {
+    "miner": 16,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01083914",
+   "owner": "f01916370",
+   "capacity": 11260064220315648,
+   "groups": {
+    "miner": 5,
+    "owner": 28,
+    "keys": 28,
+    "peer": 27,
+    "net": 21
+   }
+  },
+  {
+   "id": "f01083919",
+   "owner": "f03338164",
+   "capacity": 2251421856563200,
+   "groups": {
+    "miner": 236,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01083931",
+   "owner": "f02225766",
+   "capacity": 9898284709576704,
+   "agent": 10,
+   "groups": {
+    "miner": 7,
+    "owner": 23,
+    "keys": 24,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01083939",
+   "owner": "f03338164",
+   "capacity": 9007267974217728,
+   "groups": {
+    "miner": 15,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01083949",
+   "owner": "f03338164",
+   "capacity": 9006958736572416,
+   "groups": {
+    "miner": 17,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01084149",
+   "owner": "f03338164",
+   "capacity": 9570355366592512,
+   "groups": {
+    "miner": 11,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01084788",
+   "owner": "f03338164",
+   "capacity": 6530274435268608,
+   "groups": {
+    "miner": 38,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01084868",
+   "owner": "f03338164",
+   "capacity": 6530171356053504,
+   "groups": {
+    "miner": 41,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01084949",
+   "owner": "f03338164",
+   "capacity": 9571970274295808,
+   "groups": {
+    "miner": 10,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01084968",
+   "owner": "f03338164",
+   "capacity": 9001770416078848,
+   "groups": {
+    "miner": 18,
+    "owner": 1,
+    "keys": 1,
+    "peer": 1,
+    "net": 3
+   }
+  },
+  {
+   "id": "f01104909",
+   "owner": "f01104653",
+   "capacity": 2191876429971456,
+   "groups": {
+    "miner": 241,
+    "owner": 121,
+    "keys": 117,
+    "peer": 113,
+    "net": 70
+   }
+  },
+  {
+   "id": "f01106820",
+   "owner": "f01889952",
+   "capacity": 29618094473216,
+   "groups": {
+    "miner": 413,
+    "owner": 250,
+    "keys": 235,
+    "peer": 228,
+    "net": 159
+   }
+  },
+  {
+   "id": "f01111110",
+   "owner": "f03159427",
+   "capacity": 6615349147467776,
+   "groups": {
+    "miner": 34,
+    "owner": 26,
+    "keys": 27,
+    "peer": 25,
+    "net": 4
+   }
+  },
+  {
+   "id": "f01115949",
+   "owner": "f03245412",
+   "capacity": 64836826300416,
+   "agent": 195,
+   "groups": {
+    "miner": 401,
+    "owner": 203,
+    "keys": 193,
+    "peer": 187,
+    "net": 124
+   }
+  },
+  {
+   "id": "f01128468",
+   "owner": "f01128377",
+   "capacity": 7834020347904,
+   "groups": {
+    "miner": 417,
+    "owner": 254,
+    "keys": 238,
+    "peer": 231,
+    "net": 162
+   }
+  },
+  {
+   "id": "f01152332",
+   "owner": "f01346702",
+   "capacity": 358853107515392,
+   "groups": {
+    "miner": 359,
+    "owner": 208,
+    "keys": 198,
+    "peer": 192,
+    "net": 130
+   }
+  },
+  {
+   "id": "f01164500",
+   "owner": "f01879088",
+   "capacity": 273194279763968,
+   "groups": {
+    "miner": 366,
+    "owner": 215,
+    "keys": 38,
+    "peer": 36,
+    "net": 31
+   }
+  },
+  {
+   "id": "f01233054",
+   "owner": "f03757668",
+   "capacity": 2006608720691200,
+   "groups": {
+    "miner": 248,
+    "owner": 124,
+    "keys": 120,
+    "peer": 117,
+    "net": 73
+   }
+  },
+  {
+   "id": "f01234567",
+   "owner": "f01981747",
+   "capacity": 3831935461752832,
+   "groups": {
+    "miner": 126,
+    "owner": 25,
+    "keys": 26,
+    "peer": 24,
+    "net": 4
+   }
+  },
+  {
+   "id": "f01254435",
+   "owner": "f01254234",
+   "capacity": 198530568290304,
+   "groups": {
+    "miner": 378,
+    "owner": 226,
+    "keys": 211,
+    "peer": 205,
+    "net": 140
+   }
+  },
+  {
+   "id": "f01269519",
+   "owner": "f03713827",
+   "capacity": 1677304988172288,
+   "groups": {
+    "miner": 264,
+    "owner": 132,
+    "keys": 128,
+    "peer": 126,
+    "net": 77
+   }
+  },
+  {
+   "id": "f01291138",
+   "owner": "f01286145",
+   "capacity": 531888749936640,
+   "groups": {
+    "miner": 345,
+    "owner": 193,
+    "keys": 184,
+    "peer": 178,
+    "net": 117
+   }
+  },
+  {
+   "id": "f01306222",
+   "owner": "f0860777",
+   "capacity": 208288733986816,
+   "groups": {
+    "miner": 374,
+    "owner": 222,
+    "keys": 207,
+    "peer": 201,
+    "net": 138
+   }
+  },
+  {
+   "id": "f01390523",
+   "owner": "f01390486",
+   "capacity": 347548753592320,
+   "groups": {
+    "miner": 360,
+    "owner": 209,
+    "keys": 199,
+    "peer": 193,
+    "net": 131
+   }
+  },
+  {
+   "id": "f01404908",
+   "owner": "f03500010",
+   "capacity": 1401705526722560,
+   "groups": {
+    "miner": 280,
+    "owner": 140,
+    "keys": 136,
+    "peer": 133,
+    "net": 81
+   }
+  },
+  {
+   "id": "f01443744",
+   "owner": "f01413818",
+   "capacity": 42606075576320,
+   "groups": {
+    "miner": 408,
+    "owner": 248,
+    "keys": 233,
+    "peer": 226,
+    "net": 157
+   }
+  },
+  {
+   "id": "f01518369",
+   "owner": "f01829322",
+   "capacity": 18117409005109250,
+   "groups": {
+    "miner": 1,
+    "owner": 14,
+    "keys": 15,
+    "peer": 16,
+    "net": 14
+   }
+  },
+  {
+   "id": "f01627966",
+   "owner": "f01627765",
+   "capacity": 319305048653824,
+   "groups": {
+    "miner": 363,
+    "owner": 212,
+    "keys": 202,
+    "peer": 196,
+    "net": 134
+   }
+  },
+  {
+   "id": "f01656166",
+   "owner": "f01656153",
+   "capacity": 1100095743328256,
+   "groups": {
+    "miner": 305,
+    "owner": 163,
+    "keys": 159,
+    "peer": 155,
+    "net": 101
+   }
+  },
+  {
+   "id": "f01675393",
+   "owner": "f01675372",
+   "capacity": 1617415964196864,
+   "groups": {
+    "miner": 272,
+    "owner": 135,
+    "keys": 131,
+    "peer": 129,
+    "net": 78
+   }
+  },
+  {
+   "id": "f01690363",
+   "owner": "f01835293",
+   "capacity": 719767799332864,
+   "groups": {
+    "miner": 335,
+    "owner": 184,
+    "keys": 175,
+    "peer": 171,
+    "net": 113
+   }
+  },
+  {
+   "id": "f01690631",
+   "owner": "f02185142",
+   "capacity": 1100473700450304,
+   "groups": {
+    "miner": 304,
+    "owner": 162,
+    "keys": 158,
+    "peer": 154,
+    "net": 100
+   }
+  },
+  {
+   "id": "f01697248",
+   "owner": "f03066523",
+   "capacity": 11499448517525504,
+   "agent": 149,
+   "groups": {
+    "miner": 4,
+    "owner": 24,
+    "keys": 25,
+    "peer": 15,
+    "net": 13
+   }
+  },
+  {
+   "id": "f01706080",
+   "owner": "f01706069",
+   "capacity": 290408508686336,
+   "groups": {
+    "miner": 365,
+    "owner": 214,
+    "keys": 204,
+    "peer": 198,
+    "net": 135
+   }
+  },
+  {
+   "id": "f01708981",
+   "owner": "f03053508",
+   "capacity": 2234173267902464,
+   "agent": 135,
+   "groups": {
+    "miner": 239,
+    "owner": 69,
+    "keys": 65,
+    "peer": 61,
+    "net": 19
+   }
+  },
+  {
+   "id": "f01729333",
+   "owner": "f01729330",
+   "capacity": 1099614706991104,
+   "groups": {
+    "miner": 306,
+    "owner": 164,
+    "keys": 160,
+    "peer": 156,
+    "net": 102
+   }
+  },
+  {
+   "id": "f01769576",
+   "owner": "f01769572",
+   "capacity": 2992217815777280,
+   "groups": {
+    "miner": 181,
+    "owner": 101,
+    "keys": 97,
+    "peer": 93,
+    "net": 55
+   }
+  },
+  {
+   "id": "f01770778",
+   "owner": "f03245412",
+   "capacity": 47038481825792,
+   "agent": 195,
+   "groups": {
+    "miner": 406,
+    "owner": 203,
+    "keys": 193,
+    "peer": 187,
+    "net": 124
+   }
+  },
+  {
+   "id": "f01780352",
+   "owner": "f02247755",
+   "capacity": 7791242473635840,
+   "groups": {
+    "miner": 26,
+    "owner": 36,
+    "keys": 34,
+    "peer": 33,
+    "net": 25
+   }
+  },
+  {
+   "id": "f01859603",
+   "owner": "f03747931",
+   "capacity": 2349278391435264,
+   "groups": {
+    "miner": 230,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f01864509",
+   "owner": "f02247751",
+   "capacity": 165785737625600,
+   "groups": {
+    "miner": 384,
+    "owner": 232,
+    "keys": 217,
+    "peer": 211,
+    "net": 142
+   }
+  },
+  {
+   "id": "f01866860",
+   "owner": "f01866846",
+   "capacity": 1259181331972096,
+   "groups": {
+    "miner": 287,
+    "owner": 146,
+    "keys": 142,
+    "peer": 138,
+    "net": 86
+   }
+  },
+  {
+   "id": "f01878411",
+   "owner": "f01878231",
+   "capacity": 68238440398848,
+   "groups": {
+    "miner": 399,
+    "owner": 241,
+    "keys": 226,
+    "peer": 219,
+    "net": 150
+   }
+  },
+  {
+   "id": "f01881191",
+   "owner": "f01881190",
+   "capacity": 811989337112576,
+   "groups": {
+    "miner": 332,
+    "owner": 182,
+    "keys": 173,
+    "peer": 169,
+    "net": 111
+   }
+  },
+  {
+   "id": "f01882035",
+   "owner": "f02857959",
+   "capacity": 928262691749888,
+   "agent": 78,
+   "groups": {
+    "miner": 325,
+    "owner": 31,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f01889668",
+   "owner": "f01893240",
+   "capacity": 15068600700239872,
+   "groups": {
+    "miner": 2,
+    "owner": 22,
+    "keys": 23,
+    "peer": 23,
+    "net": 18
+   }
+  },
+  {
+   "id": "f01900525",
+   "owner": "f03245412",
+   "capacity": 72842645340160,
+   "agent": 195,
+   "groups": {
+    "miner": 396,
+    "owner": 203,
+    "keys": 193,
+    "peer": 187,
+    "net": 124
+   }
+  },
+  {
+   "id": "f01904546",
+   "owner": "f03066523",
+   "capacity": 3092994928410624,
+   "agent": 149,
+   "groups": {
+    "miner": 177,
+    "owner": 24,
+    "keys": 25,
+    "peer": 15,
+    "net": 13
+   }
+  },
+  {
+   "id": "f01909705",
+   "owner": "f03159427",
+   "capacity": 6599474948341760,
+   "groups": {
+    "miner": 35,
+    "owner": 26,
+    "keys": 27,
+    "peer": 25,
+    "net": 4
+   }
+  },
+  {
+   "id": "f01912298",
+   "owner": "f02823469",
+   "capacity": 993958511509504,
+   "groups": {
+    "miner": 321,
+    "owner": 175,
+    "keys": 38,
+    "peer": 36,
+    "net": 31
+   }
+  },
+  {
+   "id": "f01923786",
+   "owner": "f03747931",
+   "capacity": 5440349174497280,
+   "groups": {
+    "miner": 62,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f01923787",
+   "owner": "f03747931",
+   "capacity": 1894218016489472,
+   "groups": {
+    "miner": 258,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f01924824",
+   "owner": "f03245412",
+   "capacity": 73151882985472,
+   "agent": 195,
+   "groups": {
+    "miner": 394,
+    "owner": 203,
+    "keys": 193,
+    "peer": 187,
+    "net": 124
+   }
+  },
+  {
+   "id": "f01924891",
+   "owner": "f03245412",
+   "capacity": 72773925863424,
+   "agent": 195,
+   "groups": {
+    "miner": 397,
+    "owner": 203,
+    "keys": 193,
+    "peer": 187,
+    "net": 124
+   }
+  },
+  {
+   "id": "f01927163",
+   "owner": "f03245412",
+   "capacity": 73289321938944,
+   "agent": 195,
+   "groups": {
+    "miner": 393,
+    "owner": 203,
+    "keys": 193,
+    "peer": 187,
+    "net": 124
+   }
+  },
+  {
+   "id": "f01927554",
+   "owner": "f03747931",
+   "capacity": 6059168062504960,
+   "groups": {
+    "miner": 54,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f01935333",
+   "owner": "f01935330",
+   "capacity": 1127652253499392,
+   "groups": {
+    "miner": 297,
+    "owner": 155,
+    "keys": 151,
+    "peer": 147,
+    "net": 94
+   }
+  },
+  {
+   "id": "f01936456",
+   "owner": "f01620757",
+   "capacity": 14578081075298304,
+   "groups": {
+    "miner": 3,
+    "owner": 8,
+    "keys": 10,
+    "peer": 10,
+    "net": 4
+   }
+  },
+  {
+   "id": "f01938671",
+   "owner": "f03747931",
+   "capacity": 6133556896071680,
+   "groups": {
+    "miner": 50,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f01938674",
+   "owner": "f03747931",
+   "capacity": 6114074924417024,
+   "groups": {
+    "miner": 51,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f01939377",
+   "owner": "f02857959",
+   "capacity": 1901055604424704,
+   "agent": 78,
+   "groups": {
+    "miner": 257,
+    "owner": 31,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f01939387",
+   "owner": "f02849294",
+   "capacity": 3419859119505408,
+   "agent": 75,
+   "groups": {
+    "miner": 156,
+    "owner": 19,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f01941622",
+   "owner": "f02849294",
+   "capacity": 3623303130382336,
+   "agent": 75,
+   "groups": {
+    "miner": 136,
+    "owner": 19,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f01946104",
+   "owner": "f02857959",
+   "capacity": 4849292955090944,
+   "agent": 78,
+   "groups": {
+    "miner": 78,
+    "owner": 31,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f01969746",
+   "owner": "f01945965",
+   "capacity": 230794362617856,
+   "groups": {
+    "miner": 371,
+    "owner": 220,
+    "keys": 205,
+    "peer": 199,
+    "net": 136
+   }
+  },
+  {
+   "id": "f01969779",
+   "owner": "f03149287",
+   "capacity": 5247213085130752,
+   "groups": {
+    "miner": 69,
+    "owner": 47,
+    "keys": 43,
+    "peer": 41,
+    "net": 37
+   }
+  },
+  {
+   "id": "f01971675",
+   "owner": "f01981747",
+   "capacity": 1740183309385728,
+   "groups": {
+    "miner": 262,
+    "owner": 25,
+    "keys": 26,
+    "peer": 24,
+    "net": 4
+   }
+  },
+  {
+   "id": "f01975316",
+   "owner": "f02204792",
+   "capacity": 2838526706057216,
+   "groups": {
+    "miner": 184,
+    "owner": 104,
+    "keys": 100,
+    "peer": 96,
+    "net": 58
+   }
+  },
+  {
+   "id": "f01975326",
+   "owner": "f02204804",
+   "capacity": 2838080029458432,
+   "groups": {
+    "miner": 185,
+    "owner": 105,
+    "keys": 101,
+    "peer": 97,
+    "net": 59
+   }
+  },
+  {
+   "id": "f01975336",
+   "owner": "f02204808",
+   "capacity": 2836774359400448,
+   "groups": {
+    "miner": 187,
+    "owner": 107,
+    "keys": 103,
+    "peer": 99,
+    "net": 61
+   }
+  },
+  {
+   "id": "f01975338",
+   "owner": "f02204810",
+   "capacity": 2837702072336384,
+   "groups": {
+    "miner": 186,
+    "owner": 106,
+    "keys": 102,
+    "peer": 98,
+    "net": 60
+   }
+  },
+  {
+   "id": "f01989866",
+   "owner": "f02001484",
+   "capacity": 1183349389393920,
+   "groups": {
+    "miner": 292,
+    "owner": 150,
+    "keys": 146,
+    "peer": 142,
+    "net": 89
+   }
+  },
+  {
+   "id": "f01999672",
+   "owner": "f02000215",
+   "capacity": 1068106826907648,
+   "groups": {
+    "miner": 313,
+    "owner": 170,
+    "keys": 166,
+    "peer": 162,
+    "net": 65
+   }
+  },
+  {
+   "id": "f02006081",
+   "owner": "f02006079",
+   "capacity": 886343810940928,
+   "groups": {
+    "miner": 326,
+    "owner": 179,
+    "keys": 170,
+    "peer": 166,
+    "net": 107
+   }
+  },
+  {
+   "id": "f02006108",
+   "owner": "f02006105",
+   "capacity": 1129061002772480,
+   "groups": {
+    "miner": 296,
+    "owner": 154,
+    "keys": 150,
+    "peer": 146,
+    "net": 93
+   }
+  },
+  {
+   "id": "f02006333",
+   "owner": "f02006331",
+   "capacity": 1126312223703040,
+   "groups": {
+    "miner": 299,
+    "owner": 157,
+    "keys": 153,
+    "peer": 149,
+    "net": 96
+   }
+  },
+  {
+   "id": "f02011071",
+   "owner": "f03819402",
+   "capacity": 73048803770368,
+   "groups": {
+    "miner": 395,
+    "owner": 239,
+    "keys": 224,
+    "peer": 217,
+    "net": 148
+   }
+  },
+  {
+   "id": "f02029115",
+   "owner": "f02029135",
+   "capacity": 402593054457856,
+   "groups": {
+    "miner": 355,
+    "owner": 204,
+    "keys": 194,
+    "peer": 188,
+    "net": 125
+   }
+  },
+  {
+   "id": "f02035252",
+   "owner": "f02849294",
+   "capacity": 2133189996838912,
+   "agent": 75,
+   "groups": {
+    "miner": 242,
+    "owner": 19,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f02035256",
+   "owner": "f02849294",
+   "capacity": 163208757248000,
+   "agent": 75,
+   "groups": {
+    "miner": 385,
+    "owner": 19,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f02035545",
+   "owner": "f03516932",
+   "capacity": 384348033384448,
+   "groups": {
+    "miner": 356,
+    "owner": 205,
+    "keys": 195,
+    "peer": 189,
+    "net": 127
+   }
+  },
+  {
+   "id": "f02057486",
+   "owner": "f02169154",
+   "capacity": 2105633486667776,
+   "groups": {
+    "miner": 244,
+    "owner": 123,
+    "keys": 119,
+    "peer": 115,
+    "net": 8
+   }
+  },
+  {
+   "id": "f02062851",
+   "owner": "f02950326",
+   "capacity": 4485114088128512,
+   "agent": 92,
+   "groups": {
+    "miner": 89,
+    "owner": 15,
+    "keys": 16,
+    "peer": 17,
+    "net": 1
+   }
+  },
+  {
+   "id": "f02079257",
+   "owner": "f01981747",
+   "capacity": 3863340262621184,
+   "groups": {
+    "miner": 124,
+    "owner": 25,
+    "keys": 26,
+    "peer": 24,
+    "net": 4
+   }
+  },
+  {
+   "id": "f02088691",
+   "owner": "f02095373",
+   "capacity": 599680513736704,
+   "groups": {
+    "miner": 338,
+    "owner": 186,
+    "keys": 177,
+    "peer": 173,
+    "net": 115
+   }
+  },
+  {
+   "id": "f02092901",
+   "owner": "f02092463",
+   "capacity": 365450177282048,
+   "groups": {
+    "miner": 358,
+    "owner": 207,
+    "keys": 197,
+    "peer": 191,
+    "net": 108
+   }
+  },
+  {
+   "id": "f02128661",
+   "owner": "f02857959",
+   "capacity": 221414154043392,
+   "agent": 78,
+   "groups": {
+    "miner": 372,
+    "owner": 31,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f02182251",
+   "owner": "f02182199",
+   "capacity": 473099237588992,
+   "groups": {
+    "miner": 350,
+    "owner": 198,
+    "keys": 188,
+    "peer": 182,
+    "net": 108
+   }
+  },
+  {
+   "id": "f02199412",
+   "owner": "f02849294",
+   "capacity": 1872811899486208,
+   "agent": 75,
+   "groups": {
+    "miner": 259,
+    "owner": 19,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f02199533",
+   "owner": "f01965761",
+   "capacity": 185302069018624,
+   "groups": {
+    "miner": 380,
+    "owner": 228,
+    "keys": 213,
+    "peer": 207,
+    "net": 129
+   }
+  },
+  {
+   "id": "f02201190",
+   "owner": "f03154069",
+   "capacity": 4105404619423744,
+   "groups": {
+    "miner": 108,
+    "owner": 60,
+    "keys": 56,
+    "peer": 52,
+    "net": 47
+   }
+  },
+  {
+   "id": "f02201621",
+   "owner": "f01965776",
+   "capacity": 174925428031488,
+   "groups": {
+    "miner": 383,
+    "owner": 231,
+    "keys": 216,
+    "peer": 210,
+    "net": 129
+   }
+  },
+  {
+   "id": "f02215209",
+   "owner": "f02950326",
+   "capacity": 2587906774401024,
+   "agent": 92,
+   "groups": {
+    "miner": 213,
+    "owner": 15,
+    "keys": 16,
+    "peer": 17,
+    "net": 1
+   }
+  },
+  {
+   "id": "f02221110",
+   "owner": "f03650877",
+   "capacity": 2068593688707072,
+   "groups": {
+    "miner": 245,
+    "owner": 4,
+    "keys": 4,
+    "peer": 4,
+    "net": 6
+   }
+  },
+  {
+   "id": "f02252097",
+   "owner": "f01981747",
+   "capacity": 3796063894896640,
+   "groups": {
+    "miner": 128,
+    "owner": 25,
+    "keys": 26,
+    "peer": 24,
+    "net": 4
+   }
+  },
+  {
+   "id": "f02252111",
+   "owner": "f01620757",
+   "capacity": 3809807790243840,
+   "groups": {
+    "miner": 127,
+    "owner": 8,
+    "keys": 10,
+    "peer": 10,
+    "net": 4
+   }
+  },
+  {
+   "id": "f02588263",
+   "owner": "f03543085",
+   "capacity": 4109046751690752,
+   "agent": 221,
+   "groups": {
+    "miner": 107,
+    "owner": 12,
+    "keys": 14,
+    "peer": 14,
+    "net": 10
+   }
+  },
+  {
+   "id": "f02639429",
+   "owner": "f02639820",
+   "capacity": 1104699948269568,
+   "groups": {
+    "miner": 302,
+    "owner": 160,
+    "keys": 156,
+    "peer": 152,
+    "net": 99
+   }
+  },
+  {
+   "id": "f02639655",
+   "owner": "f03543085",
+   "capacity": 4051734708092928,
+   "agent": 221,
+   "groups": {
+    "miner": 110,
+    "owner": 12,
+    "keys": 14,
+    "peer": 14,
+    "net": 10
+   }
+  },
+  {
+   "id": "f02808877",
+   "owner": "f03742980",
+   "capacity": 4337882609221632,
+   "groups": {
+    "miner": 101,
+    "owner": 6,
+    "keys": 8,
+    "peer": 8,
+    "net": 2
+   }
+  },
+  {
+   "id": "f02808899",
+   "owner": "f03229866",
+   "capacity": 8029389820264448,
+   "agent": 186,
+   "groups": {
+    "miner": 23,
+    "owner": 7,
+    "keys": 9,
+    "peer": 9,
+    "net": 9
+   }
+  },
+  {
+   "id": "f02816097",
+   "owner": "f03139985",
+   "capacity": 103079215104,
+   "agent": 169,
+   "groups": {
+    "miner": 419,
+    "owner": 256,
+    "keys": 240,
+    "peer": 232,
+    "net": 163
+   }
+  },
+  {
+   "id": "f02820000",
+   "owner": "f03543085",
+   "capacity": 4109802665934848,
+   "agent": 221,
+   "groups": {
+    "miner": 106,
+    "owner": 12,
+    "keys": 14,
+    "peer": 14,
+    "net": 10
+   }
+  },
+  {
+   "id": "f02822088",
+   "owner": "f03481351",
+   "capacity": 1933559916920832,
+   "groups": {
+    "miner": 255,
+    "owner": 131,
+    "keys": 127,
+    "peer": 124,
+    "net": 9
+   }
+  },
+  {
+   "id": "f02822222",
+   "owner": "f03082653",
+   "capacity": 7921053565190144,
+   "groups": {
+    "miner": 25,
+    "owner": 35,
+    "keys": 33,
+    "peer": 32,
+    "net": 10
+   }
+  },
+  {
+   "id": "f02825281",
+   "owner": "f03618777",
+   "capacity": 3331210994515968,
+   "groups": {
+    "miner": 163,
+    "owner": 91,
+    "keys": 87,
+    "peer": 83,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02825282",
+   "owner": "f03721342",
+   "capacity": 3886704884711424,
+   "groups": {
+    "miner": 121,
+    "owner": 71,
+    "keys": 67,
+    "peer": 63,
+    "net": 51
+   }
+  },
+  {
+   "id": "f02825420",
+   "owner": "f03684336",
+   "capacity": 3380070542475264,
+   "groups": {
+    "miner": 157,
+    "owner": 85,
+    "keys": 81,
+    "peer": 77,
+    "net": 23
+   }
+  },
+  {
+   "id": "f02825675",
+   "owner": "f03795140",
+   "capacity": 3507098495221760,
+   "groups": {
+    "miner": 145,
+    "owner": 18,
+    "keys": 19,
+    "peer": 20,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02825740",
+   "owner": "f03743447",
+   "capacity": 1093326874869760,
+   "groups": {
+    "miner": 309,
+    "owner": 166,
+    "keys": 162,
+    "peer": 158,
+    "net": 45
+   }
+  },
+  {
+   "id": "f02826007",
+   "owner": "f03743421",
+   "capacity": 2897488017096704,
+   "groups": {
+    "miner": 182,
+    "owner": 102,
+    "keys": 98,
+    "peer": 94,
+    "net": 56
+   }
+  },
+  {
+   "id": "f02826126",
+   "owner": "f02090090",
+   "capacity": 2699301046190080,
+   "groups": {
+    "miner": 200,
+    "owner": 112,
+    "keys": 108,
+    "peer": 104,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02826253",
+   "owner": "f03721365",
+   "capacity": 3971504719003648,
+   "groups": {
+    "miner": 116,
+    "owner": 64,
+    "keys": 60,
+    "peer": 56,
+    "net": 49
+   }
+  },
+  {
+   "id": "f02826371",
+   "owner": "f03743419",
+   "capacity": 1082812794929152,
+   "groups": {
+    "miner": 311,
+    "owner": 168,
+    "keys": 164,
+    "peer": 160,
+    "net": 24
+   }
+  },
+  {
+   "id": "f02826588",
+   "owner": "f03736923",
+   "capacity": 3925462669590528,
+   "groups": {
+    "miner": 119,
+    "owner": 67,
+    "keys": 63,
+    "peer": 59,
+    "net": 26
+   }
+  },
+  {
+   "id": "f02826602",
+   "owner": "f03795140",
+   "capacity": 3465385772843008,
+   "groups": {
+    "miner": 149,
+    "owner": 18,
+    "keys": 19,
+    "peer": 20,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02826715",
+   "owner": "f03684349",
+   "capacity": 3361756801925120,
+   "groups": {
+    "miner": 159,
+    "owner": 87,
+    "keys": 83,
+    "peer": 79,
+    "net": 42
+   }
+  },
+  {
+   "id": "f02826762",
+   "owner": "f03618774",
+   "capacity": 3349765253234688,
+   "groups": {
+    "miner": 162,
+    "owner": 90,
+    "keys": 86,
+    "peer": 82,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02826815",
+   "owner": "f03736922",
+   "capacity": 3469165344063488,
+   "groups": {
+    "miner": 148,
+    "owner": 83,
+    "keys": 79,
+    "peer": 75,
+    "net": 32
+   }
+  },
+  {
+   "id": "f02827010",
+   "owner": "f03618776",
+   "capacity": 3267679838273536,
+   "groups": {
+    "miner": 165,
+    "owner": 93,
+    "keys": 89,
+    "peer": 85,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02827045",
+   "owner": "f02090087",
+   "capacity": 2681262183546880,
+   "groups": {
+    "miner": 203,
+    "owner": 113,
+    "keys": 109,
+    "peer": 105,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02827109",
+   "owner": "f03795140",
+   "capacity": 3449374134763520,
+   "groups": {
+    "miner": 151,
+    "owner": 18,
+    "keys": 19,
+    "peer": 20,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02827135",
+   "owner": "f03618775",
+   "capacity": 3450473646391296,
+   "groups": {
+    "miner": 150,
+    "owner": 84,
+    "keys": 80,
+    "peer": 76,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02827151",
+   "owner": "f03733453",
+   "capacity": 3255516490891264,
+   "groups": {
+    "miner": 167,
+    "owner": 95,
+    "keys": 91,
+    "peer": 87,
+    "net": 33
+   }
+  },
+  {
+   "id": "f02827288",
+   "owner": "f02090080",
+   "capacity": 2636800682098688,
+   "groups": {
+    "miner": 211,
+    "owner": 114,
+    "keys": 110,
+    "peer": 106,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02827377",
+   "owner": "f03702506",
+   "capacity": 3364265062825984,
+   "groups": {
+    "miner": 158,
+    "owner": 86,
+    "keys": 82,
+    "peer": 78,
+    "net": 23
+   }
+  },
+  {
+   "id": "f02827448",
+   "owner": "f03702501",
+   "capacity": 3354541256867840,
+   "groups": {
+    "miner": 161,
+    "owner": 89,
+    "keys": 85,
+    "peer": 81,
+    "net": 24
+   }
+  },
+  {
+   "id": "f02827493",
+   "owner": "f03743420",
+   "capacity": 1187232039829504,
+   "groups": {
+    "miner": 291,
+    "owner": 149,
+    "keys": 145,
+    "peer": 141,
+    "net": 23
+   }
+  },
+  {
+   "id": "f02827565",
+   "owner": "f03684337",
+   "capacity": 3359179821547520,
+   "groups": {
+    "miner": 160,
+    "owner": 88,
+    "keys": 84,
+    "peer": 80,
+    "net": 24
+   }
+  },
+  {
+   "id": "f02827667",
+   "owner": "f03743446",
+   "capacity": 1102707083444224,
+   "groups": {
+    "miner": 303,
+    "owner": 161,
+    "keys": 157,
+    "peer": 153,
+    "net": 42
+   }
+  },
+  {
+   "id": "f02827694",
+   "owner": "f03733452",
+   "capacity": 3040561967661056,
+   "groups": {
+    "miner": 179,
+    "owner": 99,
+    "keys": 95,
+    "peer": 91,
+    "net": 33
+   }
+  },
+  {
+   "id": "f02827711",
+   "owner": "f03743412",
+   "capacity": 1080991728795648,
+   "groups": {
+    "miner": 312,
+    "owner": 169,
+    "keys": 165,
+    "peer": 161,
+    "net": 28
+   }
+  },
+  {
+   "id": "f02827843",
+   "owner": "f03795140",
+   "capacity": 3554205696524288,
+   "groups": {
+    "miner": 140,
+    "owner": 18,
+    "keys": 19,
+    "peer": 20,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02827880",
+   "owner": "f02090096",
+   "capacity": 2768501559263232,
+   "groups": {
+    "miner": 194,
+    "owner": 110,
+    "keys": 106,
+    "peer": 102,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02827953",
+   "owner": "f03795140",
+   "capacity": 3447862306275328,
+   "groups": {
+    "miner": 152,
+    "owner": 18,
+    "keys": 19,
+    "peer": 20,
+    "net": 5
+   }
+  },
+  {
+   "id": "f02827996",
+   "owner": "f03743422",
+   "capacity": 3752461386907648,
+   "groups": {
+    "miner": 130,
+    "owner": 75,
+    "keys": 71,
+    "peer": 67,
+    "net": 26
+   }
+  },
+  {
+   "id": "f02828242",
+   "owner": "f03716789",
+   "capacity": 3285375103533056,
+   "groups": {
+    "miner": 164,
+    "owner": 92,
+    "keys": 88,
+    "peer": 84,
+    "net": 32
+   }
+  },
+  {
+   "id": "f02828269",
+   "owner": "f03721364",
+   "capacity": 3877874431950848,
+   "groups": {
+    "miner": 122,
+    "owner": 72,
+    "keys": 68,
+    "peer": 64,
+    "net": 52
+   }
+  },
+  {
+   "id": "f02831202",
+   "owner": "f03650877",
+   "capacity": 2809046050537472,
+   "groups": {
+    "miner": 191,
+    "owner": 4,
+    "keys": 4,
+    "peer": 4,
+    "net": 6
+   }
+  },
+  {
+   "id": "f02846602",
+   "owner": "f02879787",
+   "capacity": 3925703187759104,
+   "groups": {
+    "miner": 118,
+    "owner": 66,
+    "keys": 62,
+    "peer": 58,
+    "net": 50
+   }
+  },
+  {
+   "id": "f02860778",
+   "owner": "f02860537",
+   "capacity": 508386688892928,
+   "groups": {
+    "miner": 348,
+    "owner": 196,
+    "keys": 186,
+    "peer": 180,
+    "net": 118
+   }
+  },
+  {
+   "id": "f02860783",
+   "owner": "f02860534",
+   "capacity": 440148248494080,
+   "groups": {
+    "miner": 352,
+    "owner": 200,
+    "keys": 190,
+    "peer": 184,
+    "net": 121
+   }
+  },
+  {
+   "id": "f02866666",
+   "owner": "f03543085",
+   "capacity": 3873579464654848,
+   "agent": 221,
+   "groups": {
+    "miner": 123,
+    "owner": 12,
+    "keys": 14,
+    "peer": 14,
+    "net": 10
+   }
+  },
+  {
+   "id": "f02889390",
+   "owner": "f02849294",
+   "capacity": 5691587581444096,
+   "agent": 75,
+   "groups": {
+    "miner": 55,
+    "owner": 19,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f02899169",
+   "owner": "f02912935",
+   "capacity": 334217175105536,
+   "groups": {
+    "miner": 361,
+    "owner": 210,
+    "keys": 200,
+    "peer": 194,
+    "net": 132
+   }
+  },
+  {
+   "id": "f02920450",
+   "owner": "f03532297",
+   "capacity": 5093487615672320,
+   "groups": {
+    "miner": 72,
+    "owner": 30,
+    "keys": 30,
+    "peer": 29,
+    "net": 4
+   }
+  },
+  {
+   "id": "f02941916",
+   "owner": "f02941911",
+   "capacity": 60335700574208,
+   "groups": {
+    "miner": 402,
+    "owner": 243,
+    "keys": 228,
+    "peer": 221,
+    "net": 152
+   }
+  },
+  {
+   "id": "f02966277",
+   "owner": "f02966203",
+   "capacity": 1141739746230272,
+   "groups": {
+    "miner": 293,
+    "owner": 151,
+    "keys": 147,
+    "peer": 143,
+    "net": 90
+   }
+  },
+  {
+   "id": "f03046733",
+   "owner": "f03123631",
+   "capacity": 5294251566956544,
+   "groups": {
+    "miner": 67,
+    "owner": 46,
+    "keys": 42,
+    "peer": 40,
+    "net": 36
+   }
+  },
+  {
+   "id": "f03055005",
+   "owner": "f03055051",
+   "capacity": 6111497944039424,
+   "groups": {
+    "miner": 52,
+    "owner": 41,
+    "keys": 20,
+    "peer": 21,
+    "net": 17
+   }
+  },
+  {
+   "id": "f03055018",
+   "owner": "f03055054",
+   "capacity": 5596033149042688,
+   "groups": {
+    "miner": 58,
+    "owner": 44,
+    "keys": 20,
+    "peer": 21,
+    "net": 17
+   }
+  },
+  {
+   "id": "f03055029",
+   "owner": "f03055056",
+   "capacity": 5597270099623936,
+   "groups": {
+    "miner": 57,
+    "owner": 43,
+    "keys": 20,
+    "peer": 21,
+    "net": 17
+   }
+  },
+  {
+   "id": "f03068297",
+   "owner": "f03640119",
+   "capacity": 1125831187365888,
+   "agent": 233,
+   "groups": {
+    "miner": 300,
+    "owner": 158,
+    "keys": 154,
+    "peer": 150,
+    "net": 97
+   }
+  },
+  {
+   "id": "f03073919",
+   "owner": "f01620757",
+   "capacity": 2567222211903488,
+   "groups": {
+    "miner": 218,
+    "owner": 8,
+    "keys": 10,
+    "peer": 10,
+    "net": 4
+   }
+  },
+  {
+   "id": "f03073961",
+   "owner": "f01620757",
+   "capacity": 2817223668269056,
+   "groups": {
+    "miner": 190,
+    "owner": 8,
+    "keys": 10,
+    "peer": 10,
+    "net": 4
+   }
+  },
+  {
+   "id": "f03074163",
+   "owner": "f03644810",
+   "capacity": 953104782589952,
+   "agent": 236,
+   "groups": {
+    "miner": 324,
+    "owner": 178,
+    "keys": 169,
+    "peer": 165,
+    "net": 106
+   }
+  },
+  {
+   "id": "f03080038",
+   "owner": "f03640295",
+   "capacity": 2251628014993408,
+   "agent": 234,
+   "groups": {
+    "miner": 235,
+    "owner": 120,
+    "keys": 116,
+    "peer": 112,
+    "net": 69
+   }
+  },
+  {
+   "id": "f03081952",
+   "owner": "f03618942",
+   "capacity": 5639085901217792,
+   "agent": 232,
+   "groups": {
+    "miner": 56,
+    "owner": 42,
+    "keys": 40,
+    "peer": 38,
+    "net": 34
+   }
+  },
+  {
+   "id": "f03081960",
+   "owner": "f03609215",
+   "capacity": 2266127824584704,
+   "agent": 228,
+   "groups": {
+    "miner": 233,
+    "owner": 119,
+    "keys": 115,
+    "peer": 111,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03083270",
+   "owner": "f03083258",
+   "capacity": 107064944754688,
+   "groups": {
+    "miner": 392,
+    "owner": 238,
+    "keys": 223,
+    "peer": 216,
+    "net": 147
+   }
+  },
+  {
+   "id": "f03083319",
+   "owner": "f02857959",
+   "capacity": 1733002124066816,
+   "agent": 78,
+   "groups": {
+    "miner": 263,
+    "owner": 31,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f03084722",
+   "owner": "f03806479",
+   "capacity": 1099511627776000,
+   "groups": {
+    "miner": 307,
+    "owner": 165,
+    "keys": 161,
+    "peer": 157,
+    "net": 103
+   }
+  },
+  {
+   "id": "f03093957",
+   "owner": "f03097413",
+   "capacity": 1126552741871616,
+   "groups": {
+    "miner": 298,
+    "owner": 156,
+    "keys": 152,
+    "peer": 148,
+    "net": 95
+   }
+  },
+  {
+   "id": "f03098965",
+   "owner": "f03675535",
+   "capacity": 4459653521997824,
+   "groups": {
+    "miner": 91,
+    "owner": 17,
+    "keys": 18,
+    "peer": 19,
+    "net": 15
+   }
+  },
+  {
+   "id": "f03099008",
+   "owner": "f03675535",
+   "capacity": 4283800381030400,
+   "groups": {
+    "miner": 102,
+    "owner": 17,
+    "keys": 18,
+    "peer": 19,
+    "net": 15
+   }
+  },
+  {
+   "id": "f03099101",
+   "owner": "f03675535",
+   "capacity": 4403200471859200,
+   "groups": {
+    "miner": 97,
+    "owner": 17,
+    "keys": 18,
+    "peer": 19,
+    "net": 15
+   }
+  },
+  {
+   "id": "f03099287",
+   "owner": "f03650877",
+   "capacity": 4657909212381184,
+   "groups": {
+    "miner": 83,
+    "owner": 4,
+    "keys": 4,
+    "peer": 4,
+    "net": 6
+   }
+  },
+  {
+   "id": "f03099777",
+   "owner": "f03736147",
+   "capacity": 5364379792965632,
+   "groups": {
+    "miner": 64,
+    "owner": 11,
+    "keys": 13,
+    "peer": 13,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03099888",
+   "owner": "f03650877",
+   "capacity": 5296313151258624,
+   "groups": {
+    "miner": 66,
+    "owner": 4,
+    "keys": 4,
+    "peer": 4,
+    "net": 6
+   }
+  },
+  {
+   "id": "f03099987",
+   "owner": "f03283594",
+   "capacity": 4369218690613248,
+   "groups": {
+    "miner": 98,
+    "owner": 58,
+    "keys": 54,
+    "peer": 50,
+    "net": 44
+   }
+  },
+  {
+   "id": "f03099988",
+   "owner": "f02948506",
+   "capacity": 2756132053450752,
+   "groups": {
+    "miner": 195,
+    "owner": 111,
+    "keys": 107,
+    "peer": 103,
+    "net": 64
+   }
+  },
+  {
+   "id": "f03100006",
+   "owner": "f03675535",
+   "capacity": 2042995683622912,
+   "groups": {
+    "miner": 246,
+    "owner": 17,
+    "keys": 18,
+    "peer": 19,
+    "net": 15
+   }
+  },
+  {
+   "id": "f03100007",
+   "owner": "f03675535",
+   "capacity": 2448818553487360,
+   "groups": {
+    "miner": 227,
+    "owner": 17,
+    "keys": 18,
+    "peer": 19,
+    "net": 15
+   }
+  },
+  {
+   "id": "f03100014",
+   "owner": "f03736147",
+   "capacity": 5279408159981568,
+   "groups": {
+    "miner": 68,
+    "owner": 11,
+    "keys": 13,
+    "peer": 13,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03100088",
+   "owner": "f03650877",
+   "capacity": 5351151293693952,
+   "groups": {
+    "miner": 65,
+    "owner": 4,
+    "keys": 4,
+    "peer": 4,
+    "net": 6
+   }
+  },
+  {
+   "id": "f03112580",
+   "owner": "f03154452",
+   "capacity": 1367929903906816,
+   "groups": {
+    "miner": 284,
+    "owner": 144,
+    "keys": 140,
+    "peer": 125,
+    "net": 75
+   }
+  },
+  {
+   "id": "f03126600",
+   "owner": "f02233637",
+   "capacity": 205368156225536,
+   "groups": {
+    "miner": 376,
+    "owner": 224,
+    "keys": 209,
+    "peer": 203,
+    "net": 76
+   }
+  },
+  {
+   "id": "f03142258",
+   "owner": "f03170669",
+   "capacity": 1220217388662784,
+   "groups": {
+    "miner": 290,
+    "owner": 148,
+    "keys": 144,
+    "peer": 140,
+    "net": 88
+   }
+  },
+  {
+   "id": "f03143698",
+   "owner": "f03221540",
+   "capacity": 712449175060480,
+   "agent": 185,
+   "groups": {
+    "miner": 336,
+    "owner": 181,
+    "keys": 172,
+    "peer": 168,
+    "net": 110
+   }
+  },
+  {
+   "id": "f03143705",
+   "owner": "f03221540",
+   "capacity": 30786325577728,
+   "agent": 185,
+   "groups": {
+    "miner": 411,
+    "owner": 181,
+    "keys": 172,
+    "peer": 168,
+    "net": 110
+   }
+  },
+  {
+   "id": "f03144777",
+   "owner": "f03543085",
+   "capacity": 3835818112188416,
+   "agent": 221,
+   "groups": {
+    "miner": 125,
+    "owner": 12,
+    "keys": 14,
+    "peer": 14,
+    "net": 10
+   }
+  },
+  {
+   "id": "f03145504",
+   "owner": "f03644092",
+   "capacity": 2240151862378496,
+   "agent": 235,
+   "groups": {
+    "miner": 237,
+    "owner": 53,
+    "keys": 49,
+    "peer": 45,
+    "net": 20
+   }
+  },
+  {
+   "id": "f03151449",
+   "owner": "f03651979",
+   "capacity": 3211329867350016,
+   "groups": {
+    "miner": 169,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03151456",
+   "owner": "f03651979",
+   "capacity": 2776816615948288,
+   "groups": {
+    "miner": 192,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03162991",
+   "owner": "f03853985",
+   "capacity": 1239630640840704,
+   "groups": {
+    "miner": 289,
+    "owner": 147,
+    "keys": 143,
+    "peer": 139,
+    "net": 87
+   }
+  },
+  {
+   "id": "f03166666",
+   "owner": "f03048437",
+   "capacity": 7259834760036352,
+   "agent": 133,
+   "groups": {
+    "miner": 30,
+    "owner": 10,
+    "keys": 12,
+    "peer": 12,
+    "net": 12
+   }
+  },
+  {
+   "id": "f03166668",
+   "owner": "f03048437",
+   "capacity": 7269077529657344,
+   "agent": 133,
+   "groups": {
+    "miner": 29,
+    "owner": 10,
+    "keys": 12,
+    "peer": 12,
+    "net": 12
+   }
+  },
+  {
+   "id": "f03166677",
+   "owner": "f03053508",
+   "capacity": 812848330571776,
+   "agent": 135,
+   "groups": {
+    "miner": 330,
+    "owner": 69,
+    "keys": 65,
+    "peer": 61,
+    "net": 19
+   }
+  },
+  {
+   "id": "f03166688",
+   "owner": "f03053508",
+   "capacity": 840439200481280,
+   "agent": 135,
+   "groups": {
+    "miner": 327,
+    "owner": 69,
+    "keys": 65,
+    "peer": 61,
+    "net": 19
+   }
+  },
+  {
+   "id": "f03175111",
+   "owner": "f03229866",
+   "capacity": 8192117541175296,
+   "agent": 186,
+   "groups": {
+    "miner": 21,
+    "owner": 7,
+    "keys": 9,
+    "peer": 9,
+    "net": 9
+   }
+  },
+  {
+   "id": "f03175168",
+   "owner": "f03229866",
+   "capacity": 8082647414734848,
+   "agent": 186,
+   "groups": {
+    "miner": 22,
+    "owner": 7,
+    "keys": 9,
+    "peer": 9,
+    "net": 9
+   }
+  },
+  {
+   "id": "f03178077",
+   "owner": "f03651979",
+   "capacity": 2569524314374144,
+   "groups": {
+    "miner": 215,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03178144",
+   "owner": "f03651979",
+   "capacity": 2574643915390976,
+   "groups": {
+    "miner": 214,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03179555",
+   "owner": "f01986938",
+   "capacity": 1570824158969856,
+   "groups": {
+    "miner": 275,
+    "owner": 16,
+    "keys": 17,
+    "peer": 18,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03179570",
+   "owner": "f01986938",
+   "capacity": 3752392667430912,
+   "groups": {
+    "miner": 131,
+    "owner": 16,
+    "keys": 17,
+    "peer": 18,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03179572",
+   "owner": "f01986938",
+   "capacity": 2666418776571904,
+   "groups": {
+    "miner": 206,
+    "owner": 16,
+    "keys": 17,
+    "peer": 18,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03192503",
+   "owner": "f03644092",
+   "capacity": 2326910201757696,
+   "agent": 235,
+   "groups": {
+    "miner": 232,
+    "owner": 53,
+    "keys": 49,
+    "peer": 45,
+    "net": 20
+   }
+  },
+  {
+   "id": "f03199233",
+   "owner": "f03636147",
+   "capacity": 4605648050323456,
+   "groups": {
+    "miner": 85,
+    "owner": 52,
+    "keys": 48,
+    "peer": 15,
+    "net": 13
+   }
+  },
+  {
+   "id": "f03214937",
+   "owner": "f01986938",
+   "capacity": 2676967216250880,
+   "groups": {
+    "miner": 204,
+    "owner": 16,
+    "keys": 17,
+    "peer": 18,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03220172",
+   "owner": "f03219561",
+   "capacity": 581607291355136,
+   "groups": {
+    "miner": 339,
+    "owner": 187,
+    "keys": 178,
+    "peer": 174,
+    "net": 116
+   }
+  },
+  {
+   "id": "f03226666",
+   "owner": "f03742980",
+   "capacity": 4405571293806592,
+   "groups": {
+    "miner": 96,
+    "owner": 6,
+    "keys": 8,
+    "peer": 8,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03226668",
+   "owner": "f03742980",
+   "capacity": 4419658786537472,
+   "groups": {
+    "miner": 94,
+    "owner": 6,
+    "keys": 8,
+    "peer": 8,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03228920",
+   "owner": "f03221540",
+   "capacity": 30786325577728,
+   "agent": 185,
+   "groups": {
+    "miner": 412,
+    "owner": 181,
+    "keys": 172,
+    "peer": 168,
+    "net": 110
+   }
+  },
+  {
+   "id": "f03228923",
+   "owner": "f03221540",
+   "capacity": 41781441855488,
+   "agent": 185,
+   "groups": {
+    "miner": 410,
+    "owner": 181,
+    "keys": 172,
+    "peer": 168,
+    "net": 110
+   }
+  },
+  {
+   "id": "f03229932",
+   "owner": "f01986938",
+   "capacity": 2697376900841472,
+   "groups": {
+    "miner": 201,
+    "owner": 16,
+    "keys": 17,
+    "peer": 18,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03229933",
+   "owner": "f01986938",
+   "capacity": 2706894548369408,
+   "groups": {
+    "miner": 199,
+    "owner": 16,
+    "keys": 17,
+    "peer": 18,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03230392",
+   "owner": "f03231794",
+   "capacity": 1998568541913088,
+   "groups": {
+    "miner": 250,
+    "owner": 126,
+    "keys": 122,
+    "peer": 119,
+    "net": 4
+   }
+  },
+  {
+   "id": "f03230401",
+   "owner": "f03757667",
+   "capacity": 2006608720691200,
+   "groups": {
+    "miner": 249,
+    "owner": 125,
+    "keys": 121,
+    "peer": 118,
+    "net": 4
+   }
+  },
+  {
+   "id": "f03231117",
+   "owner": "f01986938",
+   "capacity": 814978634350592,
+   "groups": {
+    "miner": 329,
+    "owner": 16,
+    "keys": 17,
+    "peer": 18,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03231121",
+   "owner": "f01986938",
+   "capacity": 812126776066048,
+   "groups": {
+    "miner": 331,
+    "owner": 16,
+    "keys": 17,
+    "peer": 18,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03231999",
+   "owner": "f02951814",
+   "capacity": 5007244672368640,
+   "groups": {
+    "miner": 75,
+    "owner": 29,
+    "keys": 29,
+    "peer": 28,
+    "net": 11
+   }
+  },
+  {
+   "id": "f03232222",
+   "owner": "f02951814",
+   "capacity": 1928096718520320,
+   "groups": {
+    "miner": 256,
+    "owner": 29,
+    "keys": 29,
+    "peer": 28,
+    "net": 11
+   }
+  },
+  {
+   "id": "f03233000",
+   "owner": "f03550521",
+   "capacity": 2672809687908352,
+   "groups": {
+    "miner": 205,
+    "owner": 45,
+    "keys": 41,
+    "peer": 39,
+    "net": 35
+   }
+  },
+  {
+   "id": "f03233333",
+   "owner": "f03233419",
+   "capacity": 4407151841771520,
+   "agent": 189,
+   "groups": {
+    "miner": 95,
+    "owner": 32,
+    "keys": 31,
+    "peer": 30,
+    "net": 19
+   }
+  },
+  {
+   "id": "f03234222",
+   "owner": "f03550418",
+   "capacity": 1411223174250496,
+   "groups": {
+    "miner": 279,
+    "owner": 139,
+    "keys": 135,
+    "peer": 132,
+    "net": 11
+   }
+  },
+  {
+   "id": "f03234631",
+   "owner": "f03713286",
+   "capacity": 112253265248256,
+   "groups": {
+    "miner": 391,
+    "owner": 237,
+    "keys": 222,
+    "peer": 215,
+    "net": 146
+   }
+  },
+  {
+   "id": "f03236778",
+   "owner": "f03550521",
+   "capacity": 2640202296197120,
+   "groups": {
+    "miner": 209,
+    "owner": 45,
+    "keys": 41,
+    "peer": 39,
+    "net": 35
+   }
+  },
+  {
+   "id": "f03237572",
+   "owner": "f03500020",
+   "capacity": 114589727457280,
+   "groups": {
+    "miner": 390,
+    "owner": 236,
+    "keys": 221,
+    "peer": 214,
+    "net": 145
+   }
+  },
+  {
+   "id": "f03252730",
+   "owner": "f03085528",
+   "capacity": 1355388599402496,
+   "groups": {
+    "miner": 285,
+    "owner": 68,
+    "keys": 64,
+    "peer": 60,
+    "net": 30
+   }
+  },
+  {
+   "id": "f03253411",
+   "owner": "f02951819",
+   "capacity": 3994113426849792,
+   "groups": {
+    "miner": 114,
+    "owner": 34,
+    "keys": 32,
+    "peer": 31,
+    "net": 22
+   }
+  },
+  {
+   "id": "f03253497",
+   "owner": "f03253688",
+   "capacity": 2859657945153536,
+   "groups": {
+    "miner": 183,
+    "owner": 103,
+    "keys": 99,
+    "peer": 95,
+    "net": 57
+   }
+  },
+  {
+   "id": "f03253580",
+   "owner": "f03253678",
+   "capacity": 4261363471876096,
+   "groups": {
+    "miner": 103,
+    "owner": 59,
+    "keys": 55,
+    "peer": 51,
+    "net": 46
+   }
+  },
+  {
+   "id": "f03260592",
+   "owner": "f03261436",
+   "capacity": 1574844248358912,
+   "agent": 205,
+   "groups": {
+    "miner": 274,
+    "owner": 33,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f03270850",
+   "owner": "f03275972",
+   "capacity": 309237645312,
+   "groups": {
+    "miner": 418,
+    "owner": 255,
+    "keys": 239,
+    "peer": 183,
+    "net": 120
+   }
+  },
+  {
+   "id": "f03275917",
+   "owner": "f03278453",
+   "capacity": 4479616529989632,
+   "groups": {
+    "miner": 90,
+    "owner": 13,
+    "keys": 7,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03276663",
+   "owner": "f03200943",
+   "capacity": 2014545820254208,
+   "groups": {
+    "miner": 247,
+    "owner": 27,
+    "keys": 7,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03276671",
+   "owner": "f03278453",
+   "capacity": 1097724921380864,
+   "groups": {
+    "miner": 308,
+    "owner": 13,
+    "keys": 7,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03284098",
+   "owner": "f03338222",
+   "capacity": 2555058864521216,
+   "groups": {
+    "miner": 220,
+    "owner": 116,
+    "keys": 112,
+    "peer": 108,
+    "net": 5
+   }
+  },
+  {
+   "id": "f03291373",
+   "owner": "f03261436",
+   "capacity": 127783866990592,
+   "agent": 205,
+   "groups": {
+    "miner": 389,
+    "owner": 33,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f03298637",
+   "owner": "f03278453",
+   "capacity": 4359357445701632,
+   "groups": {
+    "miner": 100,
+    "owner": 13,
+    "keys": 7,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03298672",
+   "owner": "f03321657",
+   "capacity": 5011745798094848,
+   "groups": {
+    "miner": 73,
+    "owner": 49,
+    "keys": 45,
+    "peer": 43,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03298673",
+   "owner": "f03321648",
+   "capacity": 5011196042280960,
+   "groups": {
+    "miner": 74,
+    "owner": 50,
+    "keys": 46,
+    "peer": 44,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03299999",
+   "owner": "f03369888",
+   "capacity": 2822102751117312,
+   "agent": 212,
+   "groups": {
+    "miner": 188,
+    "owner": 108,
+    "keys": 104,
+    "peer": 100,
+    "net": 62
+   }
+  },
+  {
+   "id": "f03300709",
+   "owner": "f03261436",
+   "capacity": 1026428464267264,
+   "agent": 205,
+   "groups": {
+    "miner": 316,
+    "owner": 33,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f03308920",
+   "owner": "f03321641",
+   "capacity": 4075786524950528,
+   "groups": {
+    "miner": 109,
+    "owner": 61,
+    "keys": 57,
+    "peer": 53,
+    "net": 27
+   }
+  },
+  {
+   "id": "f03308922",
+   "owner": "f03321637",
+   "capacity": 3557160634023936,
+   "groups": {
+    "miner": 139,
+    "owner": 78,
+    "keys": 74,
+    "peer": 70,
+    "net": 27
+   }
+  },
+  {
+   "id": "f03308933",
+   "owner": "f03321633",
+   "capacity": 3760295407255552,
+   "groups": {
+    "miner": 129,
+    "owner": 74,
+    "keys": 70,
+    "peer": 66,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03321072",
+   "owner": "f03261436",
+   "capacity": 2537363599261696,
+   "agent": 205,
+   "groups": {
+    "miner": 222,
+    "owner": 33,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f03321215",
+   "owner": "f02951819",
+   "capacity": 3989131264786432,
+   "groups": {
+    "miner": 115,
+    "owner": 34,
+    "keys": 32,
+    "peer": 31,
+    "net": 22
+   }
+  },
+  {
+   "id": "f03325538",
+   "owner": "f03326109",
+   "capacity": 4013389240074240,
+   "groups": {
+    "miner": 113,
+    "owner": 63,
+    "keys": 59,
+    "peer": 55,
+    "net": 48
+   }
+  },
+  {
+   "id": "f03336022",
+   "owner": "f03777919",
+   "capacity": 3236859152957440,
+   "groups": {
+    "miner": 168,
+    "owner": 9,
+    "keys": 11,
+    "peer": 11,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03336023",
+   "owner": "f03777919",
+   "capacity": 2681708860145664,
+   "groups": {
+    "miner": 202,
+    "owner": 9,
+    "keys": 11,
+    "peer": 11,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03340635",
+   "owner": "f03742980",
+   "capacity": 3656460277907456,
+   "groups": {
+    "miner": 134,
+    "owner": 6,
+    "keys": 8,
+    "peer": 8,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03348688",
+   "owner": "f03278453",
+   "capacity": 4033970723356672,
+   "groups": {
+    "miner": 111,
+    "owner": 13,
+    "keys": 7,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03348693",
+   "owner": "f03654725",
+   "capacity": 4455736511823872,
+   "groups": {
+    "miner": 92,
+    "owner": 57,
+    "keys": 53,
+    "peer": 49,
+    "net": 43
+   }
+  },
+  {
+   "id": "f03349417",
+   "owner": "f03278453",
+   "capacity": 4148800968982528,
+   "groups": {
+    "miner": 105,
+    "owner": 13,
+    "keys": 7,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03358608",
+   "owner": "f03358826",
+   "capacity": 7480046323236864,
+   "groups": {
+    "miner": 28,
+    "owner": 38,
+    "keys": 36,
+    "peer": 26,
+    "net": 11
+   }
+  },
+  {
+   "id": "f03363420",
+   "owner": "f03261436",
+   "capacity": 2432016641425408,
+   "agent": 205,
+   "groups": {
+    "miner": 228,
+    "owner": 33,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f03367915",
+   "owner": "f03650877",
+   "capacity": 4951959853334528,
+   "groups": {
+    "miner": 77,
+    "owner": 4,
+    "keys": 4,
+    "peer": 4,
+    "net": 6
+   }
+  },
+  {
+   "id": "f03368008",
+   "owner": "f03650877",
+   "capacity": 2737268557086720,
+   "groups": {
+    "miner": 196,
+    "owner": 4,
+    "keys": 4,
+    "peer": 4,
+    "net": 6
+   }
+  },
+  {
+   "id": "f03373337",
+   "owner": "f03747931",
+   "capacity": 6469148460711936,
+   "groups": {
+    "miner": 42,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03373373",
+   "owner": "f03747931",
+   "capacity": 6330919233257472,
+   "groups": {
+    "miner": 45,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03373733",
+   "owner": "f03747931",
+   "capacity": 6342532824825856,
+   "groups": {
+    "miner": 43,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03377773",
+   "owner": "f03747931",
+   "capacity": 6337619382239232,
+   "groups": {
+    "miner": 44,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03377777",
+   "owner": "f03481439",
+   "capacity": 1942287290466304,
+   "groups": {
+    "miner": 252,
+    "owner": 128,
+    "keys": 124,
+    "peer": 121,
+    "net": 9
+   }
+  },
+  {
+   "id": "f03377778",
+   "owner": "f03747931",
+   "capacity": 6597653882208256,
+   "groups": {
+    "miner": 36,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03378086",
+   "owner": "f03085528",
+   "capacity": 2568562241699840,
+   "groups": {
+    "miner": 216,
+    "owner": 68,
+    "keys": 64,
+    "peer": 60,
+    "net": 30
+   }
+  },
+  {
+   "id": "f03380845",
+   "owner": "f03261436",
+   "capacity": 771788443222016,
+   "agent": 205,
+   "groups": {
+    "miner": 334,
+    "owner": 33,
+    "keys": 6,
+    "peer": 7,
+    "net": 8
+   }
+  },
+  {
+   "id": "f03383926",
+   "owner": "f03383788",
+   "capacity": 139019501436928,
+   "groups": {
+    "miner": 387,
+    "owner": 234,
+    "keys": 219,
+    "peer": 212,
+    "net": 143
+   }
+  },
+  {
+   "id": "f03385456",
+   "owner": "f03651979",
+   "capacity": 3086707096289280,
+   "groups": {
+    "miner": 178,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03385462",
+   "owner": "f03651979",
+   "capacity": 3117802659512320,
+   "groups": {
+    "miner": 174,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03402285",
+   "owner": "f03651979",
+   "capacity": 3100450991636480,
+   "groups": {
+    "miner": 176,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03402308",
+   "owner": "f03651979",
+   "capacity": 3112064583204864,
+   "groups": {
+    "miner": 175,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03402347",
+   "owner": "f03651979",
+   "capacity": 3427177743777792,
+   "groups": {
+    "miner": 154,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03402379",
+   "owner": "f03651979",
+   "capacity": 3442364748136448,
+   "groups": {
+    "miner": 153,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03408862",
+   "owner": "f02951816",
+   "capacity": 4959587715252224,
+   "groups": {
+    "miner": 76,
+    "owner": 51,
+    "keys": 47,
+    "peer": 26,
+    "net": 11
+   }
+  },
+  {
+   "id": "f03468521",
+   "owner": "f03496249",
+   "capacity": 1464927445319680,
+   "groups": {
+    "miner": 277,
+    "owner": 137,
+    "keys": 133,
+    "peer": 116,
+    "net": 72
+   }
+  },
+  {
+   "id": "f03493414",
+   "owner": "f03500061",
+   "capacity": 561781722316800,
+   "groups": {
+    "miner": 340,
+    "owner": 188,
+    "keys": 179,
+    "peer": 116,
+    "net": 72
+   }
+  },
+  {
+   "id": "f03498626",
+   "owner": "f03728581",
+   "capacity": 552745111126016,
+   "groups": {
+    "miner": 342,
+    "owner": 190,
+    "keys": 181,
+    "peer": 176,
+    "net": 29
+   }
+  },
+  {
+   "id": "f03499693",
+   "owner": "f03516064",
+   "capacity": 3584579705241600,
+   "groups": {
+    "miner": 138,
+    "owner": 77,
+    "keys": 73,
+    "peer": 69,
+    "net": 5
+   }
+  },
+  {
+   "id": "f03499694",
+   "owner": "f03516055",
+   "capacity": 3536579150741504,
+   "groups": {
+    "miner": 142,
+    "owner": 80,
+    "keys": 76,
+    "peer": 72,
+    "net": 5
+   }
+  },
+  {
+   "id": "f03499888",
+   "owner": "f03048437",
+   "capacity": 7926344964898816,
+   "agent": 133,
+   "groups": {
+    "miner": 24,
+    "owner": 10,
+    "keys": 12,
+    "peer": 12,
+    "net": 12
+   }
+  },
+  {
+   "id": "f03499999",
+   "owner": "f03524241",
+   "capacity": 1934281471426560,
+   "groups": {
+    "miner": 254,
+    "owner": 130,
+    "keys": 126,
+    "peer": 123,
+    "net": 53
+   }
+  },
+  {
+   "id": "f03500000",
+   "owner": "f03524244",
+   "capacity": 1940638023024640,
+   "groups": {
+    "miner": 253,
+    "owner": 129,
+    "keys": 125,
+    "peer": 122,
+    "net": 53
+   }
+  },
+  {
+   "id": "f03509518",
+   "owner": "f03513636",
+   "capacity": 443274984685568,
+   "groups": {
+    "miner": 351,
+    "owner": 199,
+    "keys": 189,
+    "peer": 183,
+    "net": 120
+   }
+  },
+  {
+   "id": "f03510628",
+   "owner": "f02951814",
+   "capacity": 4215424501678080,
+   "groups": {
+    "miner": 104,
+    "owner": 29,
+    "keys": 29,
+    "peer": 28,
+    "net": 11
+   }
+  },
+  {
+   "id": "f03511111",
+   "owner": "f03511510",
+   "capacity": 799551111823360,
+   "groups": {
+    "miner": 333,
+    "owner": 183,
+    "keys": 174,
+    "peer": 170,
+    "net": 112
+   }
+  },
+  {
+   "id": "f03519199",
+   "owner": "f02950326",
+   "capacity": 3494660269932544,
+   "agent": 92,
+   "groups": {
+    "miner": 146,
+    "owner": 15,
+    "keys": 16,
+    "peer": 17,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03519200",
+   "owner": "f02950326",
+   "capacity": 3535067322253312,
+   "agent": 92,
+   "groups": {
+    "miner": 143,
+    "owner": 15,
+    "keys": 16,
+    "peer": 17,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03519208",
+   "owner": "f02950326",
+   "capacity": 3625570873114624,
+   "agent": 92,
+   "groups": {
+    "miner": 135,
+    "owner": 15,
+    "keys": 16,
+    "peer": 17,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03526491",
+   "owner": "f03526655",
+   "capacity": 1435068832677888,
+   "groups": {
+    "miner": 278,
+    "owner": 138,
+    "keys": 134,
+    "peer": 131,
+    "net": 11
+   }
+  },
+  {
+   "id": "f03526821",
+   "owner": "f03532297",
+   "capacity": 5099534929625088,
+   "groups": {
+    "miner": 71,
+    "owner": 30,
+    "keys": 30,
+    "peer": 29,
+    "net": 4
+   }
+  },
+  {
+   "id": "f03529375",
+   "owner": "f02090097",
+   "capacity": 2821896592687104,
+   "groups": {
+    "miner": 189,
+    "owner": 109,
+    "keys": 105,
+    "peer": 101,
+    "net": 63
+   }
+  },
+  {
+   "id": "f03533741",
+   "owner": "f03705817",
+   "capacity": 996638571102208,
+   "groups": {
+    "miner": 320,
+    "owner": 174,
+    "keys": 168,
+    "peer": 164,
+    "net": 105
+   }
+  },
+  {
+   "id": "f03537164",
+   "owner": "f03537872",
+   "capacity": 543674140196864,
+   "groups": {
+    "miner": 344,
+    "owner": 192,
+    "keys": 183,
+    "peer": 125,
+    "net": 75
+   }
+  },
+  {
+   "id": "f03540144",
+   "owner": "f03777919",
+   "capacity": 7253650007130112,
+   "groups": {
+    "miner": 31,
+    "owner": 9,
+    "keys": 11,
+    "peer": 11,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03540147",
+   "owner": "f03741872",
+   "capacity": 7238016326172672,
+   "groups": {
+    "miner": 32,
+    "owner": 39,
+    "keys": 37,
+    "peer": 35,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03540153",
+   "owner": "f03777919",
+   "capacity": 7631813287608320,
+   "groups": {
+    "miner": 27,
+    "owner": 9,
+    "keys": 11,
+    "peer": 11,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03558501",
+   "owner": "f03558712",
+   "capacity": 3959410091098112,
+   "groups": {
+    "miner": 117,
+    "owner": 65,
+    "keys": 61,
+    "peer": 57,
+    "net": 5
+   }
+  },
+  {
+   "id": "f03558637",
+   "owner": "f03558700",
+   "capacity": 1551857583390720,
+   "groups": {
+    "miner": 276,
+    "owner": 136,
+    "keys": 132,
+    "peer": 130,
+    "net": 80
+   }
+  },
+  {
+   "id": "f03559187",
+   "owner": "f03737061",
+   "capacity": 3698825835315200,
+   "groups": {
+    "miner": 133,
+    "owner": 20,
+    "keys": 21,
+    "peer": 22,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03559991",
+   "owner": "f03684197",
+   "capacity": 6202997927313408,
+   "agent": 244,
+   "groups": {
+    "miner": 48,
+    "owner": 3,
+    "keys": 3,
+    "peer": 3,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03559992",
+   "owner": "f03684197",
+   "capacity": 6103801362644992,
+   "agent": 244,
+   "groups": {
+    "miner": 53,
+    "owner": 3,
+    "keys": 3,
+    "peer": 3,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03559993",
+   "owner": "f03684197",
+   "capacity": 6209732436033536,
+   "agent": 244,
+   "groups": {
+    "miner": 47,
+    "owner": 3,
+    "keys": 3,
+    "peer": 3,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03559994",
+   "owner": "f03684197",
+   "capacity": 6221964502892544,
+   "agent": 244,
+   "groups": {
+    "miner": 46,
+    "owner": 3,
+    "keys": 3,
+    "peer": 3,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03559995",
+   "owner": "f03684197",
+   "capacity": 6198015765250048,
+   "agent": 244,
+   "groups": {
+    "miner": 49,
+    "owner": 3,
+    "keys": 3,
+    "peer": 3,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03567898",
+   "owner": "f03747931",
+   "capacity": 4362346742939648,
+   "groups": {
+    "miner": 99,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03567899",
+   "owner": "f03747931",
+   "capacity": 4787995181842432,
+   "groups": {
+    "miner": 79,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03573377",
+   "owner": "f03684197",
+   "capacity": 9491946443636736,
+   "agent": 244,
+   "groups": {
+    "miner": 14,
+    "owner": 3,
+    "keys": 3,
+    "peer": 3,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03573579",
+   "owner": "f03684197",
+   "capacity": 9582621793189888,
+   "agent": 244,
+   "groups": {
+    "miner": 8,
+    "owner": 3,
+    "keys": 3,
+    "peer": 3,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03577777",
+   "owner": "f03747931",
+   "capacity": 4732847801761792,
+   "groups": {
+    "miner": 80,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03577778",
+   "owner": "f03747931",
+   "capacity": 4620216579391488,
+   "groups": {
+    "miner": 84,
+    "owner": 2,
+    "keys": 2,
+    "peer": 2,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03582468",
+   "owner": "f03684197",
+   "capacity": 9493973668200448,
+   "agent": 244,
+   "groups": {
+    "miner": 13,
+    "owner": 3,
+    "keys": 3,
+    "peer": 3,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03588888",
+   "owner": "f03684197",
+   "capacity": 8207785581871104,
+   "agent": 244,
+   "groups": {
+    "miner": 20,
+    "owner": 3,
+    "keys": 3,
+    "peer": 3,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03593579",
+   "owner": "f03684197",
+   "capacity": 8340963927785472,
+   "agent": 244,
+   "groups": {
+    "miner": 19,
+    "owner": 3,
+    "keys": 3,
+    "peer": 3,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03601451",
+   "owner": "f03669997",
+   "capacity": 3157453797588992,
+   "groups": {
+    "miner": 171,
+    "owner": 97,
+    "keys": 93,
+    "peer": 89,
+    "net": 30
+   }
+  },
+  {
+   "id": "f03601955",
+   "owner": "f03777919",
+   "capacity": 2456755653050368,
+   "groups": {
+    "miner": 226,
+    "owner": 9,
+    "keys": 11,
+    "peer": 11,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03601967",
+   "owner": "f03742980",
+   "capacity": 4659008724008960,
+   "groups": {
+    "miner": 82,
+    "owner": 6,
+    "keys": 8,
+    "peer": 8,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03601993",
+   "owner": "f03742980",
+   "capacity": 4724773263245312,
+   "groups": {
+    "miner": 81,
+    "owner": 6,
+    "keys": 8,
+    "peer": 8,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03602120",
+   "owner": "f03242012",
+   "capacity": 546594717958144,
+   "groups": {
+    "miner": 343,
+    "owner": 191,
+    "keys": 182,
+    "peer": 177,
+    "net": 76
+   }
+  },
+  {
+   "id": "f03602430",
+   "owner": "f03747190",
+   "capacity": 9723805958144,
+   "groups": {
+    "miner": 416,
+    "owner": 253,
+    "keys": 3,
+    "peer": 3,
+    "net": 1
+   }
+  },
+  {
+   "id": "f03603117",
+   "owner": "f03736147",
+   "capacity": 4430688262553600,
+   "groups": {
+    "miner": 93,
+    "owner": 11,
+    "keys": 13,
+    "peer": 13,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03605367",
+   "owner": "f03605750",
+   "capacity": 2225377174880256,
+   "groups": {
+    "miner": 240,
+    "owner": 56,
+    "keys": 52,
+    "peer": 48,
+    "net": 41
+   }
+  },
+  {
+   "id": "f03605368",
+   "owner": "f03605750",
+   "capacity": 2251799813685248,
+   "groups": {
+    "miner": 234,
+    "owner": 56,
+    "keys": 52,
+    "peer": 48,
+    "net": 41
+   }
+  },
+  {
+   "id": "f03606153",
+   "owner": "f03200943",
+   "capacity": 1767018265051136,
+   "groups": {
+    "miner": 260,
+    "owner": 27,
+    "keys": 7,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03607310",
+   "owner": "f03737061",
+   "capacity": 2234997901623296,
+   "groups": {
+    "miner": 238,
+    "owner": 20,
+    "keys": 21,
+    "peer": 22,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03609158",
+   "owner": "f02088713",
+   "capacity": 1255951516565504,
+   "groups": {
+    "miner": 288,
+    "owner": 73,
+    "keys": 69,
+    "peer": 65,
+    "net": 54
+   }
+  },
+  {
+   "id": "f03610683",
+   "owner": "f03611720",
+   "capacity": 3887220280786944,
+   "groups": {
+    "miner": 120,
+    "owner": 70,
+    "keys": 66,
+    "peer": 62,
+    "net": 5
+   }
+  },
+  {
+   "id": "f03611998",
+   "owner": "f03053511",
+   "capacity": 5131730004475904,
+   "agent": 136,
+   "groups": {
+    "miner": 70,
+    "owner": 48,
+    "keys": 44,
+    "peer": 42,
+    "net": 38
+   }
+  },
+  {
+   "id": "f03612600",
+   "owner": "f03616110",
+   "capacity": 2105736565882880,
+   "groups": {
+    "miner": 243,
+    "owner": 122,
+    "keys": 118,
+    "peer": 114,
+    "net": 71
+   }
+  },
+  {
+   "id": "f03614020",
+   "owner": "f03616112",
+   "capacity": 2347354246086656,
+   "groups": {
+    "miner": 231,
+    "owner": 118,
+    "keys": 114,
+    "peer": 110,
+    "net": 68
+   }
+  },
+  {
+   "id": "f03614397",
+   "owner": "f03616111",
+   "capacity": 4541704577220608,
+   "groups": {
+    "miner": 86,
+    "owner": 54,
+    "keys": 50,
+    "peer": 46,
+    "net": 39
+   }
+  },
+  {
+   "id": "f03615571",
+   "owner": "f03616113",
+   "capacity": 4500816488562688,
+   "groups": {
+    "miner": 88,
+    "owner": 55,
+    "keys": 51,
+    "peer": 47,
+    "net": 40
+   }
+  },
+  {
+   "id": "f03619143",
+   "owner": "f03620516",
+   "capacity": 1371778194604032,
+   "groups": {
+    "miner": 282,
+    "owner": 142,
+    "keys": 138,
+    "peer": 135,
+    "net": 83
+   }
+  },
+  {
+   "id": "f03619150",
+   "owner": "f03620519",
+   "capacity": 1370884841406464,
+   "groups": {
+    "miner": 283,
+    "owner": 143,
+    "keys": 139,
+    "peer": 136,
+    "net": 84
+   }
+  },
+  {
+   "id": "f03620433",
+   "owner": "f03737061",
+   "capacity": 2771112899379200,
+   "groups": {
+    "miner": 193,
+    "owner": 20,
+    "keys": 21,
+    "peer": 22,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03620434",
+   "owner": "f03737061",
+   "capacity": 2662604845613056,
+   "groups": {
+    "miner": 207,
+    "owner": 20,
+    "keys": 21,
+    "peer": 22,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03620441",
+   "owner": "f03737061",
+   "capacity": 2708715614502912,
+   "groups": {
+    "miner": 198,
+    "owner": 20,
+    "keys": 21,
+    "peer": 22,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03620442",
+   "owner": "f03737061",
+   "capacity": 2608694416113664,
+   "groups": {
+    "miner": 212,
+    "owner": 20,
+    "keys": 21,
+    "peer": 22,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03620446",
+   "owner": "f03736147",
+   "capacity": 2652400003317760,
+   "groups": {
+    "miner": 208,
+    "owner": 11,
+    "keys": 13,
+    "peer": 13,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03620447",
+   "owner": "f03736147",
+   "capacity": 2710742839066624,
+   "groups": {
+    "miner": 197,
+    "owner": 11,
+    "keys": 13,
+    "peer": 13,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03623016",
+   "owner": "f03632590",
+   "capacity": 10381210832338944,
+   "groups": {
+    "miner": 6,
+    "owner": 21,
+    "keys": 22,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03623017",
+   "owner": "f03632590",
+   "capacity": 1020346790576128,
+   "groups": {
+    "miner": 317,
+    "owner": 21,
+    "keys": 22,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03623218",
+   "owner": "f03162635",
+   "capacity": 299410760138752,
+   "groups": {
+    "miner": 364,
+    "owner": 213,
+    "keys": 203,
+    "peer": 197,
+    "net": 76
+   }
+  },
+  {
+   "id": "f03623232",
+   "owner": "f03623449",
+   "capacity": 4031943498792960,
+   "groups": {
+    "miner": 112,
+    "owner": 62,
+    "keys": 58,
+    "peer": 54,
+    "net": 5
+   }
+  },
+  {
+   "id": "f03624256",
+   "owner": "f03653941",
+   "capacity": 2560865660305408,
+   "groups": {
+    "miner": 219,
+    "owner": 37,
+    "keys": 35,
+    "peer": 34,
+    "net": 20
+   }
+  },
+  {
+   "id": "f03629397",
+   "owner": "f03629389",
+   "capacity": 153897268150272,
+   "groups": {
+    "miner": 386,
+    "owner": 233,
+    "keys": 218,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03630883",
+   "owner": "f02088713",
+   "capacity": 2512727666851840,
+   "groups": {
+    "miner": 225,
+    "owner": 73,
+    "keys": 69,
+    "peer": 65,
+    "net": 54
+   }
+  },
+  {
+   "id": "f03632480",
+   "owner": "f03829029",
+   "capacity": 1125487589982208,
+   "groups": {
+    "miner": 301,
+    "owner": 159,
+    "keys": 155,
+    "peer": 151,
+    "net": 98
+   }
+  },
+  {
+   "id": "f03637813",
+   "owner": "f03653941",
+   "capacity": 2530388572372992,
+   "groups": {
+    "miner": 223,
+    "owner": 37,
+    "keys": 35,
+    "peer": 34,
+    "net": 20
+   }
+  },
+  {
+   "id": "f03637821",
+   "owner": "f03653941",
+   "capacity": 2527880311472128,
+   "groups": {
+    "miner": 224,
+    "owner": 37,
+    "keys": 35,
+    "peer": 34,
+    "net": 20
+   }
+  },
+  {
+   "id": "f03641915",
+   "owner": "f03651979",
+   "capacity": 1745234190925824,
+   "groups": {
+    "miner": 261,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03641951",
+   "owner": "f03651979",
+   "capacity": 1621401693847552,
+   "groups": {
+    "miner": 270,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03641955",
+   "owner": "f03651979",
+   "capacity": 1626349496172544,
+   "groups": {
+    "miner": 268,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03641964",
+   "owner": "f03651979",
+   "capacity": 1620130383527936,
+   "groups": {
+    "miner": 271,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03641974",
+   "owner": "f03651979",
+   "capacity": 1623188400242688,
+   "groups": {
+    "miner": 269,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03641984",
+   "owner": "f03651979",
+   "capacity": 1637344612450304,
+   "groups": {
+    "miner": 267,
+    "owner": 5,
+    "keys": 5,
+    "peer": 6,
+    "net": 2
+   }
+  },
+  {
+   "id": "f03644142",
+   "owner": "f03644272",
+   "capacity": 3547883504664576,
+   "groups": {
+    "miner": 141,
+    "owner": 79,
+    "keys": 75,
+    "peer": 71,
+    "net": 16
+   }
+  },
+  {
+   "id": "f03644166",
+   "owner": "f03632590",
+   "capacity": 2553787554201600,
+   "groups": {
+    "miner": 221,
+    "owner": 21,
+    "keys": 22,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03644168",
+   "owner": "f03632590",
+   "capacity": 2637247358697472,
+   "groups": {
+    "miner": 210,
+    "owner": 21,
+    "keys": 22,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03644528",
+   "owner": "f03200943",
+   "capacity": 1030792151040000,
+   "groups": {
+    "miner": 315,
+    "owner": 27,
+    "keys": 7,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03645007",
+   "owner": "f03645046",
+   "capacity": 3474284945080320,
+   "groups": {
+    "miner": 147,
+    "owner": 82,
+    "keys": 78,
+    "peer": 74,
+    "net": 16
+   }
+  },
+  {
+   "id": "f03645883",
+   "owner": "f03646518",
+   "capacity": 3029807369551872,
+   "groups": {
+    "miner": 180,
+    "owner": 100,
+    "keys": 96,
+    "peer": 92,
+    "net": 28
+   }
+  },
+  {
+   "id": "f03645884",
+   "owner": "f03646519",
+   "capacity": 3143744261980160,
+   "groups": {
+    "miner": 172,
+    "owner": 98,
+    "keys": 94,
+    "peer": 90,
+    "net": 28
+   }
+  },
+  {
+   "id": "f03645885",
+   "owner": "f03646520",
+   "capacity": 3265412095541248,
+   "groups": {
+    "miner": 166,
+    "owner": 94,
+    "keys": 90,
+    "peer": 86,
+    "net": 16
+   }
+  },
+  {
+   "id": "f03646493",
+   "owner": "f03646517",
+   "capacity": 3195799265607680,
+   "groups": {
+    "miner": 170,
+    "owner": 96,
+    "keys": 92,
+    "peer": 88,
+    "net": 45
+   }
+  },
+  {
+   "id": "f03649204",
+   "owner": "f03650877",
+   "capacity": 5505770116349952,
+   "groups": {
+    "miner": 59,
+    "owner": 4,
+    "keys": 4,
+    "peer": 4,
+    "net": 6
+   }
+  },
+  {
+   "id": "f03649212",
+   "owner": "f03650877",
+   "capacity": 5427120675225600,
+   "groups": {
+    "miner": 63,
+    "owner": 4,
+    "keys": 4,
+    "peer": 4,
+    "net": 6
+   }
+  },
+  {
+   "id": "f03649217",
+   "owner": "f03650877",
+   "capacity": 5484192200654848,
+   "groups": {
+    "miner": 60,
+    "owner": 4,
+    "keys": 4,
+    "peer": 4,
+    "net": 6
+   }
+  },
+  {
+   "id": "f03649227",
+   "owner": "f03650877",
+   "capacity": 5452203284234240,
+   "groups": {
+    "miner": 61,
+    "owner": 4,
+    "keys": 4,
+    "peer": 4,
+    "net": 6
+   }
+  },
+  {
+   "id": "f03659323",
+   "owner": "f02235672",
+   "capacity": 557899071881216,
+   "groups": {
+    "miner": 341,
+    "owner": 189,
+    "keys": 180,
+    "peer": 175,
+    "net": 76
+   }
+  },
+  {
+   "id": "f03662920",
+   "owner": "f03056535",
+   "capacity": 2567565809287168,
+   "groups": {
+    "miner": 217,
+    "owner": 115,
+    "keys": 111,
+    "peer": 107,
+    "net": 66
+   }
+  },
+  {
+   "id": "f03663680",
+   "owner": "f03663773",
+   "capacity": 3622959532998656,
+   "groups": {
+    "miner": 137,
+    "owner": 76,
+    "keys": 72,
+    "peer": 68,
+    "net": 16
+   }
+  },
+  {
+   "id": "f03663684",
+   "owner": "f03663781",
+   "capacity": 3532799579521024,
+   "groups": {
+    "miner": 144,
+    "owner": 81,
+    "keys": 77,
+    "peer": 73,
+    "net": 16
+   }
+  },
+  {
+   "id": "f03669112",
+   "owner": "f03670005",
+   "capacity": 1974070048456704,
+   "groups": {
+    "miner": 251,
+    "owner": 127,
+    "keys": 123,
+    "peer": 120,
+    "net": 74
+   }
+  },
+  {
+   "id": "f03673681",
+   "owner": "f03674164",
+   "capacity": 1376897795620864,
+   "groups": {
+    "miner": 281,
+    "owner": 141,
+    "keys": 137,
+    "peer": 134,
+    "net": 82
+   }
+  },
+  {
+   "id": "f03678816",
+   "owner": "f03678285",
+   "capacity": 404688998498304,
+   "groups": {
+    "miner": 353,
+    "owner": 201,
+    "keys": 191,
+    "peer": 185,
+    "net": 122
+   }
+  },
+  {
+   "id": "f03680497",
+   "owner": "f03526435",
+   "capacity": 69853348102144,
+   "groups": {
+    "miner": 398,
+    "owner": 240,
+    "keys": 225,
+    "peer": 218,
+    "net": 149
+   }
+  },
+  {
+   "id": "f03703682",
+   "owner": "f02233642",
+   "capacity": 185233349541888,
+   "groups": {
+    "miner": 381,
+    "owner": 229,
+    "keys": 214,
+    "peer": 208,
+    "net": 76
+   }
+  },
+  {
+   "id": "f03706409",
+   "owner": "f03706309",
+   "capacity": 177983444746240,
+   "groups": {
+    "miner": 382,
+    "owner": 230,
+    "keys": 215,
+    "peer": 209,
+    "net": 141
+   }
+  },
+  {
+   "id": "f03711292",
+   "owner": "f03713824",
+   "capacity": 1677304988172288,
+   "groups": {
+    "miner": 265,
+    "owner": 133,
+    "keys": 129,
+    "peer": 127,
+    "net": 4
+   }
+  },
+  {
+   "id": "f03741653",
+   "owner": "f03200943",
+   "capacity": 3422504819359744,
+   "groups": {
+    "miner": 155,
+    "owner": 27,
+    "keys": 7,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03780816",
+   "owner": "f03200943",
+   "capacity": 3750640320774144,
+   "groups": {
+    "miner": 132,
+    "owner": 27,
+    "keys": 7,
+    "peer": 5,
+    "net": 7
+   }
+  },
+  {
+   "id": "f03811354",
+   "owner": "f03811348",
+   "capacity": 68719476736,
+   "groups": {
+    "miner": 420,
+    "owner": 258,
+    "keys": 242,
+    "peer": 234,
+    "net": 165
+   }
+  }
+ ]
+}

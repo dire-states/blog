@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="Number of groups of miners at each level of grouping">
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #6b7280; }
+    .label { fill: #1c1f24; font-weight: 600; }
+    .axis { stroke: #d9dce1; stroke-width: 1; }
+    .bar { fill: #2563eb; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #9aa1ab; }
+      .label { fill: #e6e8eb; }
+      .axis { stroke: #2e333a; }
+      .bar { fill: #60a5fa; }
+    }
+  </style>
+  <text x="20" y="16">Number of groups</text>
+  <path class="bar" d="M56,278V60.0q0,-4 4,-4H116q4,0 4,4V278Z"/>
+  <text class="label" x="88" y="48.0" text-anchor="middle">422</text>
+  <text x="88" y="302" text-anchor="middle">Miner ID</text>
+  <path class="bar" d="M192,278V146.3q0,-4 4,-4H252q4,0 4,4V278Z"/>
+  <text class="label" x="224" y="134.3" text-anchor="middle">258</text>
+  <text x="224" y="302" text-anchor="middle">Owner</text>
+  <path class="bar" d="M328,278V154.7q0,-4 4,-4H388q4,0 4,4V278Z"/>
+  <text class="label" x="360" y="142.7" text-anchor="middle">242</text>
+  <text x="360" y="302" text-anchor="middle">+ keys</text>
+  <path class="bar" d="M464,278V158.9q0,-4 4,-4H524q4,0 4,4V278Z"/>
+  <text class="label" x="496" y="146.9" text-anchor="middle">234</text>
+  <text x="496" y="302" text-anchor="middle">+ peer ID</text>
+  <path class="bar" d="M600,278V195.2q0,-4 4,-4H660q4,0 4,4V278Z"/>
+  <text class="label" x="632" y="183.2" text-anchor="middle">165</text>
+  <text x="632" y="302" text-anchor="middle">+ address</text>
+  <line class="axis" x1="20" x2="700" y1="278" y2="278"/>
+  <text x="360" y="332" text-anchor="middle">Miners grouped by</text>
+</svg>
