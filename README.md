@@ -35,6 +35,26 @@ Put images next to the posts, for example in `posts/images/`, and reference them
 relative to the markdown file: `![Alt text](images/chart.png)`. A link to another post's `.md` file
 becomes a link to its page.
 
+## Chinese edition
+
+The blog has a Simplified Chinese edition at `/blog/zh/`. A post's Chinese version is a file next
+to it with `.zh.md` in place of `.md`:
+
+```
+posts/2026-12-09-who-runs-filecoins-miners.md      English, the original
+posts/2026-12-09-who-runs-filecoins-miners.zh.md   Chinese, at /blog/zh/who-runs-filecoins-miners/
+```
+
+The Chinese file has its own `title`, `description` and text, and can be a draft by itself. Date,
+slug, tags and image are those of the English file. A post without a Chinese file is still listed
+on the Chinese index, marked "English", and links to the English page.
+
+- A link to another post's `.md` file leads to that post in the language of the linking post.
+- A chart or image with text in it can have a Chinese copy, by convention `NAME.zh.svg`, which the
+  Chinese post references.
+- The interface text of both editions and the Chinese names of tags are in `src/i18n.mjs`.
+- The terms used are listed in `docs/zh-glossary.md`.
+
 ## Preview
 
 ```bash
@@ -54,6 +74,7 @@ current head, which takes about eight minutes, and writes these files:
 - `data/capacity/YYYY-MM-DD.json`: the snapshot, with the figures for every miner
 - `posts/images/capacity/YYYY-MM-DD-*.svg`: the charts
 - `posts/YYYY-MM-DD-miner-capacity-YYYY-wNN.md`: the post, compared with the previous snapshot
+- the same post and charts in Chinese, as `…-wNN.zh.md` and `…-*.zh.svg`
 
 The post is written as a draft unless `--publish` is given. `--no-fetch` rewrites the latest issue
 from its stored snapshot, and `--date YYYY-MM-DD` rewrites an older one, without asking the node.
@@ -61,7 +82,13 @@ If the node is unreachable or out of sync, the command fails and writes nothing.
 
 A week gets one issue: a second run in the same ISO week is refused unless `--force` is given,
 which replaces the week's issue. Do not edit a generated post by hand; the next render overwrites
-it. Wording lives in the template in `reports/capacity.mjs`.
+it.
+
+Wording lives in one template per language, `reports/capacity/en.mjs` and `zh.mjs`; the figures
+are computed once in `reports/capacity.mjs`. A change to one template usually needs the same change
+in the other. Before anything is written, `reports/capacity/check.mjs` compares the two posts: the
+same headings, the same tables and the same figures. If they differ, the command fails and writes
+nothing. The check compares figures, not the meaning of the sentences around them.
 
 `scripts/publish.sh` wraps the report for unattended use: it pulls, writes the issue with
 `--publish`, commits and pushes. `deploy/README.md` describes how to run it weekly on the node host.
@@ -71,15 +98,16 @@ it. Wording lives in the template in `reports/capacity.mjs`.
 `node reports/operators.mjs` groups the miners of the latest capacity snapshot by owner address and
 by the other links the chain records between them (shared keys, peer IDs, announced addresses), and
 reads the GLIF lending contracts that own some of them. It writes `data/operators/YYYY-MM-DD.json`
-and two charts to `posts/images/operators/`. The post that uses them,
-`posts/2026-12-08-who-runs-filecoins-miners.md`, is written by hand. Peer IDs and network addresses
+and two charts, each in English and Chinese, to `posts/images/operators/`. The post that uses them,
+`posts/2026-12-09-who-runs-filecoins-miners.md`, and its Chinese version are written by hand. Peer IDs and network addresses
 are compared only and never written out.
 
 ## How it works
 
 `build.mjs` scans `posts/`, renders each file with markdown-it, highlights code with Shiki, and
-writes the index, one page per post, one page per tag and an Atom feed (`feed.xml`) to `dist/`. The
-page templates are in `src/templates.mjs` and the styles in `src/style.css`.
+writes the index, one page per post, one page per tag and an Atom feed (`feed.xml`) to `dist/`,
+and the same again under `dist/zh/` for the Chinese edition. The page templates are in
+`src/templates.mjs`, the text of each language in `src/i18n.mjs` and the styles in `src/style.css`.
 
 `.github/workflows/pages.yml` runs the build with `BASE_PATH=/blog/` and deploys `dist/`. In the
 repository settings, Pages must have its source set to "GitHub Actions".

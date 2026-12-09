@@ -2,9 +2,9 @@
 
 These steps set up the report run, once a week, on the host that runs the Lotus nodes, under
 `/opt/dire-states`, next to sector-spiegel, message-mix and fil-release. Each run writes the week's
-issue into a clone of this repo, commits it and pushes to `main`; the push starts the Pages workflow,
-which publishes the post. Your admin login (e.g. `ptrk`) owns the files there, and the service runs
-as root. Run the steps as that login; `sudo` marks what needs root.
+issue, in English and Chinese, into a clone of this repo, commits it and pushes to `main`; the push
+starts the Pages workflow, which publishes the posts. Your admin login (e.g. `ptrk`) owns the files
+there, and the service runs as root. Run the steps as that login; `sudo` marks what needs root.
 
 Unlike the other projects, code, data and posts are one repo, and it is also pushed to from
 elsewhere (hand-written posts, template changes). So the run pulls first and never force-pushes.
@@ -55,7 +55,7 @@ with the one before it.
 ```sh
 cd /opt/dire-states/blog/blog
 sudo NO_PUSH=1 scripts/publish.sh   # ~8 min; writes and commits the issue, no push
-git show --stat                     # one commit: a snapshot, a post and its charts
+git show --stat                     # one commit: a snapshot, and a post and charts per language
 sudo scripts/publish.sh             # pushes the commit above; the post goes live
 ```
 
@@ -87,6 +87,9 @@ The run is on Monday at midnight UTC, or at the next boot if the host was down t
 - Failures: `systemctl --failed`. A run that fails while reading the node, for example a node out
   of sync or unreachable, writes and commits nothing; start it by hand once the node is back, or the
   week has no issue. A failed push leaves the commit local; the next run pushes it.
+- A run also writes and commits nothing if the English and Chinese posts do not carry the same
+  figures; the log lists the differences. That is a fault in a template in `reports/capacity/`: fix
+  it, push, and start the run again.
 - A week gets one issue. A second run in the same week stops with `week NN already has an issue`.
   To redo the week's issue with fresh figures: `sudo node reports/capacity.mjs --publish --force`,
   then commit `data/capacity` and `posts` and push.
@@ -97,8 +100,8 @@ The run is on Monday at midnight UTC, or at the next boot if the host was down t
 
 ## Correcting a published issue
 
-Wording lives in the template in `reports/capacity.mjs`; a generated post is overwritten the next
-time it is rendered, so do not edit it by hand. From any clone:
+Wording lives in the templates in `reports/capacity/` (`en.mjs`, `zh.mjs`); a generated post is
+overwritten the next time it is rendered, so do not edit it by hand. From any clone:
 
 ```sh
 node reports/capacity.mjs --publish --date 2026-12-14   # re-render from the stored snapshot
