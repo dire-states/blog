@@ -1,5 +1,8 @@
-// HTML and Atom templates. Every function takes `site`: { title, description, base, origin, home }.
-// `base` is the path the blog is served under (ends with a slash), `origin` the scheme and host.
+// HTML and Atom templates. Every function takes `site`, one edition of the blog:
+// { title, description, base, root, origin, home, lang, t, others }.
+// `root` is the path the blog is served under and `base` the path of this edition (both end with a
+// slash; they are the same for English), `origin` the scheme and host, `t` the edition's strings
+// from i18n.mjs and `others` the other editions as [{ lang, t, base }].
 
 export const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
@@ -7,26 +10,37 @@ export const esc = (s) =>
 const FAVICON =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='6' height='6' fill='%232563eb'/%3E%3Crect x='9' y='1' width='6' height='6' fill='%2393c5fd'/%3E%3Crect x='1' y='9' width='6' height='6' fill='%2360a5fa'/%3E%3Crect x='9' y='9' width='6' height='6' fill='%23d03b3b'/%3E%3C/svg%3E"
 
-const longDate = (iso) =>
-  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', {
+const longDate = (site, iso) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString(site.t.dateLocale, {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
     timeZone: 'UTC',
   })
 
-function layout(site, { title, description, path, type = 'website', image, body }) {
+// `alternates` says where the same page is in the other editions, as { lang: path }. An edition
+// without an entry does not have the page; the language switch then leads to its index.
+function layout(site, { title, description, path, type = 'website', image, alternates = {}, body }) {
   const url = site.origin + site.base + path
   const fullTitle = title ? `${title} · ${site.title}` : site.title
+  const translated = site.others.filter((o) => o.lang in alternates)
+  const hreflang = translated.length
+    ? [{ t: site.t, href: url }, ...translated.map((o) => ({ t: o.t, href: site.origin + o.base + alternates[o.lang] }))]
+        .map(({ t, href }) => `  <link rel="alternate" hreflang="${t.htmlLang}" href="${esc(href)}">\n`)
+        .join('')
+    : ''
+  const switches = site.others
+    .map((o) => `<a lang="${o.t.htmlLang}" href="${o.base}${alternates[o.lang] ?? ''}">${esc(o.t.name)}</a>`)
+    .join('')
   return `<!doctype html>
-<html lang="en">
+<html lang="${site.t.htmlLang}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(fullTitle)}</title>
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${esc(url)}">
-  <meta property="og:type" content="${type}">
+${hreflang}  <meta property="og:type" content="${type}">
   <meta property="og:site_name" content="${esc(site.title)}">
   <meta property="og:url" content="${esc(url)}">
   <meta property="og:title" content="${esc(title || site.title)}">
@@ -38,17 +52,17 @@ ${
 }
   <link rel="alternate" type="application/atom+xml" title="${esc(site.title)}" href="${site.base}feed.xml">
   <link rel="icon" href="${FAVICON}">
-  <link rel="stylesheet" href="${site.base}style.css">
+  <link rel="stylesheet" href="${site.root}style.css">
 </head>
 <body>
   <main>
     <header class="site">
-      <span><a href="${site.home}">dire-states</a> <span class="sep">/</span> <a href="${site.base}">blog</a></span>
-      <a href="${site.base}feed.xml">Feed</a>
+      <span><a href="${site.home}">dire-states</a> <span class="sep">/</span> <a href="${site.base}">${esc(site.t.blog)}</a></span>
+      <nav>${switches}<a href="${site.base}feed.xml">${esc(site.t.feed)}</a></nav>
     </header>
 ${body}
     <footer>
-      <a href="https://github.com/dire-states">github.com/dire-states</a>
+      ${site.t.corrections ? `<p>${site.t.corrections}</p>\n      ` : ''}<a href="https://github.com/dire-states">github.com/dire-states</a>
     </footer>
   </main>
 </body>
@@ -56,46 +70,59 @@ ${body}
 `
 }
 
+const tagName = (site, tag) => site.t.tags[tag.slug] ?? tag.name
+
 const tagLinks = (site, tags) =>
-  tags.map((t) => `<a href="${site.base}tags/${t.slug}/">${esc(t.name)}</a>`).join(', ')
+  tags.map((t) => `<a href="${site.base}tags/${t.slug}/">${esc(tagName(site, t))}</a>`).join(', ')
+
+// A post of another edition, listed here because this edition has no version of it.
+const foreign = (site, post) => post.lang !== site.lang
 
 function meta(site, post) {
-  const parts = [`<time datetime="${post.date}">${longDate(post.date)}</time>`]
+  const parts = [`<time datetime="${post.date}">${longDate(site, post.date)}</time>`]
   if (post.tags.length) parts.push(tagLinks(site, post.tags))
-  if (post.draft) parts.push('<span class="draft">Draft</span>')
+  if (foreign(site, post)) parts.push(`<span class="draft">${esc(post.t.name)}</span>`)
+  if (post.draft) parts.push(`<span class="draft">${esc(site.t.draft)}</span>`)
   return `<p class="meta">${parts.join(' <span class="sep">·</span> ')}</p>`
 }
 
 function entries(site, posts) {
-  if (!posts.length) return '    <p class="empty">No posts yet.</p>'
+  if (!posts.length) return `    <p class="empty">${esc(site.t.empty)}</p>`
   return posts
-    .map(
-      (post) => `    <article class="entry">
-      <h2><a href="${site.base}${post.slug}/">${esc(post.title)}</a></h2>
+    .map((post) => {
+      const lang = foreign(site, post) ? ` lang="${post.t.htmlLang}"` : ''
+      return `    <article class="entry">
+      <h2${lang}><a href="${post.url}">${esc(post.title)}</a></h2>
       ${meta(site, post)}
-      ${post.description ? `<p>${esc(post.description)}</p>` : ''}
-    </article>`,
-    )
+      ${post.description ? `<p${lang}>${esc(post.description)}</p>` : ''}
+    </article>`
+    })
     .join('\n')
 }
+
+// The same path in every other edition, for pages that all editions have.
+const everywhere = (site, path) => Object.fromEntries(site.others.map((o) => [o.lang, path]))
 
 export function indexPage(site, posts) {
   return layout(site, {
     description: site.description,
     path: '',
-    body: `    <h1 class="page-title">Blog</h1>
+    alternates: everywhere(site, ''),
+    body: `    <h1 class="page-title">${esc(site.t.heading)}</h1>
     <p class="tagline">${esc(site.description)}</p>
 ${entries(site, posts)}`,
   })
 }
 
 export function tagPage(site, tag, posts) {
+  const name = tagName(site, tag)
   return layout(site, {
-    title: `Posts tagged ${tag.name}`,
-    description: `Posts tagged ${tag.name} on the ${site.title}.`,
+    title: site.t.taggedTitle(name),
+    description: site.t.taggedDescription(name, site.title),
     path: `tags/${tag.slug}/`,
-    body: `    <h1 class="page-title">Posts tagged “${esc(tag.name)}”</h1>
-    <p class="tagline"><a href="${site.base}">All posts</a></p>
+    alternates: everywhere(site, `tags/${tag.slug}/`),
+    body: `    <h1 class="page-title">${esc(site.t.tagged(name))}</h1>
+    <p class="tagline"><a href="${site.base}">${esc(site.t.allPosts)}</a></p>
 ${entries(site, posts)}`,
   })
 }
@@ -104,7 +131,7 @@ ${entries(site, posts)}`,
 export function postPage(site, post, { newer, older }) {
   const link = (p, label, cls) =>
     p
-      ? `<a class="${cls}" href="${site.base}${p.slug}/"><span class="label">${label}</span>${esc(p.title)}</a>`
+      ? `<a class="${cls}" href="${p.url}"><span class="label">${esc(label)}</span>${esc(p.title)}</a>`
       : '<span></span>'
   return layout(site, {
     title: post.title,
@@ -112,6 +139,7 @@ export function postPage(site, post, { newer, older }) {
     path: `${post.slug}/`,
     type: 'article',
     image: post.image,
+    alternates: Object.fromEntries(post.versions.map((lang) => [lang, `${post.slug}/`])),
     body: `    <article>
       <header class="post-head">
         <h1>${esc(post.title)}</h1>
@@ -124,8 +152,8 @@ ${post.html}
 ${
   newer || older
     ? `    <nav class="pager">
-      ${link(newer, 'Newer', 'newer')}
-      ${link(older, 'Older', 'older')}
+      ${link(newer, site.t.newer, 'newer')}
+      ${link(older, site.t.older, 'older')}
     </nav>`
     : ''
 }`,
@@ -134,11 +162,11 @@ ${
 
 export function notFoundPage(site) {
   return layout(site, {
-    title: 'Page not found',
-    description: 'Page not found.',
+    title: site.t.notFound,
+    description: `${site.t.notFound}.`,
     path: '404.html',
-    body: `    <h1 class="page-title">Page not found</h1>
-    <p class="tagline"><a href="${site.base}">All posts</a></p>`,
+    body: `    <h1 class="page-title">${esc(site.t.notFound)}</h1>
+    <p class="tagline"><a href="${site.base}">${esc(site.t.allPosts)}</a></p>`,
   })
 }
 
@@ -149,7 +177,7 @@ export function feed(site, posts) {
   const stamp = (iso) => `${iso}T00:00:00Z`
   const updated = posts.length ? stamp(posts[0].date) : new Date().toISOString()
   return `<?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="${site.t.htmlLang}">
   <title>${esc(site.title)}</title>
   <subtitle>${esc(site.description)}</subtitle>
   <id>${esc(root)}</id>
@@ -168,7 +196,7 @@ ${posts
     <published>${stamp(post.date)}</published>
     <updated>${stamp(post.date)}</updated>
     <summary>${esc(post.description)}</summary>
-${post.tags.map((t) => `    <category term="${esc(t.name)}"/>`).join('\n')}
+${post.tags.map((t) => `    <category term="${esc(tagName(site, t))}"/>`).join('\n')}
     <content type="html">${esc(html)}</content>
   </entry>`
   })

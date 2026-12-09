@@ -16,6 +16,7 @@ import MarkdownIt from 'markdown-it'
 import anchor from 'markdown-it-anchor'
 import footnote from 'markdown-it-footnote'
 import { bundledLanguages, createHighlighter } from 'shiki'
+import { LANGS, TRANSLATIONS } from './src/i18n.mjs'
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url))
 const POSTS = path.join(ROOT, 'posts')
@@ -27,14 +28,6 @@ const ORIGIN = (process.env.SITE_URL ?? 'https://dire-states.github.io').replace
 const DRAFTS = process.argv.includes('--drafts')
 const SERVE = process.argv.includes('--serve')
 const PORT = Number(process.env.PORT ?? 4000)
-
-const site = {
-  title: 'dire-states blog',
-  description: 'Notes from dire-states: tools and open data for the Filecoin network.',
-  base: BASE,
-  origin: ORIGIN,
-  home: `${ORIGIN}/`,
-}
 
 const slugify = (s) =>
   String(s)
@@ -54,10 +47,13 @@ async function listFiles() {
 }
 
 // Front matter and filename give the post's metadata; the body is rendered later, once every
-// post's slug is known, so that links between posts can be resolved.
+// post's slug is known, so that links between posts can be resolved. `NAME.zh.md` is the Chinese
+// version of `NAME.md`, its original.
 async function readPost(source) {
   const { data, content } = matter(await readFile(path.join(POSTS, source), 'utf8'))
-  const name = path.posix.basename(source, '.md')
+  const lang = TRANSLATIONS.find((l) => source.endsWith(`.${l}.md`)) ?? 'en'
+  const original = lang === 'en' ? source : `${source.slice(0, -`.${lang}.md`.length)}.md`
+  const name = path.posix.basename(original, '.md')
   const [, fileDate, rest] = name.match(/^(\d{4}-\d{2}-\d{2})-?(.*)$/) ?? [null, null, name]
 
   const date = data.date ? isoDate(data.date) : fileDate
@@ -76,6 +72,9 @@ async function readPost(source) {
 
   return {
     source,
+    original,
+    lang,
+    t: LANGS[lang],
     dir: path.posix.dirname(source),
     slug: slugify(data.slug ?? (rest || name)),
     title: String(data.title ?? h1?.[1] ?? (rest || name)),
@@ -88,7 +87,8 @@ async function readPost(source) {
   }
 }
 
-async function createMarkdown(posts) {
+// `versions` maps the source path of an original to its published versions, as { lang: post }.
+async function createMarkdown(posts, versions) {
   // Load only the highlighting grammars the posts use.
   const langs = new Set()
   for (const post of posts) {
@@ -112,20 +112,22 @@ async function createMarkdown(posts) {
   md.renderer.rules.table_close = () => '</table></div>\n'
 
   // Relative links and images are written relative to the markdown file. Point them at the
-  // published location: another post's page, or the file copied from posts/.
+  // published location: another post's page, or the file copied from posts/. A link to a post
+  // leads to its version in the language of the linking post, or to the original if it has none.
   const bySource = new Map(posts.map((p) => [p.source, p]))
-  const rebase = (url, dir) => {
+  const rebase = (url, { dir, lang }) => {
     if (/^([a-z][a-z0-9+.-]*:|\/|#)/i.test(url)) return url
     const [, file, suffix] = url.match(/^([^?#]*)(.*)$/)
     const target = path.posix.normalize(path.posix.join(dir, decodeURI(file)))
-    const post = bySource.get(target)
-    return BASE + (post ? `${post.slug}/` : encodeURI(target)) + suffix
+    const of = versions.get(bySource.get(target)?.original)
+    const post = of?.[lang] ?? of?.en
+    return (post ? post.url : BASE + encodeURI(target)) + suffix
   }
   md.core.ruler.push('rebase_urls', (state) => {
     for (const block of state.tokens) {
       for (const token of block.children ?? []) {
         const attr = token.type === 'image' ? 'src' : token.type === 'link_open' ? 'href' : null
-        if (attr) token.attrSet(attr, rebase(token.attrGet(attr), state.env.dir))
+        if (attr) token.attrSet(attr, rebase(token.attrGet(attr), state.env))
       }
     }
   })
@@ -151,33 +153,42 @@ async function build() {
 
   const files = await listFiles()
   let posts = await Promise.all(files.filter((f) => f.endsWith('.md')).map(readPost))
-  const skipped = posts.filter((p) => p.draft && !DRAFTS).length
+
+  // A translation has its own title, description and text; the rest is the original's.
+  const originals = new Map(posts.filter((p) => p.lang === 'en').map((p) => [p.source, p]))
+  for (const post of posts.filter((p) => p.lang !== 'en')) {
+    const original = originals.get(post.original)
+    if (!original) throw new Error(`posts/${post.source}: there is no posts/${post.original} that it translates.`)
+    const { date, slug, tags, image } = original
+    Object.assign(post, { date, slug, tags, image, draft: post.draft || original.draft })
+  }
+
+  const skipped = posts.filter((p) => p.draft && !DRAFTS && p.lang === 'en').length
   if (!DRAFTS) posts = posts.filter((p) => !p.draft)
   posts.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug))
 
   const seen = new Map()
+  const versions = new Map()
   for (const post of posts) {
-    if (seen.has(post.slug)) {
-      throw new Error(`posts/${post.source} and posts/${seen.get(post.slug)} would both be published at ${BASE}${post.slug}/`)
+    post.url = `${BASE}${post.t.path}${post.slug}/`
+    if (seen.has(post.url)) {
+      throw new Error(`posts/${post.source} and posts/${seen.get(post.url)} would both be published at ${post.url}`)
     }
-    seen.set(post.slug, post.source)
+    seen.set(post.url, post.source)
+    versions.set(post.original, { ...versions.get(post.original), [post.lang]: post })
+  }
+  // The other languages a post exists in.
+  for (const post of posts) {
+    post.versions = Object.keys(versions.get(post.original)).filter((lang) => lang !== post.lang)
   }
 
-  const md = await createMarkdown(posts)
+  const md = await createMarkdown(posts, versions)
   for (const post of posts) {
-    const env = { dir: post.dir }
+    const env = { dir: post.dir, lang: post.lang }
     const tokens = md.parse(post.body, env)
     post.html = md.renderer.render(tokens, md.options, env)
     post.description ||= firstParagraph(tokens)
     if (post.image) post.image = new URL(post.image, ORIGIN + BASE + post.dir + '/').href
-  }
-
-  const tags = new Map()
-  for (const post of posts) {
-    for (const tag of post.tags) {
-      if (!tags.has(tag.slug)) tags.set(tag.slug, { tag, posts: [] })
-      tags.get(tag.slug).posts.push(post)
-    }
   }
 
   const out = async (file, content) => {
@@ -194,19 +205,52 @@ async function build() {
   }
   await out('.nojekyll', '')
   await out('style.css', await readFile(path.join(SRC, 'style.css')))
-  await out('index.html', t.indexPage(site, posts))
-  await out('404.html', t.notFoundPage(site))
-  await out('feed.xml', t.feed(site, posts))
-  for (const [i, post] of posts.entries()) {
-    await out(`${post.slug}/index.html`, t.postPage(site, post, { newer: posts[i - 1], older: posts[i + 1] }))
-  }
-  for (const [slug, { tag, posts: tagged }] of tags) {
-    await out(`tags/${slug}/index.html`, t.tagPage(site, tag, tagged))
+
+  // One edition per language, each under its own path.
+  const editions = Object.entries(LANGS).map(([lang, strings]) => ({
+    title: strings.title,
+    description: strings.description,
+    base: BASE + strings.path,
+    root: BASE,
+    origin: ORIGIN,
+    home: `${ORIGIN}/`,
+    lang,
+    t: strings,
+  }))
+  for (const site of editions) {
+    site.others = editions.filter((e) => e !== site).map(({ lang, t: strings, base }) => ({ lang, t: strings, base }))
+    const dir = site.t.path
+    const own = posts.filter((p) => p.lang === site.lang)
+    // The index and tag pages list every post; one without a version in this language is listed
+    // as the original and links to it.
+    const listed = posts.filter((p) => p.lang === 'en').map((p) => versions.get(p.original)[site.lang] ?? p)
+
+    const tags = new Map()
+    for (const post of listed) {
+      for (const tag of post.tags) {
+        if (!tags.has(tag.slug)) tags.set(tag.slug, { tag, posts: [] })
+        tags.get(tag.slug).posts.push(post)
+      }
+    }
+
+    await out(`${dir}index.html`, t.indexPage(site, listed))
+    // The host serves only the 404 page at the blog's root.
+    if (site.lang === 'en') await out('404.html', t.notFoundPage(site))
+    await out(`${dir}feed.xml`, t.feed(site, own))
+    for (const [i, post] of own.entries()) {
+      await out(`${dir}${post.slug}/index.html`, t.postPage(site, post, { newer: own[i - 1], older: own[i + 1] }))
+    }
+    for (const [slug, { tag, posts: tagged }] of tags) {
+      await out(`${dir}tags/${slug}/index.html`, t.tagPage(site, tag, tagged))
+    }
   }
 
+  const count = posts.filter((p) => p.lang === 'en').length
+  const translated = posts.length - count
   const ms = Math.round(performance.now() - started)
   console.log(
-    `built ${posts.length} post${posts.length === 1 ? '' : 's'}` +
+    `built ${count} post${count === 1 ? '' : 's'}` +
+      (translated ? ` and ${translated} translation${translated === 1 ? '' : 's'}` : '') +
       (skipped ? ` (${skipped} draft${skipped === 1 ? '' : 's'} skipped)` : '') +
       ` in ${ms} ms`,
   )
