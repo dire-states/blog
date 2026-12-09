@@ -2,10 +2,9 @@
 title: Who runs Filecoin's miners
 description: 422 miners belong to 258 owner addresses, and the links between those owners leave between 234 and 165 groups. Six of them may hold half the network.
 tags: [operators]
-draft: true
 ---
 
-Filecoin mainnet has 422 miners with live sectors. A miner is an ID on chain, not a company, and one operator can run many. This post counts how many operators the chain lets us tell apart, in steps, from the firmest evidence to the loosest. The capacity figures are those of the [week 50 capacity report](2026-12-07-miner-capacity-2026-w50.md): 1,122.8 PiB of registered raw capacity.
+Filecoin mainnet has 422 miners with live sectors. A miner is an ID on chain, not a company, and one operator can run many. This post counts how many operators the chain lets us tell apart, in steps, from the firmest evidence to the loosest. The capacity figures are from a snapshot of the chain taken on 7 December 2026: 1,122.8 PiB of registered raw capacity.
 
 ## 258 owners
 
