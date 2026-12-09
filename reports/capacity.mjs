@@ -1,5 +1,5 @@
 // Weekly miner capacity report: snapshots what every mainnet miner has registered, and writes the
-// issue's post and chart from the snapshot.
+// issue's posts and charts from the snapshot, one post per language in reports/capacity/.
 //
 //   node reports/capacity.mjs                    snapshot the node's current head, write the issue
 //   node reports/capacity.mjs --no-fetch         rewrite the latest issue from its stored snapshot
@@ -7,21 +7,26 @@
 //   node reports/capacity.mjs --publish          write the post without `draft: true`
 //   node reports/capacity.mjs --force            replace the issue this week already has
 //
-// LOTUS_API is the node's JSON-RPC address. Nothing is written unless the node is in sync. A week
-// gets one issue: a second snapshot in the same ISO week is refused without --force.
+// LOTUS_API is the node's JSON-RPC address. Nothing is written unless the node is in sync, and
+// unless the posts of all languages carry the same figures. A week gets one issue: a second
+// snapshot in the same ISO week is refused without --force.
 
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { API, EiB, PiB, barChart, eib, int, longDate, percent, pib, plural, pool, rpc, signed, size, sum, table } from './lib.mjs'
+import { API, PiB, barChart, int, pool, rpc, sum } from './lib.mjs'
+import { compare } from './capacity/check.mjs'
+import { CHARTS, GENESIS, capacity, epochDate, isoWeek } from './capacity/common.mjs'
+import * as en from './capacity/en.mjs'
+import * as zh from './capacity/zh.mjs'
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
 const DATA = path.join(ROOT, 'data', 'capacity')
 const POSTS = path.join(ROOT, 'posts')
-const CHARTS = 'images/capacity'
 
-const DATA_URL = 'https://github.com/dire-states/blog/blob/main/data/capacity'
-const GENESIS = 1598306400 // mainnet; epochs are 30 s apart
+// English first: it is the original that the other languages are checked against.
+const LANGUAGES = [en, zh]
+
 const QUALITY_FLAG = 0x2 // sector flag for 10x quality without data (FIP-0118)
 const SECTOR_CHUNK = 50000 // sectors per StateMinerSectors call
 const MAX_HEAD_AGE = 300 // seconds behind the clock before the node counts as out of sync
@@ -29,8 +34,6 @@ const MAX_HEAD_AGE = 300 // seconds behind the clock before the node counts as o
 const args = process.argv.slice(2)
 const flag = (name) => args.includes(name)
 const option = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined)
-
-const epochDate = (epoch) => new Date((GENESIS + epoch * 30) * 1000).toISOString().slice(0, 10)
 
 // The ISO week (Monday to Sunday, UTC) that a date falls in: its days and its last epoch.
 function weekOf(date) {
@@ -211,9 +214,6 @@ const loadSnapshot = async (date) => JSON.parse(await readFile(path.join(DATA, `
 
 // --- Figures ----------------------------------------------------------------------------------
 
-// Registered raw capacity: every live sector at the miner's sector size, faulty ones included.
-const capacity = (m) => m.live * m.sectorSize
-
 // Sectors holding data against empty ones. Undefined for snapshots taken before this was recorded.
 function fillFigures(miners) {
   if (miners.some((m) => m.withData === undefined)) return undefined
@@ -311,11 +311,16 @@ function figures(snapshot) {
   }
 }
 
-// --- Chart ------------------------------------------------------------------------------------
+// --- Charts -----------------------------------------------------------------------------------
+
+// Each chart takes its text from a language module's `chart`; `lang` marks the text's language
+// in the SVG, where the browser needs it to pick fonts.
+const langAttr = (text) => (text.lang ? ` lang="${text.lang}"` : '')
 
 // Cumulative share of capacity over miners ranked largest first. The colours are defined inside
 // the SVG for both schemes, because an SVG shown as an image does not see the page's styles.
-function concentrationChart(f) {
+function concentrationChart(f, text) {
+  const { description, title, axis, marker: markerLabel } = text.concentration
   const W = 720
   const H = 380
   const box = { left: 58, right: 20, top: 32, bottom: 54 }
@@ -338,10 +343,10 @@ function concentrationChart(f) {
     return `
   <path class="guide" d="M${at(px)},${at(y(0))}V${at(py)}H${at(box.left)}"/>
   <circle class="dot" cx="${at(px)}" cy="${at(py)}" r="5"/>
-  <text class="label" x="${at(px + 10)}" y="${at(py + 22)}">${int(rank)} miners hold ${share}</text>`
+  <text class="label" x="${at(px + 10)}" y="${at(py + 22)}">${markerLabel(rank, share)}</text>`
   }
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Cumulative share of registered capacity by miner rank">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${description}"${langAttr(text)}>
   <style>
     text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #6b7280; }
     .label { fill: #1c1f24; font-weight: 600; }
@@ -358,7 +363,7 @@ function concentrationChart(f) {
       .dot { fill: #60a5fa; stroke: #14161a; }
     }
   </style>
-  <text x="${box.left}" y="16">Cumulative share of registered raw capacity</text>
+  <text x="${box.left}" y="16">${title}</text>
 ${yTicks
   .map(
     (t) => `  <line class="grid" x1="${box.left}" x2="${W - box.right}" y1="${at(y(t))}" y2="${at(y(t))}"/>
@@ -366,267 +371,25 @@ ${yTicks
   )
   .join('\n')}
 ${xTicks.map((t) => `  <text x="${at(x(t))}" y="${H - box.bottom + 22}" text-anchor="middle">${t}</text>`).join('\n')}
-  <text x="${at(box.left + plotW / 2)}" y="${H - 6}" text-anchor="middle">Miners, largest first</text>
+  <text x="${at(box.left + plotW / 2)}" y="${H - 6}" text-anchor="middle">${axis}</text>
   <path class="line" d="${line}"/>${marker(f.half, '50%')}${marker(f.ninety, '90%')}
 </svg>
 `
 }
 
 // Number of miners in each band of "share of sectors holding data".
-const fillChart = (fill) =>
+const fillChart = (fill, text) =>
   barChart(
-    fill.bins.map((b) => ({ label: b.label, value: b.miners, text: int(b.miners) })),
-    {
-      title: 'Number of miners',
-      axis: "Share of the miner's sectors that holds data",
-      description: 'Number of miners by share of their sectors holding data',
-    },
+    fill.bins.map((b, i) => ({ label: text.fill.bands[i], value: b.miners, text: int(b.miners) })),
+    { ...text.fill, lang: text.lang },
   )
-
-const shortDay = (date) =>
-  new Date(`${date}T00:00:00Z`).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', timeZone: 'UTC' })
 
 // Raw capacity expiring on each remaining day of the week.
-const expiryChart = (leave) =>
+const expiryChart = (leave, text) =>
   barChart(
-    leave.expiring.map((d) => ({ label: shortDay(d.date), value: d.capacity, text: (d.capacity / PiB).toFixed(1) })),
-    {
-      title: 'Raw capacity expiring, PiB',
-      axis: 'Day of expiration (UTC)',
-      description: 'Raw capacity expiring on each day of the week',
-    },
+    leave.expiring.map((d) => ({ label: text.expiry.shortDay(d.date), value: d.capacity, text: (d.capacity / PiB).toFixed(1) })),
+    { ...text.expiry, lang: text.lang },
   )
-
-// --- Post -------------------------------------------------------------------------------------
-
-function isoWeek(date) {
-  const d = new Date(`${date}T00:00:00Z`)
-  // The week belongs to the year of its Thursday.
-  d.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay() || 7))
-  const yearStart = Date.UTC(d.getUTCFullYear(), 0, 1)
-  return { year: d.getUTCFullYear(), week: Math.ceil(((d - yearStart) / 86400000 + 1) / 7) }
-}
-
-const sizeName = (bytes) => `${bytes / 2 ** 30} GiB`
-
-function changeSection(f, prevDate, prevSnapshot) {
-  const p = figures(prevSnapshot)
-  const days = Math.round((Date.parse(f.date) - Date.parse(prevDate)) / 86400000)
-  // A change in bytes is written with size(), so that a small one does not read as 0.0 PiB.
-  const row = (name, before, now, format) => [name, format(before), format(now), signed(now - before, format === pib ? size : format)]
-  const delta = f.capacity - p.capacity
-  const verb = delta > 0 ? 'grew' : delta < 0 ? 'shrank' : 'did not change'
-  const amount = delta === 0 ? '' : ` by ${size(Math.abs(delta))} (${percent(Math.abs(delta) / p.capacity, 2)})`
-
-  const before = new Map(p.miners.map((m) => [m.id, m]))
-  const now = new Set(f.miners.map((m) => m.id))
-  const gone = p.miners.filter((m) => !now.has(m.id))
-  const arrived = f.miners.filter((m) => !before.has(m.id))
-  const list = (miners) => miners.map((m) => `${m.id} (${size(capacity(m))})`).join(', ')
-
-  const lines = [
-    `## Change since ${longDate(prevDate)}`,
-    '',
-    `Registered raw capacity ${verb}${amount} in the ${plural(days, 'day')} since the previous count.`,
-    '',
-    table(
-      ['', longDate(prevDate), longDate(f.date), 'Change'],
-      ['l', 'r', 'r', 'r'],
-      [
-        row('Miners with live sectors', p.count, f.count, int),
-        row('Owner addresses', p.owners, f.owners, int),
-        row('Live sectors', p.sectors, f.sectors, int),
-        row('Registered raw capacity', p.capacity, f.capacity, pib),
-        row('Raw byte power', p.rawPower, f.rawPower, pib),
-        row('Quality-adjusted power', p.qaPower, f.qaPower, pib),
-        ...(f.fill && p.fill
-          ? [
-              row('Sectors holding data', p.fill.dataSectors, f.fill.dataSectors, int),
-              row('Open raw capacity', p.fill.openCapacity, f.fill.openCapacity, pib),
-              row('Miners with no open capacity', p.fill.full, f.fill.full, int),
-            ]
-          : []),
-      ],
-    ),
-    '',
-  ]
-  if (gone.length) {
-    lines.push(`${plural(gone.length, 'miner')} no longer ${gone.length === 1 ? 'has' : 'have'} live sectors; the capacity is what each had at the previous count: ${list(gone)}.`, '')
-  }
-  if (arrived.length) {
-    lines.push(`${plural(arrived.length, 'miner')} entered; they are listed under New miners above.`, '')
-  }
-  if (!gone.length && !arrived.length) lines.push('The set of miners with live sectors is the same as at the previous count.', '')
-  return lines.join('\n')
-}
-
-function fillSection(f, chartFile) {
-  const d = f.fill
-  const mixed = f.count - d.full - d.allEmpty
-  const top = d.byOpen.slice(0, 10)
-  const upgraded = d.emptyUpgraded
-    ? ` ${int(d.emptyUpgraded)} of the empty sectors (${percent(d.emptyUpgraded / d.emptySectors)}) carry the 10× quality flag of FIP-0118, so they earn full quality-adjusted power without data.`
-    : ''
-
-  return `## Data and open capacity
-
-A sector holds data when it has deal weight on chain (\`DealWeight\` or \`VerifiedDealWeight\` above zero). A sector without deal weight is empty: capacity that is registered and proven, and still open to be filled.
-
-${table(
-  ['', 'Live sectors', 'Raw capacity', 'Share'],
-  ['l', 'r', 'r', 'r'],
-  [
-    ['Holding data', int(d.dataSectors), pib(d.dataCapacity), percent(d.dataCapacity / f.capacity)],
-    ['Empty (open capacity)', int(d.emptySectors), pib(d.openCapacity), percent(d.openCapacity / f.capacity)],
-  ],
-)}
-
-The data in the sectors that hold any comes to ${pib(d.dataBytes)}, ${percent(d.dataBytes / d.dataCapacity)} of their capacity; this is deal weight divided by the time it is counted for. ${int(d.snapped)} of these sectors (${percent(d.snapped / d.dataSectors)}) were sealed empty and filled later by replica update.${upgraded}
-
-### Miners with and without open capacity
-
-**${plural(d.full, 'miner')}** ${d.full === 1 ? 'has' : 'have'} no open capacity: every live sector holds data. ${plural(d.allEmpty, 'miner')} ${d.allEmpty === 1 ? 'holds' : 'hold'} no data at all, and the other ${int(mixed)} have both kinds of sector.
-
-![Number of miners by the share of their sectors that holds data: ${d.bins.map((b) => `${b.label.toLowerCase()}, ${int(b.miners)}`).join('; ')}](${CHARTS}/${chartFile})
-
-The open capacity sits with few miners: ${int(d.half)} of them have half of it, and ${int(d.ninety)} have 90%.
-
-${table(
-  ['Miner', 'Open capacity', 'Of its capacity', 'Of all open capacity'],
-  ['l', 'r', 'r', 'r'],
-  top.map((m) => [m.id, size(d.open(m)), percent(m.empty / m.live), percent(d.open(m) / d.openCapacity)]),
-)}
-`
-}
-
-// Miners that have live sectors now and had none at the previous count.
-function newMinersSection(f, prev) {
-  const heading = '## New miners\n\n'
-  if (!prev) {
-    return `${heading}This is the first issue, so there is no earlier count to compare with. From the next issue on, this section lists the miners that have live sectors and had none the week before.\n`
-  }
-
-  const before = new Set(prev.snapshot.miners.map((m) => m.id))
-  const entered = f.miners.filter((m) => !before.has(m.id))
-  if (!entered.length) {
-    return `${heading}No miner entered since ${longDate(prev.date)}: every miner with live sectors already had some at the previous count.\n`
-  }
-
-  // Without the previous snapshot's newest ID there is no telling a new miner ID from an old one.
-  const newest = prev.snapshot.newestMiner
-  const created = (m) => (Number(m.id.slice(1)) > newest ? 'Since the last count' : 'Earlier')
-  const fresh = newest === undefined ? [] : entered.filter((m) => created(m) === 'Since the last count')
-  const origin =
-    newest === undefined
-      ? ''
-      : ` ${fresh.length === entered.length ? (entered.length === 1 ? 'Its miner ID was' : 'All of their miner IDs were') : `${int(fresh.length)} of the miner IDs ${fresh.length === 1 ? 'was' : 'were'}`} created since then; a miner ID created earlier is one that had no live sectors at the previous count and has started or resumed sealing.`
-
-  return `${heading}**${plural(entered.length, 'miner')}** ${entered.length === 1 ? 'has' : 'have'} live sectors that had none on ${longDate(prev.date)}, with ${int(sum(entered, (m) => m.live))} sectors and ${size(sum(entered, capacity))} of raw capacity between them.${origin}
-
-${table(
-  ['Miner', 'Sector size', 'Live sectors', 'Raw capacity', ...(f.fill ? ['Holding data'] : []), ...(newest === undefined ? [] : ['Miner ID created'])],
-  ['l', 'l', 'r', 'r', ...(f.fill ? ['r'] : []), ...(newest === undefined ? [] : ['l'])],
-  entered.map((m) => [
-    m.id,
-    sizeName(m.sectorSize),
-    int(m.live),
-    size(capacity(m)),
-    ...(f.fill ? [percent(m.withData / m.live)] : []),
-    ...(newest === undefined ? [] : [created(m)]),
-  ]),
-)}
-`
-}
-
-function leaveSection(f, snapshot, chartFile) {
-  const l = f.leave
-  const { week } = isoWeek(f.date)
-  const expiryDate = (m) => longDate(epochDate(Math.max(m.lastExpiration, snapshot.height))).replace(/ \d{4}$/, '')
-
-  const leaving = l.leaving.length
-    ? `**${plural(l.leaving.length, 'miner')}** ${l.leaving.length === 1 ? 'has' : 'have'} no sector that lasts beyond the week. Unless they extend, they leave the network with ${int(l.leavingSectors)} sectors and ${size(l.leavingCapacity)} of raw capacity, ${percent(l.leavingDataCapacity / l.leavingCapacity)} of it holding data.
-
-${table(
-  ['Miner', 'Live sectors', 'Raw capacity', 'Holding data', 'Last expiration'],
-  ['l', 'r', 'r', 'r', 'r'],
-  l.leaving.map((m) => [m.id, int(m.live), size(capacity(m)), percent(m.withData / m.live), expiryDate(m)]),
-)}`
-    : 'No miner is due to lose all of its sectors this week: every miner has at least one sector that lasts beyond it.'
-
-  return `## Leaving this week
-
-Week ${week} runs to the end of Sunday ${longDate(l.to)}, UTC (epoch ${int(l.endEpoch)}). The figures here are the sectors whose expiration falls before then, as registered at the snapshot. A miner can still extend them, so this is what leaves if nobody acts.
-
-${leaving}
-
-### Capacity expiring this week
-
-Across all miners, ${int(l.sectors)} sectors expire this week: ${size(l.capacity)}, or ${percent(l.capacity / f.capacity)} of the registered raw capacity. ${percent(l.dataCapacity / l.capacity)} of the expiring capacity holds data. ${plural(l.losing.length, 'miner')} ${l.losing.length === 1 ? 'has' : 'have'} at least one sector expiring.
-
-![Raw capacity expiring per day: ${l.expiring.map((d) => `${shortDay(d.date)}, ${pib(d.capacity)}`).join('; ')}](${CHARTS}/${chartFile})
-
-${table(
-  ['Miner', 'Expiring', 'Of its capacity', 'Left after'],
-  ['l', 'r', 'r', 'r'],
-  l.losing.slice(0, 10).map((m) => [m.id, size(l.expiringCapacity(m)), percent(m.expiring / m.live), size(capacity(m) - l.expiringCapacity(m))]),
-)}
-`
-}
-
-function post(f, snapshot, chartFile, prev) {
-  const { year, week } = isoWeek(f.date)
-  const noPower = f.count - f.withPower
-  const top = f.miners.slice(0, 10)
-
-  return `---
-title: Filecoin miner capacity, week ${week} ${year}
-description: ${int(f.count)} miners hold ${(f.sectors / 1e6).toFixed(1)} million live sectors and ${eib(f.capacity)} of raw capacity on Filecoin mainnet${f.fill ? `; ${percent(f.fill.openCapacity / f.capacity, 0)} of it is empty` : ''}.
-date: ${f.date}
-tags: [capacity]
-${flag('--publish') ? '' : 'draft: true\n'}---
-
-A weekly count of the storage registered on Filecoin mainnet, taken at height ${int(snapshot.height)} on ${longDate(f.date)}.
-
-## Miners and registered capacity
-
-**${plural(f.count, 'miner')}** ${f.count === 1 ? 'has' : 'have'} at least one live sector.${
-    noPower
-      ? ` ${int(f.withPower)} of them have power; the other ${int(noPower)} ${noPower === 1 ? 'has' : 'have'} live sectors that are faulty or not yet proven.`
-      : ' All of them have power.'
-  } The ${int(f.count)} miner IDs belong to ${int(f.owners)} distinct owner addresses. Mainnet has ${int(snapshot.minerActors)} miner actors in total; the rest have no live sectors.
-
-${table(
-  ['Sector size', 'Miners', 'Live sectors', 'Registered raw capacity'],
-  ['l', 'r', 'r', 'r'],
-  [
-    ...f.sizes.map((s) => [sizeName(s.size), int(s.miners), int(s.sectors), pib(s.capacity)]),
-    ['**Total**', `**${int(f.count)}**`, `**${int(f.sectors)}**`, `**${pib(f.capacity)}**`],
-  ],
-)}
-
-Registered raw capacity is the number of live sectors times the sector size: ${eib(f.capacity)}. Network raw byte power is ${eib(f.rawPower)}. The difference is sectors that earn no power because they are faulty (${int(f.faulty)}, or ${percent(f.faulty / f.sectors)} of live sectors) or not yet proven. Quality-adjusted power is ${eib(f.qaPower)}, ${(f.qaPower / f.rawPower).toFixed(1)} times raw.
-
-## Concentration
-
-The largest ${int(f.half)} miners hold half of the registered capacity, and the largest ${int(f.ninety)} hold 90%. The largest miner, ${top[0].id}, has ${pib(capacity(top[0]))}; the median miner has ${pib(f.median)}. ${plural(f.large, 'miner')} ${f.large === 1 ? 'has' : 'have'} 10 PiB or more, and ${int(f.small)} have less than 1 PiB.
-
-![Cumulative share of registered raw capacity by miner, largest first: ${int(f.half)} miners hold 50% and ${int(f.ninety)} hold 90%](${CHARTS}/${chartFile})
-
-${table(
-  ['Miner', 'Sector size', 'Live sectors', 'Registered raw capacity', 'Share'],
-  ['l', 'l', 'r', 'r', 'r'],
-  top.map((m) => [m.id, sizeName(m.sectorSize), int(m.live), pib(capacity(m)), percent(capacity(m) / f.capacity)]),
-)}
-
-${f.fill ? fillSection(f, chartFile.replace('concentration', 'data')) : ''}
-${f.leave ? leaveSection(f, snapshot, chartFile.replace('concentration', 'expiring')) : ''}
-${newMinersSection(f, prev)}
-${prev ? changeSection(f, prev.date, prev.snapshot) : ''}
----
-
-Source: a Lotus node, all figures read at tipset height ${int(snapshot.height)} (${snapshot.time.replace('T', ' ').replace(/(:\d\d)?\.\d+Z$/, ' UTC')}). A miner is a miner ID; one operator can run several. The figures for every miner are in the [snapshot file](${DATA_URL}/${f.date}.json).
-`
-}
 
 // --- Run --------------------------------------------------------------------------------------
 
@@ -658,22 +421,43 @@ if (date || flag('--no-fetch')) {
     }
     console.log(`removed the issue of ${old}`)
   }
+}
+
+const prevDate = (await snapshotDates()).filter((d) => d < date).at(-1)
+const prevSnapshot = prevDate ? await loadSnapshot(prevDate) : undefined
+const prev = prevDate ? { date: prevDate, snapshot: prevSnapshot, f: figures(prevSnapshot) } : undefined
+
+const f = { ...figures(snapshot), date }
+const { year, week } = isoWeek(date)
+
+// Everything is rendered and checked before anything is written, the snapshot included: a run
+// that fails leaves no half-written issue behind.
+const files = new Map()
+const posts = LANGUAGES.map((language) => {
+  const chartFile = (name) => `${date}-${name}${language.suffix}.svg`
+  const charts = { concentration: chartFile('concentration'), data: chartFile('data'), expiring: chartFile('expiring') }
+  files.set(`${CHARTS}/${charts.concentration}`, concentrationChart(f, language.chart))
+  if (f.fill) files.set(`${CHARTS}/${charts.data}`, fillChart(f.fill, language.chart))
+  if (f.leave) files.set(`${CHARTS}/${charts.expiring}`, expiryChart(f.leave, language.chart))
+  const postFile = `${date}-miner-capacity-${year}-w${String(week).padStart(2, '0')}${language.suffix}.md`
+  const text = language.post({ f, snapshot, prev, charts, publish: flag('--publish') })
+  files.set(postFile, text)
+  return { postFile, text }
+})
+for (const { postFile, text } of posts.slice(1)) {
+  const problems = compare(posts[0].text, text)
+  if (problems.length) {
+    console.error(`posts/${postFile} does not carry the same figures as posts/${posts[0].postFile}; nothing was written:`)
+    for (const problem of problems) console.error(`  ${problem}`)
+    process.exit(1)
+  }
+}
+
+if (!option('--date') && !flag('--no-fetch')) {
   await mkdir(DATA, { recursive: true })
   await writeFile(path.join(DATA, `${date}.json`), `${JSON.stringify(snapshot, null, 1)}\n`)
   console.log(`wrote data/capacity/${date}.json`)
 }
-
-const prevDate = (await snapshotDates()).filter((d) => d < date).at(-1)
-const prev = prevDate ? { date: prevDate, snapshot: await loadSnapshot(prevDate) } : undefined
-
-const f = { ...figures(snapshot), date }
-const { year, week } = isoWeek(date)
-const chartFile = `${date}-concentration.svg`
-const postFile = `${date}-miner-capacity-${year}-w${String(week).padStart(2, '0')}.md`
-
 await mkdir(path.join(POSTS, CHARTS), { recursive: true })
-await writeFile(path.join(POSTS, CHARTS, chartFile), concentrationChart(f))
-if (f.fill) await writeFile(path.join(POSTS, CHARTS, `${date}-data.svg`), fillChart(f.fill))
-if (f.leave) await writeFile(path.join(POSTS, CHARTS, `${date}-expiring.svg`), expiryChart(f.leave))
-await writeFile(path.join(POSTS, postFile), post(f, snapshot, chartFile, prev))
-console.log(`wrote posts/${postFile}${prev ? `, compared with ${prevDate}` : ', first issue'}`)
+for (const [file, content] of files) await writeFile(path.join(POSTS, file), content)
+console.log(`wrote ${posts.map((p) => `posts/${p.postFile}`).join(' and ')}${prev ? `, compared with ${prevDate}` : ', first issue'}`)

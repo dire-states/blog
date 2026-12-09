@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="按存有数据的扇区占比划分的矿工数量" lang="zh-Hans">
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #6b7280; }
+    .label { fill: #1c1f24; font-weight: 600; }
+    .axis { stroke: #d9dce1; stroke-width: 1; }
+    .bar { fill: #2563eb; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #9aa1ab; }
+      .label { fill: #e6e8eb; }
+      .axis { stroke: #2e333a; }
+      .bar { fill: #60a5fa; }
+    }
+  </style>
+  <text x="20" y="16">矿工数量</text>
+  <path class="bar" d="M44.66666666666666,278V229.8q0,-4 4,-4H104.66666666666666q4,0 4,4V278Z"/>
+  <text class="label" x="76.66666666666666" y="217.8" text-anchor="middle">44</text>
+  <text x="76.66666666666666" y="302" text-anchor="middle">无</text>
+  <path class="bar" d="M158,278V270.1q0,-4 4,-4H218q4,0 4,4V278Z"/>
+  <text class="label" x="190" y="258.1" text-anchor="middle">10</text>
+  <text x="190" y="302" text-anchor="middle">不超过 25%</text>
+  <path class="bar" d="M271.3333333333333,278V276.1q0,-4 4,-4H331.3333333333333q4,0 4,4V278Z"/>
+  <text class="label" x="303.3333333333333" y="264.1" text-anchor="middle">5</text>
+  <text x="303.3333333333333" y="302" text-anchor="middle">25–50%</text>
+  <path class="bar" d="M384.66666666666663,278V276.1q0,-4 4,-4H444.66666666666663q4,0 4,4V278Z"/>
+  <text class="label" x="416.66666666666663" y="264.1" text-anchor="middle">5</text>
+  <text x="416.66666666666663" y="302" text-anchor="middle">50–75%</text>
+  <path class="bar" d="M498,278V79.0q0,-4 4,-4H558q4,0 4,4V278Z"/>
+  <text class="label" x="530" y="67.0" text-anchor="middle">171</text>
+  <text x="530" y="302" text-anchor="middle">75–99%</text>
+  <path class="bar" d="M611.3333333333333,278V60.0q0,-4 4,-4H671.3333333333333q4,0 4,4V278Z"/>
+  <text class="label" x="643.3333333333333" y="48.0" text-anchor="middle">187</text>
+  <text x="643.3333333333333" y="302" text-anchor="middle">全部</text>
+  <line class="axis" x1="20" x2="700" y1="278" y2="278"/>
+  <text x="360" y="332" text-anchor="middle">矿工存有数据的扇区占比</text>
+</svg>

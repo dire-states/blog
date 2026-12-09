@@ -4,7 +4,7 @@
 //   node reports/operators.mjs                    analyse the latest capacity snapshot
 //   node reports/operators.mjs --date 2026-12-07  analyse that capacity snapshot
 //
-// Writes data/operators/<date>.json and two charts. The links are read at the node's current head,
+// Writes data/operators/<date>.json and two charts, each in English and Chinese. The links are read at the node's current head,
 // the capacity figures come from the snapshot. Peer IDs and network addresses are only compared:
 // none is written anywhere.
 
@@ -290,29 +290,44 @@ await writeFile(
   )}\n`,
 )
 
-await mkdir(CHARTS, { recursive: true })
-await writeFile(
-  path.join(CHARTS, `${date}-groups.svg`),
-  barChart(
-    levels.map((l) => ({ label: l.short, value: l.groups, text: int(l.groups) })),
-    { title: 'Number of groups', axis: 'Miners grouped by', description: 'Number of groups of miners at each level of grouping' },
-  ),
-)
-await writeFile(
-  path.join(CHARTS, `${date}-half.svg`),
-  barChart(
-    levels.map((l) => ({ label: l.short, value: l.half, text: int(l.half) })),
-    {
+// The charts' text per language; `suffix` is that of the files, as for translated posts.
+const CHART_TEXT = [
+  {
+    suffix: '',
+    short: Object.fromEntries(LEVELS.map((l) => [l.key, l.short])),
+    axis: 'Miners grouped by',
+    groups: { title: 'Number of groups', description: 'Number of groups of miners at each level of grouping' },
+    half: {
       title: 'Groups that hold half of the capacity',
-      axis: 'Miners grouped by',
       description: 'Number of groups holding half of the registered capacity at each level of grouping',
     },
-  ),
-)
+  },
+  {
+    suffix: '.zh',
+    lang: 'zh-Hans',
+    short: { miner: '矿工 ID', owner: 'Owner', keys: '+ 密钥', peer: '+ 节点 ID', net: '+ 地址' },
+    axis: '矿工的归并依据',
+    groups: { title: '组的数量', description: '各归并层级下矿工组的数量' },
+    half: { title: '持有一半容量的组数', description: '各归并层级下持有一半登记容量的组数' },
+  },
+]
+
+await mkdir(CHARTS, { recursive: true })
+for (const text of CHART_TEXT) {
+  for (const name of ['groups', 'half']) {
+    await writeFile(
+      path.join(CHARTS, `${date}-${name}${text.suffix}.svg`),
+      barChart(
+        levels.map((l) => ({ label: text.short[l.key], value: l[name], text: int(l[name]) })),
+        { ...text[name], axis: text.axis, lang: text.lang },
+      ),
+    )
+  }
+}
 
 // --- Report -----------------------------------------------------------------------------------
 
-console.log(`wrote data/operators/${date}.json and two charts\n`)
+console.log(`wrote data/operators/${date}.json and the charts\n`)
 for (const l of levels) {
   console.log(
     `${l.label.padEnd(40)} ${String(l.groups).padStart(4)} groups, largest ${pib(l.largest)} (${percent(l.largest / total)}), 50%: ${l.half}, 90%: ${l.ninety}`,

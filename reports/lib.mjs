@@ -61,8 +61,9 @@ export const table = (head, align, rows) =>
     .concat(rows.map((r) => `| ${r.join(' | ')} |`))
     .join('\n')
 
-// A bar per bin: { label, value, text }, where text is the value as written above the bar.
-export function barChart(bins, { title, axis, description }) {
+// A bar per bin: { label, value, text }, where text is the value as written above the bar. `lang`
+// is the language of the chart's text when it is not English.
+export function barChart(bins, { title, axis, description, lang }) {
   const W = 720
   const H = 340
   const box = { left: 20, right: 20, top: 56, bottom: 62 }
@@ -86,7 +87,7 @@ export function barChart(bins, { title, axis, description }) {
     })
     .join('\n')
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${description}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${description}"${lang ? ` lang="${lang}"` : ''}>
   <style>
     text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #6b7280; }
     .label { fill: #1c1f24; font-weight: 600; }
