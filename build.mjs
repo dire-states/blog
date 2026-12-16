@@ -132,7 +132,46 @@ async function createMarkdown(posts, versions) {
     }
   })
 
+  // Miner and other actor IDs (f01234) link to the actor in filthy. All posts are about mainnet.
+  // Code, existing links and headings (which are links themselves) are left alone.
+  md.core.ruler.push('actor_links', (state) => {
+    state.tokens.forEach((block, i) => {
+      if (block.type !== 'inline' || state.tokens[i - 1]?.type === 'heading_open') return
+      const out = []
+      let inLink = 0
+      for (const token of block.children ?? []) {
+        if (token.type === 'link_open') inLink++
+        if (token.type === 'link_close') inLink--
+        if (token.type !== 'text' || inLink > 0 || !ACTOR_ID.test(token.content)) {
+          out.push(token)
+          continue
+        }
+        let last = 0
+        for (const m of token.content.matchAll(ACTOR_IDS)) {
+          if (m.index > last) out.push(textToken(state, token.content.slice(last, m.index)))
+          const open = new state.Token('link_open', 'a', 1)
+          open.attrSet('href', `${FILTHY}${m[0]}`)
+          open.attrSet('title', `${m[0]} in filthy`)
+          out.push(open, textToken(state, m[0]), new state.Token('link_close', 'a', -1))
+          last = m.index + m[0].length
+        }
+        if (last < token.content.length) out.push(textToken(state, token.content.slice(last)))
+      }
+      block.children = out
+    })
+  })
+
   return md
+}
+
+const FILTHY = 'https://dire-states.github.io/filthy/#ep=glif-main&actor='
+const ACTOR_ID = /\bf0\d+\b/
+const ACTOR_IDS = /\bf0\d+\b/g
+
+function textToken(state, content) {
+  const t = new state.Token('text', '', 0)
+  t.content = content
+  return t
 }
 
 // Text of the first paragraph, used when a post has no description.
