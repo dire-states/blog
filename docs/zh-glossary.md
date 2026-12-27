@@ -45,6 +45,16 @@ natively has reviewed these choices.
 | median | 中位数 | no | |
 | snapshot | 快照 | no | |
 | group (of miners) | 组 | no | |
+| to terminate (a sector) | 终止 | no | |
+| termination penalty | 终止罚金 | no | |
+| initial pledge, pledge | 初始质押, 质押 | no | |
+| vesting (rewards) | 线性释放（中的奖励） | no | |
+| base fee | 基础费用 | no | |
+| deal collateral | 订单抵押 | no | |
+| verified deal | 验证订单 | no | |
+| proving deadline | 证明截止期 | no | |
+| window PoSt | 窗口时空证明 | no | |
+| dispute (a PoSt) | 挑战 | no | |
 
 Numbers keep the form of the English edition (1,122.8 PiB, 93.7%), except round amounts of FIL and
 sectors in running text, which are written in 万 (7.68 million → 768 万). Dates are written

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="Median base fee on each day of the terminations">
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #6b7280; }
+    .label { fill: #1c1f24; font-weight: 600; }
+    .axis { stroke: #d9dce1; stroke-width: 1; }
+    .bar { fill: #2563eb; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #9aa1ab; }
+      .label { fill: #e6e8eb; }
+      .axis { stroke: #2e333a; }
+      .bar { fill: #60a5fa; }
+    }
+  </style>
+  <text x="20" y="16">Median base fee at their termination messages, million attoFIL</text>
+  <path class="bar" d="M36.57142857142857,278V234.8q0,-4 4,-4H96.57142857142857q4,0 4,4V278Z"/>
+  <text class="label" x="68.57142857142857" y="222.8" text-anchor="middle">0.92</text>
+  <text x="68.57142857142857" y="302" text-anchor="middle">Sat 19</text>
+  <path class="bar" d="M133.71428571428572,278V177.3q0,-4 4,-4H193.71428571428572q4,0 4,4V278Z"/>
+  <text class="label" x="165.71428571428572" y="165.3" text-anchor="middle">2.04</text>
+  <text x="165.71428571428572" y="302" text-anchor="middle">Sun 20</text>
+  <path class="bar" d="M230.85714285714283,278V103.0q0,-4 4,-4H290.85714285714283q4,0 4,4V278Z"/>
+  <text class="label" x="262.85714285714283" y="91.0" text-anchor="middle">3.49</text>
+  <text x="262.85714285714283" y="302" text-anchor="middle">Mon 21</text>
+  <path class="bar" d="M328,278V60.0q0,-4 4,-4H388q4,0 4,4V278Z"/>
+  <text class="label" x="360" y="48.0" text-anchor="middle">4.33</text>
+  <text x="360" y="302" text-anchor="middle">Tue 22</text>
+  <path class="bar" d="M425.1428571428571,278V109.3q0,-4 4,-4H485.1428571428571q4,0 4,4V278Z"/>
+  <text class="label" x="457.1428571428571" y="97.3" text-anchor="middle">3.37</text>
+  <text x="457.1428571428571" y="302" text-anchor="middle">Wed 23</text>
+  <path class="bar" d="M522.2857142857142,278V147.8q0,-4 4,-4H582.2857142857142q4,0 4,4V278Z"/>
+  <text class="label" x="554.2857142857142" y="135.8" text-anchor="middle">2.62</text>
+  <text x="554.2857142857142" y="302" text-anchor="middle">Thu 24</text>
+  <path class="bar" d="M619.4285714285714,278V129.5q0,-4 4,-4H679.4285714285714q4,0 4,4V278Z"/>
+  <text class="label" x="651.4285714285714" y="117.5" text-anchor="middle">2.98</text>
+  <text x="651.4285714285714" y="302" text-anchor="middle">Fri 25</text>
+  <line class="axis" x1="20" x2="700" y1="278" y2="278"/>
+  <text x="360" y="332" text-anchor="middle">December 2026 (UTC)</text>
+</svg>
